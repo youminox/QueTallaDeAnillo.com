@@ -1,0 +1,188 @@
+{
+  "id": 158,
+  "slug": "pave-micropave-carril-por-que-caen-piedras-redimensionar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "anillos-oro-moissanita-compromiso",
+  "title": "Pavé, Micropavé y Carril: Por Qué Se Sueltan Piedras al Cambiar Talla",
+  "metaDescription": "Qué ocurre en las microgarras al doblar un aro con pavé, por qué el engaste en carril resiste mejor golpes y cada cuánto revisarlas.",
+  "primaryKeyword": "pave micropave carril caen piedras redimensionar",
+  "secondaryKeywords": [
+    "engaste carril channel mas seguro",
+    "cuidado anillo micropave",
+    "cambiar talla anillo pave riesgo",
+    "revisar garras joyero"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español basada en consultas reales sobre tallas, materiales, compromiso o cuidado de joyas.",
+  "amazonBrandsModels": [
+    "Jarlink Lupa 30X 60X LED",
+    "Connoisseurs Diamond Dazzle Stik"
+  ],
+  "ringSpecBadge": {
+    "material": "Oro 18k/14k o platino con diamantes, moissanitas o circonitas engastadas",
+    "purityOrGrade": "Microgarras de 0,3 mm a 0,5 mm (alta sensibilidad a la torsión)",
+    "recommendedWidth": "Mínimo 1,8 mm a 2,0 mm de ancho de brazo para evitar flexiones",
+    "sizeEquivalenceHint": "En pavé completo (eternity) no se puede cortar ni soldar; exige talla exacta",
+    "keyAlert": "Cambiar más de 1 talla un anillo con pavé desalinea los asientos y suelta piedras"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-03",
+  "publishedAt": "2027-03-03",
+  "updatedAt": "2027-03-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1184,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las piedras en pavé y micropavé se sueltan al redimensionar un anillo porque curvar el brazo cambia el radio del aro: las microgarras se abren hacia fuera al agrandar o se chocan al achicar. El engaste en carril protege los bordes entre dos paredes continuas de metal y resiste mucho mejor los golpes diarios, aunque tampoco tolera grandes cambios de talla.",
+  "comparisonTable": {
+    "caption": "Comparativa de seguridad y margen de ajuste según el tipo de engaste",
+    "headers": [
+      "Tipo de engaste",
+      "Cómo sujeta las piedras",
+      "Resistencia a golpes",
+      "Margen seguro de cambio de talla"
+    ],
+    "rows": [
+      [
+        "Micropavé (uñas finas)",
+        "4 microgarras diminutas talladas sobre el aro",
+        "Baja – media",
+        "Máximo ±0,5 tallas (y solo si el brazo inferior es liso)"
+      ],
+      [
+        "Pavé clásico / Festón",
+        "Granos de metal levantados alrededor de las gemas",
+        "Media",
+        "Máximo ±1 talla en media alianza con base lisa"
+      ],
+      [
+        "Carril (Channel)",
+        "Piedras encajadas a presión entre dos rieles metálicos",
+        "Alta",
+        "Máximo ±0,5 a 1 talla con revisión posterior obligatoria"
+      ],
+      [
+        "Eternity completo (360°)",
+        "Piedras por todo el perímetro sin metal liso",
+        "Variable según tipo",
+        "0 tallas (no se puede cortar ni estirar)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Jarlink Lupa 30X 60X LED",
+      "badge": "Control Preventivo",
+      "bestFor": "Inspeccionar en casa si alguna microgarra del pavé se ha levantado o si una piedra baila",
+      "material": "Cuerpo de aluminio y plástico ABS con lentes ópticas dobles",
+      "sizesOrDimensions": "Doble aumento 30x (lente 22 mm) y 60x (lente 12 mm) plegable",
+      "finishOrPurity": "Iluminación LED integrada + luz ultravioleta de comprobación",
+      "priceRange": "10 € – 14 €",
+      "keySpecs": [
+        "Aumento real de 30x suficiente para ver garras abiertas o desgaste del oro",
+        "Luz LED blanca integrada para iluminar el interior del engaste sin sombras",
+        "Tamaño de bolsillo plegable con estuche protector"
+      ],
+      "pros": [
+        "Permite detectar una garra doblada antes de perder un diamante o moissanita",
+        "Muy económica y útil también para revisar sellos y contrastes 750/925"
+      ],
+      "cons": [
+        "A 60x la distancia focal es muy corta y requiere acercar mucho la lupa a la joya"
+      ],
+      "analysis": "La mayoría de piedras de un anillo micropavé no se caen de golpe: primero se afloja o dobla una de las cuatro microgarras tras un golpe leve o un ajuste de talla. Revisar el aro cada tres o cuatro meses con una lupa de joyero 30x con luz LED como la Jarlink te permite ver en segundos si falta simetría en alguna uña o si hay suciedad acumulada empujando la gema desde abajo.",
+      "queryES": "Jarlink lupa joyero 30x 60x LED",
+      "queryUS": "Jarlink jeweler loupe 30x 60x LED"
+    },
+    {
+      "name": "Connoisseurs Diamond Dazzle Stik",
+      "badge": "Limpieza Sin Riesgos",
+      "bestFor": "Limpiar diamantes, moissanitas y pavés delicados sin la vibración agresiva del ultrasonido",
+      "material": "Pincel aplicador con gel limpiador polimérico suave",
+      "sizesOrDimensions": "Formato bolígrafo portátil de uso múltiple",
+      "finishOrPurity": "Fórmula sin amoníaco segura para oro, platino y plata",
+      "priceRange": "12 € – 18 €",
+      "keySpecs": [
+        "Cerdas ultrafinas que alcanzan los huecos inferiores del pavé sin doblar garras",
+        "Polímeros que rellenan microarañazos superficiales del metal",
+        "Alternativa segura cuando el anillo tiene piedras pequeñas flojas"
+      ],
+      "pros": [
+        "No somete las microgarras a vibración ultrasónica que pueda soltar piedras",
+        "Devuelve el fuego a la parte trasera del pavé en dos minutos"
+      ],
+      "cons": [
+        "No sustituye la revisión mecánica en taller si notas que una piedra suena al moverla"
+      ],
+      "analysis": "Cuando un anillo con pavé pierde brillo, meterlo en una máquina de ultrasonidos casera puede terminar de expulsar una piedra que ya estaba ligeramente suelta. El pincel Connoisseurs Diamond Dazzle Stik limpia por arrastre suave entre las garras sin vibraciones, eliminando restos de crema o jabón que restan luz a las piedras pequeñas.",
+      "queryES": "Connoisseurs Diamond Dazzle Stik limpiador joyas",
+      "queryUS": "Connoisseurs Diamond Dazzle Stik jewelry cleaner"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-del-aro-al-cambiar-talla",
+      "heading": "Qué ocurre exactamente en las microgarras al agrandar o achicar un anillo",
+      "paragraphs": [
+        "Imagina un arco semicircular en el que has colocado diez piedras pequeñas en fila, cada una sujeta por cuatro diminutas uñas de oro o platino de apenas 0,4 milímetros de grosor. Ese engaste se talla calculando la curvatura exacta de la talla original del anillo.",
+        "Si un joyero corta la parte inferior lisa del brazo para agrandar el anillo dos tallas, al abrir el círculo fuerza también la curvatura de la parte superior engastada. La distancia entre las garras superiores aumenta una fracción de milímetro, suficiente para que el filetín de las gemas deje de hacer tope y quede holgura. Si se achica, ocurre lo contrario: las piedras se presionan unas contra otras y pueden saltar o astillarse."
+      ],
+      "bullets": [
+        "Agrandar más de 1 talla en pavé suele obligar al joyero a reajustar y reengastar piedra por piedra.",
+        "Los anillos eternity completos (piedras en los 360°) no tienen zona lisa de corte y no pueden redimensionarse.",
+        "En brazos ultrafinos (menos de 1,6 mm), la propia flexión al llevar bolsas pesadas va abriendo las garras con el tiempo."
+      ]
+    },
+    {
+      "id": "pave-micropave-vs-carril",
+      "heading": "Pavé, micropavé y carril: diferencias reales de seguridad diaria",
+      "paragraphs": [
+        "En el micropavé, el metal visible es mínimo para que las piedras parezcan flotar formando una alfombra continua de luz. Estéticamente es espectacular, pero deja los bordes de las gemas muy expuestos y cada piedra depende de granos de metal microscópicos.",
+        "El engaste en carril (channel setting) sustituye esas uñas individuales por dos paredes continuas de metal entre las que se encajan las piedras en una ranura interior. Al quedar protegidos los laterales de las gemas y no haber garras sobresalientes, el carril apenas se engancha en la ropa y soporta infinitamente mejor el desgaste cotidiano."
+      ],
+      "callout": {
+        "label": "Señal de alerta en el oído",
+        "text": "Acerca el anillo a tu oído y dale unos toquecitos suaves con la yema del dedo o un palillo de madera: si escuchas un clic metálico muy leve, hay al menos una piedra suelta."
+      }
+    },
+    {
+      "id": "alternativas-seguras-si-cambia-tu-talla",
+      "heading": "Qué hacer si tu anillo con pavé te queda grande o pequeño",
+      "paragraphs": [
+        "Si necesitas reducir entre media y una talla un anillo con pavé o eternity que te queda holgado, evita cortar el aro siempre que sea posible. Añadir dos pequeñas bolitas interiores de oro (llamadas tope o puente de ajuste) o utilizar un reductor transparente de TPU en espiral resuelve el giro sin alterar la geometría del engaste.",
+        "En el caso contrario —si el anillo te queda pequeño y lleva pavé en más de la mitad del aro— la solución más segura suele ser consultar si admite un ligero rebaje interior de 0,2 mm en la base lisa (solo si tiene suficiente grosor de metal) antes de forzar el diámetro."
+      ]
+    },
+    {
+      "id": "cada-cuanto-revisar-garras-joyero",
+      "heading": "Calendario de mantenimiento: cada cuánto revisar tus engastes",
+      "paragraphs": [
+        "Si llevas a diario un anillo de compromiso con brazo micropavé, conviene pasar por un taller de joyería una vez al año para que comprueben el apriete de las garras bajo microscopio y limpien los asientos con vapor profesional. Es un trámite rápido y mucho más barato que reponer un diamante o una moissanita perdida.",
+        "Además, evita dormir con anillos micropavé puestos (la fricción con las sábanas dobla las uñas finas) y quítatelos siempre en el gimnasio, la piscina o al hacer mudanzas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede cambiar la talla de un anillo con pavé en los laterales?",
+      "answer": "Si el pavé cubre menos de la mitad superior del aro (media alianza) y la parte inferior es lisa, normalmente puede ajustarse hasta media o una talla con mucho cuidado y reapretando todas las piedras después. Más de una talla conlleva alto riesgo de caída."
+    },
+    {
+      "question": "¿Por qué se caen más piedras de los anillos ultrafinos de compromiso?",
+      "answer": "Los brazos de 1,3 mm a 1,5 mm se ovalan con facilidad al agarrar manillas, bolsas o pesas. En cuanto el aro deja de ser perfectamente redondo, las microgarras se separan y sueltan las piedras laterales."
+    },
+    {
+      "question": "¿Es mala idea meter un anillo micropavé en un limpiador ultrasónico?",
+      "answer": "Sí, si no has comprobado antes que todas las piedras están firmes. La cavitación elimina muy bien la grasa, pero puede hacer vibrar y expulsar una gema cuya garra ya estuviera ligeramente floja."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-anillos-compromiso-moissanita-amazon",
+    "imolove-anillo-solitario-moissanita-analisis",
+    "mejores-alianzas-boda-oro-18k-9k",
+    "imolove-media-alianza-moissanita-eternity-analisis"
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "id": 176,
+  "slug": "como-distinguir-moissanita-circonita-diamante-lupa-tester",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "medidores-ajustadores-talla",
+  "title": "Cómo Distinguir Moissanita, Circonita y Diamante con Lupa y Tester",
+  "metaDescription": "La prueba definitiva de la doble refracción en facetas con lupa 30X y por qué los testers térmicos básicos marcan la moissanita como diamante.",
+  "primaryKeyword": "como distinguir moissanita circonita diamante lupa",
+  "secondaryKeywords": [
+    "doble refraccion moissanita 30x",
+    "tester termico vs electrico",
+    "peso especifico circonita",
+    "comprobar anillo en casa"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español basada en consultas reales sobre tallas, materiales, compromiso o cuidado de joyas.",
+  "amazonBrandsModels": [
+    "Presidium Multi Tester III",
+    "Jarlink Lupa 30X 60X LED"
+  ],
+  "ringSpecBadge": {
+    "material": "Diamante (C), Moissanita (SiC) y Circonita Cúbica (ZrO₂)",
+    "purityOrGrade": "Aumento mínimo recomendado: lupa triplete 10X–30X",
+    "recommendedWidth": "Observación en ángulo oblicuo sobre las facetas de la corona",
+    "sizeEquivalenceHint": "Tester dual (térmico + eléctrico) para separar diamante de SiC",
+    "keyAlert": "Un tester térmico barato siempre dará positivo en diamante frente a una moissanita"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-14",
+  "publishedAt": "2027-03-14",
+  "updatedAt": "2027-03-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 1226,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para distinguir diamante, moissanita y circonita en casa necesitas combinar una lupa de joyero (10X–30X) y un comprobador dual térmico-eléctrico. La circonita se delata por su baja conductividad térmica, bordes de faceta redondeados y mayor peso. La moissanita, en cambio, engaña a los testers térmicos básicos, por lo que debes buscar líneas dobles en las aristas del pabellón con la lupa o medir su conductividad eléctrica.",
+  "comparisonTable": {
+    "caption": "Propiedades ópticas y físicas para identificar diamante, moissanita y circonita cúbica",
+    "headers": [
+      "Propiedad",
+      "Diamante (natural / CVD)",
+      "Moissanita (SiC)",
+      "Circonita Cúbica (ZrO₂)"
+    ],
+    "rows": [
+      [
+        "Refracción óptica",
+        "Simple (monorrefringente)",
+        "Doble (birrefringente)",
+        "Simple (monorrefringente)"
+      ],
+      [
+        "Índice de refracción",
+        "2,42",
+        "2,65 – 2,69",
+        "2,15 – 2,18"
+      ],
+      [
+        "Fuego / dispersión",
+        "0,044 (equilibrado)",
+        "0,104 (muy arcoíris)",
+        "0,060 (destellos vivos)"
+      ],
+      [
+        "Dureza (escala Mohs)",
+        "10",
+        "9,25",
+        "8 – 8,5"
+      ],
+      [
+        "Tester térmico básico",
+        "Positivo",
+        "Falso positivo",
+        "Negativo"
+      ],
+      [
+        "Tester eléctrico",
+        "No conduce (excepto azul IIb)",
+        "Conductor eléctrico",
+        "No conduce"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Presidium Multi Tester III",
+      "badge": "Estándar de Taller",
+      "bestFor": "Separar con fiabilidad diamante de moissanita y simulantes sin dañar la gema",
+      "material": "Cuerpo ergonómico con punta retráctil termoconductora",
+      "sizesOrDimensions": "16,5 cm de longitud; punta de prueba de 0,6 mm",
+      "finishOrPurity": "Doble sensor térmico y de conductividad eléctrica",
+      "priceRange": "150 € – 210 €",
+      "keySpecs": [
+        "Distingue diamante, moissanita y metal/simulantes en una sola lectura",
+        "Punta retráctil con presión constante para evitar errores de contacto",
+        "Pantalla LED curva de lectura inmediata con aviso acústico de metal"
+      ],
+      "pros": [
+        "Evita el falso positivo clásico de los lápices térmicos baratos con la moissanita",
+        "Punta fina apta para piedras pequeñas desde 0,02 quilates"
+      ],
+      "cons": [
+        "Inversión elevada si solo necesitas comprobar un anillo de forma puntual"
+      ],
+      "analysis": "El Presidium Multi Tester III es el instrumento de referencia en compraventas y talleres de joyería porque integra dos mediciones en una misma punta: conductividad térmica (que descarta circonita, vidrio y zafiro blanco) y conductividad eléctrica (que separa el carburo de silicio de la moissanita frente al diamante). Su punta retráctil garantiza una presión uniforme sobre la tabla de la piedra, reduciendo las lecturas erráticas.",
+      "queryES": "presidium multi tester iii diamante moissanita",
+      "queryUS": "presidium multi tester iii"
+    },
+    {
+      "name": "Jarlink Lupa 30X 60X LED",
+      "badge": "Lupa Económica",
+      "bestFor": "Inspeccionar la doble refracción de la moissanita y posibles inscripciones en el filetín",
+      "material": "Aluminio plegable con lentes de vidrio óptico",
+      "sizesOrDimensions": "Lente principal 30X (22 mm) y secundaria 60X (12 mm)",
+      "finishOrPurity": "Iluminación LED blanca integrada",
+      "priceRange": "9 € – 14 €",
+      "keySpecs": [
+        "Doble aumento 30X y 60X en formato plegable de bolsillo",
+        "Luz LED incorporada para iluminar las facetas sin sombras",
+        "Incluye estuche protector para evitar arañazos en la lente"
+      ],
+      "pros": [
+        "Muy económica y suficiente para detectar líneas duplicadas en el pabellón",
+        "La luz LED integrada facilita observar el filetín sin necesitar lámpara de mesa"
+      ],
+      "cons": [
+        "La lente de 60X tiene una distancia focal muy corta y exige pulso firme"
+      ],
+      "analysis": "Si no quieres gastar en un comprobador electrónico profesional, una lupa plegable con luz LED como la Jarlink 30X/60X te permite realizar la inspección óptica más fiable en casa. Su aumento de 30X es ideal para mirar en ángulo a través de la corona hacia las aristas inferiores y comprobar si se desdoblan, un rasgo exclusivo de la moissanita frente al diamante y la circonita.",
+      "queryES": "jarlink lupa joyero 30x 60x led",
+      "queryUS": "jarlink 30x 60x illuminated jewelers loupe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "prueba-doble-refraccion-lupa-30x",
+      "heading": "La prueba de la doble refracción con lupa de 10X a 30X",
+      "paragraphs": [
+        "Tanto el diamante como la circonita cúbica pertenecen al sistema cristalino cúbico: la luz entra en la piedra y viaja a una sola velocidad, produciendo imágenes nítidas de las aristas internas. La moissanita (carburo de silicio), por el contrario, tiene estructura hexagonal y es fuertemente birrefringente: divide el rayo de luz incidente en dos haces.",
+        "Para observar este fenómeno, limpia bien el anillo y sujétalo bajo una luz blanca. Coloca la lupa a pocos centímetros del ojo y mira a través de las facetas inclinadas de la corona (no perpendicularmente por la tabla central) enfocando las aristas del pabellón y el culet en el fondo. Si ves cada línea duplicada, como una imagen fantasma paralela muy nítida, estás ante una moissanita."
+      ],
+      "bullets": [
+        "Diamante: aristas internas únicas y cortantes, con textura de filetín finamente facetado o con inscripción láser.",
+        "Moissanita: efecto de doble línea claramente visible al inclinar la piedra unos 30 grados bajo la lupa 30X.",
+        "Circonita cúbica: aristas únicas pero ligeramente redondeadas o blandas por su menor dureza al pulirse."
+      ]
+    },
+    {
+      "id": "por-que-falla-tester-termico-barato",
+      "heading": "Por qué los testers térmicos básicos marcan la moissanita como diamante",
+      "paragraphs": [
+        "Los comprobadores tipo bolígrafo económicos (como los Diamond Selector II genéricos) miden exclusivamente la velocidad a la que la piedra disipa el calor. El diamante es un conductor térmico excepcional, razón por la que estos aparatos pitan en verde frente a una circonita cúbica o un cristal, que son aislantes térmicos.",
+        "El problema surge porque el carburo de silicio (moissanita) también conduce el calor a una velocidad muy cercana a la del diamante. Un tester térmico puro no sabe distinguirlos y encenderá la luz de diamante en ambos casos. Para evitar ese engaño hace falta un equipo dual que añada un sensor de conductividad eléctrica: a temperatura ambiente, el diamante estándar es aislante eléctrico, mientras que la moissanita conduce la electricidad."
+      ],
+      "callout": {
+        "label": "Excepción de laboratorio",
+        "text": "Algunos diamantes azules naturales o tratados (tipo IIb) contienen boro y pueden dar lectura de conductividad eléctrica similar a la moissanita, aunque son extremadamente raros en joyería comercial."
+      }
+    },
+    {
+      "id": "trucos-caseros-peso-aliento-linea",
+      "heading": "Pruebas caseras complementarias: peso específico, vaho y prueba de la línea",
+      "paragraphs": [
+        "Si la piedra está suelta (sin engastar), la diferencia de densidad ayuda a descartar la circonita cúbica de inmediato. La circonita tiene un peso específico de unos 5,6 a 6,0 g/cm³, frente a los 3,52 g/cm³ del diamante y los 3,22 g/cm³ de la moissanita. En un mismo diámetro de 6,5 mm (talla brillante equivalente a 1 quilate de diamante), una circonita pesa alrededor de 1,75 quilates reales, casi un 75 % más.",
+        "Otras pruebas populares requieren cautela. La prueba del vaho —soplar aire caliente sobre la tabla limpia— funciona bien para separar circonita de diamante/moissanita: en las dos últimas la condensación desaparece en menos de un segundo por su alta conductividad térmica, mientras que en la circonita tarda entre dos y cuatro segundos. La prueba de leer una línea negra a través de la piedra solo es fiable en gemas sueltas sin engaste y bien talladas."
+      ]
+    },
+    {
+      "id": "cuando-acudir-gemologo-certificado",
+      "heading": "Cuándo conviene pedir una verificación gemológica profesional",
+      "paragraphs": [
+        "Las herramientas domésticas te permiten identificar con seguridad una circonita y detectar la birrefringencia de una moissanita, pero tienen un límite importante: ni la lupa 30X ni un tester dual distinguen un diamante natural de mina de un diamante cultivado en laboratorio (CVD o HPHT), ya que ambos comparten idéntica composición de carbono, dureza y conductividad.",
+        "Si has heredado una sortija de alto valor o vas a comprar una pieza de segunda mano sin certificado GIA o IGI, acude a un laboratorio gemológico acreditado. Mediante espectroscopía ultravioleta e infrarroja determinarán en minutos si el carbono es de origen natural o sintético y si ha recibido tratamientos de claridad o color."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿La prueba del agua sirve para saber si un diamante es verdadero?",
+      "answer": "No es fiable. Aunque el diamante (3,52 g/cm³) se hunde en el agua, la moissanita (3,22 g/cm³), la circonita (5,8 g/cm³) y el vidrio (2,5 g/cm³) también se hunden, y en un anillo montado influye además el peso del oro o la plata."
+    },
+    {
+      "question": "¿Qué aumento de lupa necesito para ver la doble refracción de la moissanita?",
+      "answer": "Con un triplete de 10X bien iluminado un ojo entrenado ya la percibe en piedras de más de 1 quilate, pero para principiantes una lupa de 20X o 30X con luz LED facilita muchísimo el enfoque de las aristas duplicadas."
+    },
+    {
+      "question": "¿Se puede rayar la circonita cúbica con el uso diario?",
+      "answer": "Sí. Con una dureza de 8 a 8,5 en la escala de Mohs, la circonita acaba redondeando las aristas de sus facetas y perdiendo brillo tras meses de roce con polvo de cuarzo, a diferencia de la moissanita (9,25) y el diamante (10)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-talla-anillo-amazon",
+    "mejores-reductores-ajustadores-talla-anillo",
+    "eiito-ajustador-invisible-anillos-analisis",
+    "como-medir-diametro-interior-anillo-regla-calibre"
+  ]
+}

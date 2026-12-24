@@ -1,0 +1,200 @@
+{
+  "id": 190,
+  "slug": "cuanto-cuesta-achicar-agrandar-anillo-oro-plata-joyeria",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "medidores-ajustadores-talla",
+  "title": "Cuánto Cuesta Achicar o Agrandar un Anillo en Joyería (y Límites)",
+  "metaDescription": "Rangos orientativos para ajustar oro 18k, oro blanco (con nuevo rodio) y plata 925, cuántas tallas admite un aro y cuándo usar reductor.",
+  "primaryKeyword": "cuanto cuesta achicar agrandar anillo joyeria",
+  "secondaryKeywords": [
+    "precio cambiar talla alianza espana",
+    "coste ajustar anillo mexico",
+    "cuantas tallas se puede subir",
+    "soldadura laser anillo"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español basada en consultas reales sobre tallas, materiales, compromiso o cuidado de joyas.",
+  "amazonBrandsModels": [
+    "Eiito Reductor Invisible",
+    "Anillero Metálico"
+  ],
+  "ringSpecBadge": {
+    "material": "Oro 18k/14k, oro blanco rodiado, plata 925 y platino",
+    "purityOrGrade": "Margen seguro habitual: ±2 tallas españolas",
+    "recommendedWidth": "Cañas lisas de 1,8 mm a 6 mm",
+    "sizeEquivalenceHint": "1 talla ES equivale a 1 mm de circunferencia (≈0,32 mm de diámetro)",
+    "keyAlert": "Los anillos eternity con piedras alrededor o de tungsteno no admiten corte ni estirado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-23",
+  "publishedAt": "2027-03-23",
+  "updatedAt": "2027-03-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1357,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Achicar un anillo liso en joyería cuesta entre 20 € y 45 € en plata u oro amarillo, y entre 45 € y 80 € en oro blanco porque requiere un nuevo baño de rodio. Agrandar suele costar entre 35 € y 95 € si exige añadir metal. En México o Latinoamérica, el rango ronda entre 400 y 1.500 MXN.",
+  "comparisonTable": {
+    "caption": "Coste orientativo y límites técnicos para cambiar la talla de un anillo en joyería",
+    "headers": [
+      "Material del anillo",
+      "Achicar (precio aprox.)",
+      "Agrandar (precio aprox.)",
+      "Límite seguro de tallas",
+      "Particularidad técnica"
+    ],
+    "rows": [
+      [
+        "Plata de ley 925",
+        "15 € – 30 € (300 – 600 MXN)",
+        "20 € – 40 € (400 – 800 MXN)",
+        "±2 a 3 tallas",
+        "Conduce rápido el calor; hay que proteger piedras sensibles"
+      ],
+      [
+        "Oro amarillo o rosa 18k",
+        "25 € – 45 € (500 – 900 MXN)",
+        "35 € – 75 € (700 – 1.400 MXN)",
+        "±2 tallas",
+        "Si se agranda más de 1 talla requiere insertar un tramo de oro 18k"
+      ],
+      [
+        "Oro blanco 18k",
+        "45 € – 75 € (900 – 1.500 MXN)",
+        "55 € – 95 € (1.100 – 1.800 MXN)",
+        "±2 tallas",
+        "Obligatorio pulir y aplicar baño de rodio completo tras la soldadura"
+      ],
+      [
+        "Platino 950",
+        "60 € – 100 €",
+        "80 € – 140 €",
+        "±1,5 a 2 tallas",
+        "Exige punto de fusión muy alto y soldadura láser especializada"
+      ],
+      [
+        "Tungsteno, titanio o cerámica",
+        "No viable",
+        "No viable",
+        "0 tallas",
+        "Metales extremadamente duros o frágiles; se sustituye la pieza"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Eiito Reductor Invisible de Anillos (Pack 12 uds)",
+      "badge": "Alternativa sin Taller",
+      "bestFor": "Ajustar un anillo que queda 0,5 o 1 talla grande sin cortar el oro ni borrar grabados",
+      "material": "TPU transparente de grado médico",
+      "sizesOrDimensions": "4 grosores compatibles con bandas de 1 mm a 10 mm",
+      "finishOrPurity": "Transparente mate discreto",
+      "priceRange": "7 € – 10 €",
+      "keySpecs": [
+        "Incluye formatos en espiral y clips insertables",
+        "Reduce entre media talla y una talla y media al instante",
+        "No raya la plata ni el baño de rodio del oro blanco"
+      ],
+      "pros": [
+        "Evita pagar 45 €–75 € en joyería si la holgura es estacional",
+        "Totalmente reversible: no altera el peso ni el grabado interior"
+      ],
+      "cons": [
+        "No sirve si el anillo te queda pequeño ni en holguras de más de 2 tallas"
+      ],
+      "analysis": "Antes de llevar una alianza nueva al taller para achicarla, conviene probar un reductor invisible de TPU como el kit de Eiito. Si tu dedo solo baila en invierno o has perdido algo de peso temporalmente, enrollar una espiral transparente en la base interior del aro soluciona el problema en segundos por menos de diez euros y mantiene intacto el grabado interior de la boda.",
+      "queryES": "eiito reductor invisible anillos",
+      "queryUS": "eiito invisible ring size adjuster"
+    },
+    {
+      "name": "Anillero Metálico Profesional 27 Piezas",
+      "badge": "Para Acertar Antes del Taller",
+      "bestFor": "Confirmar exactamente cuántas tallas necesitas subir o bajar antes de pedir presupuesto",
+      "material": "Acero inoxidable 304",
+      "sizesOrDimensions": "Tallas US 1–15 y equivalencia EU 41–76 mm",
+      "finishOrPurity": "Grabado láser de alta precisión",
+      "priceRange": "8 € – 12 €",
+      "keySpecs": [
+        "27 aros rígidos de 3 mm desmontables del cable",
+        "Permite comprobar el paso real por el nudillo",
+        "Doble escala internacional para comparar con tu joyero"
+      ],
+      "pros": [
+        "Te permite llegar a la joyería sabiendo el número exacto que quieres",
+        "Evita tener que ajustar dos veces el mismo anillo por error de cálculo"
+      ],
+      "cons": [
+        "Los aros de 3 mm requieren sumar media talla si tu anillo supera los 7 mm de ancho"
+      ],
+      "analysis": "Uno de los motivos por los que un ajuste en joyería sale más caro de lo previsto es pedir que lo achiquen a ojo y comprobar después que no pasa por el nudillo. Medir previamente en casa con un anillero metálico de acero te da la seguridad de encargar el cambio de talla exacto una sola vez.",
+      "queryES": "anillero metalico 27 piezas medidor talla",
+      "queryUS": "stainless steel ring sizer 27 pieces"
+    }
+  ],
+  "sections": [
+    {
+      "id": "precios-achicar-agrandar-anillo-segun-material",
+      "heading": "Por qué varía tanto el precio entre plata, oro amarillo y oro blanco",
+      "paragraphs": [
+        "Cuando pides presupuesto en un taller de joyería para cambiar la talla de un anillo, la mano de obra pesa más que el metal añadido. En un aro liso de plata 925 o de oro amarillo de 18 quilates, achicar consiste en abrir la caña con una sierra de pelo, retirar los milímetros sobrantes, cerrar los extremos y soldar. Tras repasar y pulir la unión, el coste habitual en España oscila entre 20 € y 45 €.",
+        "El salto de precio aparece con el oro blanco. Como este metal tiene un tono ligeramente grisáceo cálido bajo la superficie, cualquier corte o lijado elimina el acabado brillante original. Por eso, al terminar la soldadura el joyero debe desengrasar la pieza y sumergirla en una cuba electrolítica para darle un baño de rodio completo, lo que eleva la factura hasta los 45 €–75 € al achicar y hasta 95 € si hay que agrandar añadiendo oro."
+      ],
+      "bullets": [
+        "Agrandar con aporte de metal cuesta más que achicar porque incluye el peso en gramos de oro de 18k o platino añadido.",
+        "Los anillos con piedras cerca de la zona de trabajo (pavé o garras laterales) suben el presupuesto entre 15 € y 30 € porque hay que revisar o reengastar cada gema tras el ajuste.",
+        "Si el anillo lleva un grabado interior de fecha o nombre, achicar puede borrar parte del texto y requerirá volver a grabarlo."
+      ]
+    },
+    {
+      "id": "cuantas-tallas-se-puede-subir-o-bajar-un-anillo",
+      "heading": "Cuántas tallas se puede achicar o agrandar un anillo sin deformarlo",
+      "paragraphs": [
+        "La regla general de taller establece un margen seguro de dos tallas españolas hacia arriba o hacia abajo. En un solitario clásico o una alianza lisa, mover el diámetro dentro de ese rango mantiene la redondez natural de la circunferencia y no compromete la tensión de las garras que sujetan el diamante central.",
+        "Superar las dos o tres tallas de diferencia provoca que los hombros del anillo cambien de curvatura. Al abrir demasiado un aro con piedra central, las garras laterales se separan milimétricamente y la gema corre riesgo de aflojarse; al cerrarlo en exceso, la caña pierde su forma circular y las piedras pequeñas laterales pueden saltar."
+      ],
+      "callout": {
+        "label": "Anillos que nunca deben cortarse",
+        "text": "Las alianzas eternity (con diamantes en todo el contorno), los anillos de tungsteno, titanio o cerámica y las piezas huecas por dentro no admiten cambio de talla convencional."
+      }
+    },
+    {
+      "id": "soldadura-laser-vs-tradicional-y-bano-rodio",
+      "heading": "Soldadura láser frente a soplete tradicional: cuándo merece la pena",
+      "paragraphs": [
+        "La soldadura con soplete calienta todo el aro hasta alcanzar la temperatura de fusión de la soldadura, lo que obliga a desmontar gemas sensibles al calor como esmeraldas, ópalos, turquesas o perlas antes de empezar. Ese desmontaje y posterior engaste encarece la reparación y añade riesgo a piedras frágiles.",
+        "En talleres equipados con soldadora láser, el haz concentra la energía en un punto microscópico durante milisegundos, sin transmitir calor al resto de la sortija. Permite ajustar anillos de platino, oro con piedras delicadas montadas o piezas antiguas con esmalte sin desmontar nada, aunque su tarifa suele ser entre 15 € y 25 € superior al trabajo tradicional."
+      ]
+    },
+    {
+      "id": "cuando-usar-reductor-en-lugar-de-cortar-aro",
+      "heading": "Cuándo conviene usar un reductor temporal antes de pasar por el taller",
+      "paragraphs": [
+        "No todas las holguras justifican cortar una joya recién comprada. Nuestros dedos varían hasta media o una talla completa entre el frío del invierno y el calor húmedo del verano, o durante el embarazo y cambios de peso recientes.",
+        "Si el anillo te queda bien en julio pero notas que gira demasiado en enero, cortar el oro hará que en verano te oprima el nudillo. En esos casos, colocar un reductor invisible de TPU o silicona en la parte inferior del aro estabiliza el anillo por menos de diez euros y preserva el grosor y la estructura original de tu alianza."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede agrandar un anillo solo estirándolo sin cortar?",
+      "answer": "Únicamente en alianzas totalmente lisas, sin piedras ni grabados profundos, y solo hasta media o una talla como máximo mediante un lastrado o estirador mecánico en mandril. Aun así, estirar adelgaza ligeramente el grosor del aro, por lo que en piezas finas es preferible cortar e insertar metal."
+    },
+    {
+      "question": "¿Cuánto tarda una joyería en achicar o agrandar un anillo?",
+      "answer": "En un taller propio sin carga excesiva, un ajuste sencillo en oro amarillo o plata suele estar listo en 2 a 5 días laborables. Si la pieza requiere baño de rodio, soldadura láser o reengaste de piedras, el plazo habitual sube a una o dos semanas."
+    },
+    {
+      "question": "¿Qué hago si mi anillo es de tungsteno o acero y me queda grande?",
+      "answer": "El tungsteno y la cerámica no se pueden soldar ni estirar, y el acero inoxidable rara vez compensa el coste de corte en taller frente al precio de una pieza nueva. Si queda ligeramente holgado (media o una talla), la única solución práctica es usar un reductor interior de TPU."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-talla-anillo-amazon",
+    "mejores-reductores-ajustadores-talla-anillo",
+    "eiito-ajustador-invisible-anillos-analisis",
+    "como-medir-diametro-interior-anillo-regla-calibre"
+  ]
+}

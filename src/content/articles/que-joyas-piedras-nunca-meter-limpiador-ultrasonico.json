@@ -1,0 +1,206 @@
+{
+  "id": 44,
+  "slug": "que-joyas-piedras-nunca-meter-limpiador-ultrasonico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "limpieza-cuidado-joyas",
+  "title": "Qué Joyas y Piedras NUNCA Debes Meter en un Limpiador Ultrasónico",
+  "metaDescription": "Lista roja obligatoria antes de encender tu máquina de 42 kHz: esmeraldas tratadas, ópalos, perlas, turquesas, ámbar, plata oxidada y pavé frágil.",
+  "primaryKeyword": "que joyas nunca meter limpiador ultrasonico",
+  "secondaryKeywords": [
+    "ultrasonidos daña esmeraldas opalos",
+    "perlas limpiador ultrasonico peligro",
+    "pave ultrasonidos afloja piedras",
+    "guia seguridad ultrasonidos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español basada en consultas reales sobre tallas, materiales, compromiso o cuidado de joyas.",
+  "amazonBrandsModels": [
+    "Magnasonic MGUC500",
+    "Hagerty Fine Stones Clean"
+  ],
+  "ringSpecBadge": {
+    "material": "Gemas orgánicas, porosas o tratadas + engastes delicados",
+    "purityOrGrade": "Frecuencia típica 40 kHz – 45 kHz (cavitación)",
+    "recommendedWidth": "Solo apto para oro sólido, platino y gemas dureza ≥ 8 Mohs",
+    "sizeEquivalenceHint": "Temperatura segura de baño: tibia (30–40 °C), nunca hirviendo",
+    "keyAlert": "La cavitación microscópica fractura esmeraldas aceitadas y despega perlas"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "6 min de lectura",
+  "wordCount": 1240,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Nunca debes meter en un limpiador ultrasónico gemas porosas u orgánicas (perlas, ópalos, turquesas, ámbar, coral), piedras con inclusiones o rellenos de aceite y resina (esmeraldas, tanzanita, lapislázuli), joyas con piedras pegadas, plata con pátina oxidada intencionada ni anillos con pavé muy fino o garras flojas. La cavitación a 42 kHz puede fracturarlas, blanquearlas o soltar las gemas.",
+  "comparisonTable": {
+    "caption": "Semáforo de compatibilidad con limpiadores ultrasónicos (40–45 kHz)",
+    "headers": [
+      "Piedra o material",
+      "¿Apto para ultrasonidos?",
+      "Riesgo principal",
+      "Alternativa segura"
+    ],
+    "rows": [
+      [
+        "Diamante, moissanita y zafiro sin tratar",
+        "Sí (si el engaste está firme)",
+        "Solo si hay garras flojas o pavé muy fino",
+        "Baño ultrasónico breve o cepillo suave"
+      ],
+      [
+        "Esmeralda (natural o tratada)",
+        "Nunca",
+        "Expulsa el aceite de relleno y agrava fisuras",
+        "Paño húmedo y jabón neutro sin inmersión"
+      ],
+      [
+        "Ópalo y turquesa",
+        "Nunca",
+        "Choque térmico y pérdida de hidratación interna",
+        "Gamuza seca o ligeramente humedecida"
+      ],
+      [
+        "Perlas, nácar, coral y ámbar",
+        "Nunca",
+        "Despegado del vástago y erosión superficial",
+        "Paño suave tras cada uso"
+      ],
+      [
+        "Plata 925 envejecida (marcasita/oxidada)",
+        "No recomendado",
+        "Arranca la pátina oscura y suelta marcasitas",
+        "Paño impregnado específico para plata"
+      ],
+      [
+        "Anillos con baño de rodio o chapado fino",
+        "Precaución",
+        "Levanta baños débiles o microfisurados",
+        "Agua tibia, jabón neutro y secado rápido"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Hagerty Fine Stones Clean (Baño Suave)",
+      "badge": "Alternativa Segura",
+      "bestFor": "Limpiar en casa esmeraldas, ópalos, perlas, turquesas y gemas orgánicas sin vibración",
+      "material": "Solución líquida suave con glicerina y agentes no iónicos",
+      "sizesOrDimensions": "Tarro de 170 ml con cestillo de inmersión",
+      "finishOrPurity": "Fórmula sin amoníaco ni abrasivos",
+      "priceRange": "12 € – 17 €",
+      "keySpecs": [
+        "Diseñado específicamente para gemas porosas y orgánicas de baja dureza",
+        "Incluye cestillo plástico para evitar roces contra el fondo",
+        "Devuelve el lustre sin resecar el nácar ni disolver aceites protectores"
+      ],
+      "pros": [
+        "Seguro para las piezas que jamás pueden entrar en una cubeta ultrasónica",
+        "Aplicación rápida en dos minutos y aclarado sencillo con agua templada"
+      ],
+      "cons": [
+        "No elimina capas gruesas de grasa incrustada bajo diamantes tan rápido como el ultrasonido"
+      ],
+      "analysis": "Cuando tienes en el joyero anillos con ópalos, perlas cultivadas, turquesas o esmeraldas, el mejor limpiador ultrasónico es precisamente no usarlo. Un baño químico suave como Hagerty Fine Stones Clean sustituye la cavitación violenta por una inmersión controlada de pocos segundos. Su fórmula con glicerina evita que las gemas orgánicas pierdan humedad superficial y no ataca los adhesivos ni los rellenos de resina que estabilizan muchas piedras de color. Es el complemento obligatorio para quien ya posee una máquina de ultrasonidos y necesita separar qué piezas van a la cubeta y cuáles requieren trato delicado.",
+      "queryES": "hagerty fine stones clean limpiador joyas",
+      "queryUS": "hagerty fine stones jewelry cleaner"
+    },
+    {
+      "name": "Magnasonic MGUC500 Limpiador Ultrasónico",
+      "badge": "Solo Piedras Duras",
+      "bestFor": "Anillos de oro sólido o platino con diamantes, moissanita o zafiros bien engastados",
+      "material": "Cubeta de acero inoxidable SUS304 de 600 ml",
+      "sizesOrDimensions": "Frecuencia 42 kHz con 5 ciclos digitales (90–480 s)",
+      "finishOrPurity": "Temporizador automático con apagado de seguridad",
+      "priceRange": "45 € – 60 €",
+      "keySpecs": [
+        "Ondas de 42 kHz eficaces para desincrustar grasa bajo el pabellón",
+        "Cesta incluida para evitar que el metal toque directamente el acero de la cubeta",
+        "Ciclos cortos desde 90 segundos para minimizar vibración innecesaria"
+      ],
+      "pros": [
+        "Resultados de joyería en solitarios de diamante y alianzas lisas en menos de tres minutos",
+        "Permite elegir ciclos breves de 90 s para no castigar engastes delicados"
+      ],
+      "cons": [
+        "Totalmente contraindicado para gemas porosas, pegadas o con inclusiones tratadas"
+      ],
+      "analysis": "El Magnasonic MGUC500 es una referencia fiable en el hogar siempre que se respete su lista roja de materiales. Trabaja a 42 kHz, una frecuencia que genera millones de microburbujas capaces de arrancar restos de crema y jabón acumulados detrás de un diamante o entre los eslabones de una cadena de oro. Sin embargo, esa misma energía mecánica convierte en riesgo cualquier joya con fisuras internas, adhesivos o baja dureza. Úsalo con agua templada y ciclos cortos de 90 a 180 segundos solo tras revisar con lupa que ninguna garra esté suelta.",
+      "queryES": "magnasonic mguc500 limpiador ultrasonico",
+      "queryUS": "magnasonic professional ultrasonic jewelry cleaner mguc500"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-cavitacion-42-khz",
+      "heading": "Por qué los 42 kHz pueden destruir una piedra en segundos",
+      "paragraphs": [
+        "Un limpiador ultrasónico doméstico emite ondas de alta frecuencia —entre 40 y 45 kHz— que provocan cavitación: la formación y el colapso instantáneo de millones de burbujas microscópicas sobre la pieza sumergida.",
+        "Al implosionar, cada burbuja libera una microonda de choque. Sobre oro macizo y un diamante sin fisuras, ese impacto solo despega suciedad. Sobre una gema porosa, hidratada o con rellenos de aceite, la vibración actúa como un martillo microscópico que abre grietas o disuelve tratamientos estabilizadores."
+      ],
+      "callout": {
+        "label": "Regla de oro antes de sumergir",
+        "text": "Si no conoces con certeza la identidad de la piedra ni si ha recibido tratamientos de relleno o pegado, no la metas en la cubeta ultrasónica."
+      }
+    },
+    {
+      "id": "gemas-porosas-y-organicas-prohibidas",
+      "heading": "Gemas orgánicas, porosas y con agua interna: prohibición total",
+      "paragraphs": [
+        "Las gemas orgánicas tienen una dureza baja en la escala de Mohs (entre 2 y 4) y suelen fijarse mediante pegamentos epoxi o vástagos roscados. La vibración deshace el adhesivo y el agua caliente apaga el brillo.",
+        "En minerales porosos o hidratados como el ópalo, que contiene entre un 3 % y un 10 % de agua interna, los cambios térmicos y la cavitación provocan el craquelado interno con líneas blancas irreversibles."
+      ],
+      "bullets": [
+        "Perlas naturales, cultivadas y nácar: pierden lustre y pueden despegarse del perno.",
+        "Ópalos (blancos, negros o de fuego): alto riesgo de fractura por choque térmico y vibración.",
+        "Turquesas, malaquita y lapislázuli: absorben líquidos y detergentes, alterando su color.",
+        "Ámbar, coral y azabache: materiales blandos que se rayan, se opacan o se agrietan."
+      ]
+    },
+    {
+      "id": "esmeraldas-tanzanitas-y-piedras-tratadas",
+      "heading": "Esmeraldas, tanzanitas y gemas con relleno de fisuras",
+      "paragraphs": [
+        "Casi todas las esmeraldas comerciales presentan inclusiones llamadas jardín y reciben un tratamiento con aceite de cedro o resinas para mejorar su transparencia. El limpiador ultrasónico extrae ese aceite en segundos y deja las fisuras blancas y expuestas.",
+        "También entran en zona de peligro piedras sensibles como la tanzanita, la kunzita, el topacio tratado o los rubíes rellenos con vidrio de plomo. En estas piezas, un ciclo de tres minutos puede causar fracturas limpias o dejar huecos opacos."
+      ]
+    },
+    {
+      "id": "engastes-pave-plata-oxidada-y-banos",
+      "heading": "Engastes en pavé, marcasita, plata oxidada y chapados",
+      "paragraphs": [
+        "No todo el peligro reside en la piedra: la propia arquitectura del anillo puede fallar bajo ultrasonidos. Los anillos con micro-pavé (decenas de diamantes diminutos sujetos por granos mínimos de metal) pierden piedras con facilidad si alguna microgarra ya estaba debilitada por un golpe cotidiano.",
+        "Tampoco debes introducir anillos de plata 925 con acabado envejecido o ennegrecido a propósito, piezas con esmalte al fuego o sortijas antiguas con piedras pegadas sobre lámina metálica. La cavitación arranca la pátina oscura que da contraste al diseño y puede levantar baños de rodio u oro que presenten pequeños poros."
+      ],
+      "bullets": [
+        "Revisa siempre las garras con una lupa de 10x antes de usar la máquina.",
+        "No apoyes los anillos directamente sobre el fondo metálico de la cubeta: usa siempre la cesta plástica.",
+        "Evita que varias piezas choquen entre sí durante el ciclo de vibración."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo meter diamantes y moissanitas en un limpiador ultrasónico?",
+      "answer": "Sí, tanto el diamante (10 Mohs) como la moissanita (9,25 Mohs) resisten perfectamente la vibración ultrasónica, siempre que no tengan fisuras rellenas con vidrio y que el engaste esté firme. Revisa primero con buena luz que la piedra central no baile y evita ciclos largos en anillos con micro-pavé muy fino."
+    },
+    {
+      "question": "¿Qué pasa si metí por error un anillo con perlas o esmeralda?",
+      "answer": "Sácalo de inmediato, acláralo solo con agua tibia limpia si llevaba detergente y sécalo con un paño suave sin frotar. En el caso de una perla, comprueba que no se haya aflojado del vástago; si es una esmeralda y notas grietas blanquecinas, llévala a un joyero para realizar un reaceitado profesional."
+    },
+    {
+      "question": "¿Qué líquido usar en el limpiador ultrasónico para las piezas que sí son aptas?",
+      "answer": "Para oro y platino con diamantes o zafiros basta agua tibia destilada con una o dos gotas de lavavajillas neutro sin lejía ni amoníaco, o un concentrado específico para ultrasonidos. Nunca uses alcohol, acetona ni líquidos inflamables dentro de la cubeta porque los vapores pueden dañarla o provocar chispas eléctricas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-limpiadores-ultrasonicos-joyas-anillos",
+    "magnasonic-mguc500-limpiador-ultrasonico-analisis",
+    "hagerty-silver-clean-jewel-clean-analisis",
+    "como-limpiar-anillo-plata-925-ennegrecida-sin-rayar"
+  ]
+}

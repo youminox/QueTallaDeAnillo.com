@@ -1,0 +1,188 @@
+{
+  "id": 36,
+  "slug": "como-elegir-talla-anillo-inteligente-oura-galaxy-ring",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "anillos-inteligentes",
+  "title": "Cómo Elegir la Talla de un Anillo Inteligente (Oura, Galaxy, RingConn)",
+  "metaDescription": "En qué dedo miden mejor los sensores ópticos PPG, por qué las tallas de smart rings no coinciden con las US normales y cómo probar 24 h tu Sizing Kit.",
+  "primaryKeyword": "como elegir talla anillo inteligente oura galaxy",
+  "secondaryKeywords": [
+    "en que dedo llevar smart ring",
+    "por que pedir sizing kit",
+    "talla oura ring vs joyeria",
+    "ajuste sensores ppg dedo"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español basada en consultas reales sobre tallas, materiales, compromiso o cuidado de joyas.",
+  "amazonBrandsModels": [
+    "Oura Ring 4 Sizing Kit",
+    "RingConn Gen 2"
+  ],
+  "ringSpecBadge": {
+    "material": "Titanio con encapsulado interno en resina médica y sensores PPG",
+    "purityOrGrade": "Tallaje propio de cada fabricante (no equivale 1:1 a talla US)",
+    "recommendedWidth": "7 mm a 8 mm de ancho y 2,5 mm de grosor",
+    "sizeEquivalenceHint": "Prueba el Sizing Kit oficial durante 24 horas en el dedo índice",
+    "keyAlert": "Un smart ring holgado pierde lecturas de pulso y oxígeno en sangre por la noche"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1266,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para acertar la talla de un anillo inteligente (Oura Ring, Samsung Galaxy Ring o RingConn), nunca uses tu talla de joyería convencional: pide siempre el Sizing Kit oficial de la marca y llévalo puesto 24 horas seguidas en el dedo índice, corazón o anular. Debe quedar ceñido, sin girar al sacudir la mano, pero permitiendo retirarlo con agua y jabón.",
+  "comparisonTable": {
+    "caption": "Rango de tallas y particularidades de los principales anillos inteligentes",
+    "headers": [
+      "Modelo de Smart Ring",
+      "Rango de tallas",
+      "Protuberancias internas (sensores)",
+      "Dedo recomendado"
+    ],
+    "rows": [
+      [
+        "Oura Ring 4",
+        "Tallas 4 a 15 (propias Oura)",
+        "Sensores empotrados (interior liso)",
+        "Índice (primera opción), corazón o anular"
+      ],
+      [
+        "Samsung Galaxy Ring",
+        "Tallas 5 a 15 (propias Samsung)",
+        "Ligeros bultos de sensores ópticos",
+        "Índice o dedo con mejor ajuste estable"
+      ],
+      [
+        "RingConn Gen 2",
+        "Tallas 6 a 14 (propias RingConn)",
+        "Perfil interior ligeramente plano en base",
+        "Índice, corazón o anular"
+      ],
+      [
+        "Ultrahuman Ring Air",
+        "Tallas 5 a 14 (propias Ultrahuman)",
+        "Pequeña cúpula interior de sensores",
+        "Índice, corazón o anular"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Oura Ring 4 Sizing Kit Oficial",
+      "badge": "Paso Previo Imprescindible",
+      "bestFor": "Comprobar durante 24 horas la talla exacta de Oura Ring 4 antes de comprar el anillo definitivo",
+      "material": "Polímero rígido moldeado con las cotas exactas del Oura Ring 4",
+      "sizesOrDimensions": "12 probadores de la talla 4 a la 15 (ancho ~8 mm)",
+      "finishOrPurity": "Réplica de geometría interior lisa sin protuberancias",
+      "priceRange": "10 € (habitualmente reembolsables en crédito)",
+      "keySpecs": [
+        "Reproduce fielmente el ancho de 8 mm y grosor de 2,8 mm del modelo final",
+        "Permite dormir una noche completa para evaluar hinchazón nocturna",
+        "Válido exclusivamente para Oura Ring 4 (no usar con Gen 3)"
+      ],
+      "pros": [
+        "Evita devoluciones costosas por confundir tallas de joyería con tallas Oura",
+        "Te permite probar si prefieres el dedo índice o el anular durante tu rutina real"
+      ],
+      "cons": [
+        "El plástico tiene algo más de fricción contra la piel que el titanio pulido final"
+      ],
+      "analysis": "Pedir el Sizing Kit de Oura Ring 4 antes de encargar el anillo ahorra casi el 100 % de los errores de talla. Un anillo inteligente mide unos 8 mm de ancho, el doble que una alianza tradicional, y esa anchura adicional hace que apriete distinto al flexionar el dedo. Llevar el probador durante un día y una noche completos te confirmará si la talla elegida aguanta firme mientras duermes sin dejar marca dolorosa al despertar ni girar cuando mueves la mano durante el trabajo diario o al entrenar en el gimnasio.",
+      "queryES": "oura ring 4 sizing kit",
+      "queryUS": "oura ring 4 sizing kit"
+    },
+    {
+      "name": "RingConn Gen 2 Smart Ring",
+      "badge": "Alternativa Ultrafina Sin Suscripción",
+      "bestFor": "Quienes buscan un anillo inteligente más delgado y ligero (2 mm de grosor) para medir sueño y frecuencia cardíaca",
+      "material": "Aleación de titanio con recubrimiento resistente PVD",
+      "sizesOrDimensions": "Tallas 6 a 14; ancho de 6,8 mm y grosor de 2 mm",
+      "finishOrPurity": "Acabado PVD en negro, plata u oro; resistencia al agua 100 m",
+      "priceRange": "299 € – 329 €",
+      "keySpecs": [
+        "Uno de los perfiles más finos del mercado (2 mm) para mayor comodidad nocturna",
+        "Incluye detección de apnea del sueño y hasta 10–12 días de batería",
+        "Requiere usar su propio Sizing Kit previo al envío del anillo"
+      ],
+      "pros": [
+        "Sin cuota mensual de suscripción para ver tus métricas de salud",
+        "Su menor grosor reduce la sensación de separación entre dedos"
+      ],
+      "cons": [
+        "Su escala propia (6–14) no coincide exactamente con la de Oura ni con tallas US"
+      ],
+      "analysis": "El RingConn Gen 2 destaca por haber reducido el grosor a apenas 2 milímetros, lo que lo acerca mucho más a la ergonomía de un anillo convencional que otros smart rings más voluminosos. Al igual que ocurre con Samsung y Oura, su geometría interna ligeramente achatada busca impedir que el anillo gire mientras duermes para que los diodos PPG mantengan contacto constante con los capilares de la palma, evitando huecos de lectura en tus gráficas de sueño, variabilidad cardíaca, temperatura cutánea, estrés y oxígeno en sangre durante toda la noche.",
+      "queryES": "ringconn gen 2 smart ring",
+      "queryUS": "ringconn gen 2 smart ring"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-coinciden-con-talla-joyeria",
+      "heading": "Por qué las tallas de smart rings no coinciden con las de joyería",
+      "paragraphs": [
+        "Aunque los fabricantes numeran sus anillos del 4 al 15 igual que la escala estadounidense (US), sus medidas internas no siguen el estándar de un joyero. Cada marca diseña su propia carcasa de titanio para alojar baterías curvas, antenas Bluetooth y sensores ópticos, lo que altera milímetros clave del diámetro.",
+        "Además, un anillo de oro tradicional suele medir entre 2 mm y 4 mm de ancho, mientras que un anillo inteligente oscila entre 6,8 mm y 8,5 mm. Esa anchura extra genera mucha más fricción sobre la falange: aunque el diámetro en papel coincida con tu talla US, un smart ring suele pedir media o una talla más que tu alianza habitual."
+      ],
+      "bullets": [
+        "Un Sizing Kit de Oura Gen 3 no sirve para Oura Ring 4 (el Gen 4 eliminó los bultos internos).",
+        "El kit de Samsung Galaxy Ring tampoco es intercambiable con el de RingConn o Ultrahuman.",
+        "No uses medidores metálicos de joyería fina para encargar un anillo inteligente."
+      ]
+    },
+    {
+      "id": "en-que-dedo-llevan-mejores-sensores",
+      "heading": "En qué dedo miden mejor los sensores ópticos PPG",
+      "paragraphs": [
+        "Los anillos inteligentes leen la frecuencia cardíaca, la variabilidad (HRV) y el oxígeno en sangre mediante fotopletismografía (PPG) en la cara palmar del dedo, donde las arterias digitales están más cerca de la piel. Para lograr lecturas limpias sin huecos en la gráfica nocturna, el aro necesita contacto firme y estable.",
+        "El dedo índice suele ser la primera recomendación de Oura y Samsung porque presenta una base carnosa uniforme, menos propensa a que el anillo gire al mover la mano. Como alternativa válida funcionan muy bien el dedo corazón y el anular."
+      ],
+      "callout": {
+        "label": "Evita el meñique y el pulgar",
+        "text": "El dedo meñique suele tener menos riego capilar estable y el aro gira con facilidad; el pulgar cambia demasiado de diámetro al agarrar objetos y hace incómodo un anillo de 8 mm de ancho."
+      }
+    },
+    {
+      "id": "regla-de-las-24-horas-sizing-kit",
+      "heading": "La prueba de las 24 horas con el Sizing Kit: qué debes notar",
+      "paragraphs": [
+        "El mayor error al recibir el Sizing Kit es probárselo cinco minutos, ver que entra cómodo y confirmar el pedido. Los dedos cambian de volumen a lo largo del día: por la mañana al despertar suelen estar más hinchados tras la retención nocturna, y por la tarde en reposo pueden estar más finos.",
+        "Ponte el probador candidato durante 24 horas completas, incluyendo una noche de sueño y una ducha o lavado de manos. Cierra el puño con fuerza: si ves un hueco de luz entre el anillo y la parte superior del dedo, es demasiado grande; si te deja una hendidura morada o te cuesta quitarlo incluso con jabón, sube una talla."
+      ]
+    },
+    {
+      "id": "que-hacer-entre-dos-tallas-smart-ring",
+      "heading": "Qué talla elegir si dudas entre dos números del probador",
+      "paragraphs": [
+        "A diferencia de la joyería clásica —donde ante la duda se redondea hacia arriba—, en un smart ring sin medias tallas conviene priorizar el contacto del sensor. Si la talla menor entra por el nudillo y sale con agua y jabón, dará mejores métricas nocturnas.",
+        "Si la talla menor aprieta demasiado en tu dedo índice pero la siguiente queda suelta, cambia de dedo: muchas personas logran el ajuste ideal en el dedo corazón o anular."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar un reductor de silicona en un anillo inteligente?",
+      "answer": "Solo con mucha precaución en la parte superior del aro (el dorso), nunca tapando los sensores ópticos de la cara interna ni bloqueando los pines de carga. Si colocas un reductor en la zona de los diodos LED o interfieres con los contactos magnéticos, el anillo dejará de medir el pulso y el sueño correctamente."
+    },
+    {
+      "question": "¿Cómo se nota la diferencia entre el probador de plástico y el anillo de titanio?",
+      "answer": "El probador del Sizing Kit está hecho de plástico mate, que ofrece algo más de agarre contra la piel seca que el acabado interior liso de resina médica de un Oura o Galaxy Ring real. Por eso, en el uso diario el anillo definitivo deslizará un poco más fácil sobre el nudillo."
+    },
+    {
+      "question": "¿Qué pasa si adelgazo o se me hinchan los dedos en verano?",
+      "answer": "Los anillos inteligentes no se pueden agrandar ni achicar en joyería porque contienen electrónica sellada y baterías curvas. La estrategia más práctica es elegir una talla que puedas alternar entre dos dedos: por ejemplo, que en invierno te quede perfecta en el dedo índice y en verano puedas pasarla al anular."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-anillos-inteligentes-calidad-precio",
+    "oura-ring-4-analisis-opiniones",
+    "samsung-galaxy-ring-analisis-opiniones",
+    "ultrahuman-ring-air-analisis-opiniones"
+  ]
+}

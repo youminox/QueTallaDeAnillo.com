@@ -1,0 +1,193 @@
+{
+  "id": 102,
+  "slug": "perfiles-alianzas-matrimoniales-media-cana-plana-almendrada",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "anillos-oro-moissanita-compromiso",
+  "title": "Perfiles de Alianzas: Media Caña, Plana, Almendrada y Biselada",
+  "metaDescription": "Comparamos la sensación táctil entre dedos, los reflejos de luz y la resistencia a marcas de cada perfil geométrico de alianza matrimonial.",
+  "primaryKeyword": "perfiles alianzas boda media cana plana almendrada",
+  "secondaryKeywords": [
+    "alianza media cana clasica",
+    "alianza plana contemporanea",
+    "alianza biselada confort",
+    "cual perfil es mas comodo"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español basada en consultas reales sobre tallas, materiales, compromiso o cuidado de joyas.",
+  "amazonBrandsModels": [
+    "Argyor Alianza Media Caña 18k",
+    "Argyor Alianza Bicolor"
+  ],
+  "ringSpecBadge": {
+    "material": "Oro 18k (750), Oro 9k (375) y Platino 950",
+    "purityOrGrade": "Sección transversal exterior e interior (Comfort-Fit)",
+    "recommendedWidth": "3 mm a 4,5 mm para uso diario sin molestias",
+    "sizeEquivalenceHint": "Los perfiles planos ajustan más que los almendrados en igual talla",
+    "keyAlert": "Si nunca has llevado anillos, prioriza interior abombado (comfort-fit) frente a interior plano"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-27",
+  "publishedAt": "2027-01-27",
+  "updatedAt": "2027-01-27",
+  "readTime": "6 min de lectura",
+  "wordCount": 1179,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia entre los perfiles de alianzas matrimoniales está en el corte transversal del aro: la media caña clásica es curva por fuera y plana o ligeramente abombada por dentro; la plana ofrece líneas rectas arquitectónicas pero se siente más ceñida; la almendrada (comfort-fit) redondea ambos lados para maximizar la comodidad; y la biselada aporta facetas laterales que resisten mejor los golpes.",
+  "comparisonTable": {
+    "caption": "Comparativa de los cuatro perfiles principales de alianzas de boda",
+    "headers": [
+      "Perfil de alianza",
+      "Forma exterior / interior",
+      "Comodidad entre dedos",
+      "Reflejo de luz",
+      "Ajuste de talla"
+    ],
+    "rows": [
+      [
+        "Media caña clásica",
+        "Exterior curvo / interior plano o suave",
+        "Muy alta (clásica)",
+        "Brillo suave y continuo",
+        "Estándar (talla exacta)"
+      ],
+      [
+        "Plana (Flat)",
+        "Exterior recto / interior plano",
+        "Media (cantos más marcados)",
+        "Reflejo espejo amplio y moderno",
+        "Suele pedir +0,5 talla en anchos >= 5 mm"
+      ],
+      [
+        "Almendrada (Comfort-Fit)",
+        "Exterior curvo / interior muy abombado",
+        "Máxima (desliza sin pellizcar)",
+        "Brillo envolvente",
+        "Puede sentirse 0,5 talla más suelta"
+      ],
+      [
+        "Biselada",
+        "Centro plano / bordes en ángulo 45°",
+        "Alta (sin aristas vivas)",
+        "Doble contraste mate-brillo",
+        "Estándar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Argyor Alianza Media Caña Clásica Oro 18k",
+      "badge": "Perfil Tradicional",
+      "bestFor": "Quienes buscan una alianza atemporal de 3,5 mm o 4 mm cómoda para toda la vida",
+      "material": "Oro amarillo o blanco de 18 quilates (ley 750)",
+      "sizesOrDimensions": "Anchos de 3 mm, 3,5 mm y 4 mm; tallas ES 7 a 30",
+      "finishOrPurity": "Pulido espejo con interior confort opcional",
+      "priceRange": "320 € – 520 €",
+      "keySpecs": [
+        "Sección clásica de media caña que no engancha en bolsillos ni tejidos",
+        "Fabricación española contrastada en 750 milésimas",
+        "Fácil de agrandar o achicar en taller si cambia tu talla con los años"
+      ],
+      "pros": [
+        "Disimula mejor los microarañazos diarios que una superficie totalmente plana",
+        "Se adapta con naturalidad a los dedos contiguos sin rozar"
+      ],
+      "cons": [
+        "Estética más tradicional si buscas un look minimalista contemporáneo"
+      ],
+      "analysis": "La media caña de Argyor en oro de 18 quilates representa el equilibrio más probado en joyería nupcial. Al carecer de aristas exteriores, los golpes contra pomos de puertas o mesas resbalan por la curvatura sin dejar mellas marcadas en los bordes. Es la recomendación más segura si uno de los dos miembros de la pareja no está acostumbrado a llevar sortijas a diario.",
+      "queryES": "argyor alianza media cana oro 18k",
+      "queryUS": "18k gold classic dome wedding band"
+    },
+    {
+      "name": "Argyor Alianza Bicolor Biselada Oro 18k",
+      "badge": "Diseño Moderno",
+      "bestFor": "Parejas que desean bordes definidos y contraste de acabados sin la rigidez de una alianza plana",
+      "material": "Oro amarillo y oro blanco de 18 quilates",
+      "sizesOrDimensions": "Ancho 4 mm a 4,5 mm; grosor 1,3 mm",
+      "finishOrPurity": "Centro satinado mate con biseles laterales pulidos",
+      "priceRange": "410 € – 640 €",
+      "keySpecs": [
+        "Bordes biselados a 45 grados que suavizan el contacto entre dedos",
+        "Combinación de acabado mate central y cantos brillantes",
+        "Interior ligeramente abombado para facilitar la entrada por el nudillo"
+      ],
+      "pros": [
+        "Aporta estética moderna protegiendo los cantos frente a abolladuras",
+        "El doble acabado disimula el desgaste en el centro de la banda"
+      ],
+      "cons": [
+        "Más compleja de modificar de talla que una media caña lisa"
+      ],
+      "analysis": "Si te atrae la limpieza geométrica de las alianzas planas pero temes que sus esquinas rectas te resulten incómodas al cerrar el puño, un modelo biselado como el bicolor de Argyor resuelve el dilema. Los chaflanes laterales reflejan la luz en ángulos distintos y eliminan la arista viva que suele clavarse en el dedo meñique o corazón.",
+      "queryES": "argyor alianza bicolor oro 18k",
+      "queryUS": "two tone beveled wedding band 18k"
+    }
+  ],
+  "sections": [
+    {
+      "id": "perfil-media-cana-clasica",
+      "heading": "Media caña: el estándar atemporal que mejor envejece",
+      "paragraphs": [
+        "El perfil de media caña —conocido en inglés como classic dome o D-shape— es una bóveda suave en el exterior combinada con una cara interior plana o suavemente redondeada. Su éxito durante décadas no es casual: al no tener vértices pronunciados, el aro se desliza con facilidad al meter la mano en el bolsillo o al ponerte unos guantes.",
+        "Desde el punto de vista de la luz, su curvatura continua crea una línea de brillo elegante y discreta que no resulta estridente. Además, los pequeños arañazos inevitables del uso diario se reparten sobre la superficie curva y llaman mucho menos la atención que en un plano perfecto."
+      ]
+    },
+    {
+      "id": "perfil-plano-contemporaneo",
+      "heading": "Alianza plana: estética arquitectónica y cómo afecta a la talla",
+      "paragraphs": [
+        "La alianza plana (flat profile) presenta paredes rectas tanto en la cara exterior como en los laterales y el interior, formando una sección rectangular. Es el perfil favorito en joyería contemporánea y masculina porque proyecta un reflejo de espejo amplio, limpio y muy gráfico.",
+        "Sin embargo, exige prestar atención a dos detalles prácticos: comodidad y talla. Al apoyar toda su anchura plana contra la piel sin curvatura de escape, retiene más humedad al lavarse las manos y produce una sensación de mayor presión sobre el dedo. Por esa razón, si eliges una alianza plana de 5 mm o más de ancho, suele ser aconsejable subir media talla respecto a lo que usarías en una media caña."
+      ],
+      "callout": {
+        "label": "Cuidado con los cantos vivos",
+        "text": "En oro de 18k, las esquinas de 90 grados de una alianza totalmente plana son el punto más vulnerable a pequeñas mellas si golpeas una barra de gimnasio o una superficie metálica."
+      }
+    },
+    {
+      "id": "perfil-almendrado-comfort-fit",
+      "heading": "Almendrada o comfort-fit: máxima ergonomía para uso 24/7",
+      "paragraphs": [
+        "El perfil almendrado (también llamado court o comfort-fit) es abombado tanto por fuera como por dentro, dibujando una sección similar a una almendra o elipse. Al reducir la superficie de metal que toca directamente la piel en el centro del aro, el anillo respira mejor y se desliza sobre el nudillo con mucha menos fricción.",
+        "Es el perfil más recomendable si tienes los nudillos ligeramente más anchos que la base del dedo o si te preocupa la sensación de agobio en verano. Ten en cuenta que, en un anillero estándar plano, un perfil almendrado puede sentirse alrededor de media talla más holgado, por lo que conviene probarlo en una anchura equivalente antes de encargar el grabado."
+      ]
+    },
+    {
+      "id": "perfil-biselado-y-combinados",
+      "heading": "Alianza biselada: el punto medio entre modernidad y resistencia",
+      "paragraphs": [
+        "El perfil biselado toma la base de una alianza plana pero rebaja sus dos bordes exteriores en un ángulo de 45 grados. Este sencillo detalle constructivo transforma por completo la experiencia de uso: conservas la franja central plana —ideal para acabados satinados, cepillados o efecto hielo— mientras eliminas el roce incómodo contra los dedos vecinos.",
+        "A nivel mecánico, los biseles desvían los impactos laterales mucho mejor que un canto recto, manteniendo la silueta definida durante años. Si además se fabrica con interior comfort-fit (plano por fuera, biselado en los bordes y abombado por dentro), obtienes probablemente el diseño más equilibrado del mercado actual."
+      ],
+      "bullets": [
+        "Para dedos cortos o finos: media caña o almendrada de 2,5 mm a 3,5 mm para estilizar la mano.",
+        "Para manos grandes o estilo moderno: biselada o plana con interior confort de 4 mm a 5 mm.",
+        "Para combinar con anillo de compromiso: elige un perfil de altura similar (1,3 mm–1,6 mm) para que ambos aros queden alineados sin escalón."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es el perfil de alianza más cómodo si nunca llevo anillos?",
+      "answer": "El perfil almendrado (comfort-fit) o una media caña con interior abombado de entre 3 mm y 4 mm de ancho. Al no tener bordes rectos ni apoyar de plano sobre toda la piel, te olvidas de que lo llevas puesto en pocos días."
+    },
+    {
+      "question": "¿Cambia la talla del anillo según el perfil elegido?",
+      "answer": "Sí. Un perfil plano e interior recto abarca más piel y suele requerir media talla más que una alianza almendrada del mismo ancho, especialmente a partir de los 5 mm."
+    },
+    {
+      "question": "¿Se puede cambiar el perfil de una alianza ya comprada?",
+      "answer": "Un joyero puede redondear ligeramente los cantos de una alianza plana gruesa para suavizarla o pulir una media caña, pero no puede convertir una alianza fina plana en una almendrada profunda sin refundir el oro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-anillos-compromiso-moissanita-amazon",
+    "imolove-anillo-solitario-moissanita-analisis",
+    "mejores-alianzas-boda-oro-18k-9k",
+    "imolove-media-alianza-moissanita-eternity-analisis"
+  ]
+}

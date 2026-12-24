@@ -1,0 +1,207 @@
+{
+  "id": 130,
+  "slug": "alergia-niquel-anillos-metales-hipoalergenicos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "guia-tallas-materiales-tendencias",
+  "title": "Alergia al Níquel en Anillos: Los Metales 100% Hipoalergénicos",
+  "metaDescription": "Cómo identificar dermatitis por contacto bajo el anillo y lista verificada de metales seguros: titanio grado 23, platino, oro 18k sin níquel y silicona.",
+  "primaryKeyword": "alergia niquel anillos metales hipoalergenicos",
+  "secondaryKeywords": [
+    "dermatitis contacto anillo",
+    "metales sin niquel joyeria",
+    "titanio grado implante anillo",
+    "oro blanco con paladio"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español basada en consultas reales sobre tallas, materiales, compromiso o cuidado de joyas.",
+  "amazonBrandsModels": [
+    "Anillo Titanio Hipoalergénico",
+    "Enso Rings Silicona Médica"
+  ],
+  "ringSpecBadge": {
+    "material": "Titanio Grado 23 (Ti-6Al-4V ELI), Platino 950, Niobio y Oro 18k con Paladio",
+    "purityOrGrade": "Biocompatibilidad ASTM F136 / Norma europea REACH (< 0,2 µg/cm²/semana)",
+    "recommendedWidth": "Caña interior comfort-fit para evitar acumulación de humedad y jabón",
+    "sizeEquivalenceHint": "Evita tallas demasiado ceñidas: la fricción más el sudor aceleran la liberación de iones",
+    "keyAlert": "El acero inoxidable 316L contiene entre un 10 % y un 14 % de níquel; aunque es estable, no es 100 % libre de níquel"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-13",
+  "publishedAt": "2027-02-13",
+  "updatedAt": "2027-02-13",
+  "readTime": "7 min de lectura",
+  "wordCount": 1374,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si un anillo te provoca picor, enrojecimiento o descamación justo bajo el aro, el culpable casi siempre es la dermatitis alérgica de contacto por níquel. Los únicos materiales realmente seguros para pieles muy sensibilizadas son el titanio grado implante (Grado 23 o ASTM F136), el platino 950, el niobio puro, el oro amarillo de 18 quilates y la silicona de grado médico.",
+  "comparisonTable": {
+    "caption": "Nivel de seguridad y composición de los metales más usados en anillos",
+    "headers": [
+      "Material / Aleación",
+      "Contenido en níquel",
+      "Seguridad hipoalergénica",
+      "Matiz importante para el comprador"
+    ],
+    "rows": [
+      [
+        "Titanio Grado 23 (Ti-6Al-4V ELI)",
+        "0 % (libre de níquel)",
+        "Máxima (grado quirúrgico)",
+        "No se puede cortar fácilmente en urgencias médicas ni reajustar de talla"
+      ],
+      [
+        "Platino 950 (Pt 950)",
+        "0 % (aleado con rutenio o iridio)",
+        "Máxima",
+        "Metal noble denso; no necesita baño de rodio para mantenerse blanco"
+      ],
+      [
+        "Oro Amarillo 18k (750)",
+        "0 % (plata y cobre)",
+        "Muy alta",
+        "El oro blanco convencional de 18k sí puede llevar níquel si no especifica paladio"
+      ],
+      [
+        "Plata de Ley 925",
+        "0 % (aleada con cobre)",
+        "Alta (salvo baños baratos)",
+        "El recubrimiento de rodio o las soldaduras económicas pueden contener trazas"
+      ],
+      [
+        "Acero Inoxidable 316L",
+        "10 % – 14 % (encapsulado)",
+        "Media-Alta",
+        "Tolerado por la mayoría, pero desaconsejado en alergias severas"
+      ],
+      [
+        "Silicona Médica (Platino-Curada)",
+        "0 % (sin metales)",
+        "Máxima",
+        "Ideal para deporte, trabajo manual o brotes activos de dermatitis"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Anillo Titanio Puro o Grado 23 Comfort-Fit",
+      "badge": "Metal Más Seguro",
+      "bestFor": "Alianzas diarias para personas con dermatitis severa al níquel o al cobalto",
+      "material": "Titanio macizo grado implante (libre de níquel y plomo)",
+      "sizesOrDimensions": "Anchos de 2 mm a 8 mm; tallas ES 8–28 / US 4–14",
+      "finishOrPurity": "Pulido espejo o cepillado mate sin recubrimientos químicos",
+      "priceRange": "18 € – 45 €",
+      "keySpecs": [
+        "Aleación biocompatible sin níquel ni cadmio",
+        "Perfil interior abombado (comfort-fit) que reduce la retención de humedad",
+        "Peso ultraligero (aproximadamente la mitad que el acero inoxidable)",
+        "Alta resistencia a la corrosión frente a sudor, cloro y gel hidroalcohólico"
+      ],
+      "pros": [
+        "Biocompatibilidad idéntica a la utilizada en implantes médicos",
+        "No cambia de color ni mancha la piel de verde o negro"
+      ],
+      "cons": [
+        "No admite agrandado ni reducción de talla en joyería tradicional"
+      ],
+      "analysis": "Para quien sufre brotes de eccema cada vez que estrena una sortija, el titanio macizo sin recubrimientos es la apuesta más fiable y asequible del mercado. A diferencia de los anillos de latón bañados o del oro blanco aleado con níquel, el titanio forma una capa pasiva de óxido superficial que impide cualquier reacción química con el sudor ácido de la piel. Conviene elegir un diseño con interior redondeado para que el aire circule mejor y el jabón no quede atrapado bajo la banda.",
+      "queryES": "anillo titanio puro hipoalergenico sin niquel",
+      "queryUS": "pure titanium ring hypoallergenic nickel free"
+    },
+    {
+      "name": "Enso Rings Anillo de Silicona Médica",
+      "badge": "Alternativa Sin Metal",
+      "bestFor": "Gimnasio, verano, turnos sanitarios o descanso de la piel tras un brote alérgico",
+      "material": "Silicona de grado médico curada con platino",
+      "sizesOrDimensions": "Anchos desde 2,5 mm (Thin) hasta 6,6 mm (Classic)",
+      "finishOrPurity": "Canales interiores de ventilación transpirables",
+      "priceRange": "20 € – 38 €",
+      "keySpecs": [
+        "Cero contenido metálico y ausencia total de látex",
+        "Canales internos en relieve que evacuan el sudor y el agua",
+        "Sistema de rotura segura (anti-avulsión) ante enganches mecánicos",
+        "Acabados metálicos visuales sin usar metal real"
+      ],
+      "pros": [
+        "Elimina al 100 % la exposición a iones metálicos y el roce rígido",
+        "Permite llevar alianza mientras sana una dermatitis previa"
+      ],
+      "cons": [
+        "Estética casual que no sustituye a una joya formal de oro o platino"
+      ],
+      "analysis": "Muchos compradores con alergia al níquel cometen el error de volver a ponerse otro anillo metálico antes de que la barrera cutánea se haya recuperado por completo. Los anillos de silicona médica Enso incorporan microcanales de ventilación en la cara interior para mantener el dedo seco incluso durante el entrenamiento o el lavado frecuente de manos, evitando la maceración de la piel.",
+      "queryES": "enso rings anillo silicona medica",
+      "queryUS": "enso rings silicone ring medical grade"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-reconocer-alergia-niquel-vs-irritacion-jabon",
+      "heading": "Cómo distinguir la alergia al níquel de la dermatitis por humedad o jabón",
+      "paragraphs": [
+        "No todas las rojeces debajo de un anillo responden a una alergia inmunológica. Con mucha frecuencia, el problema empieza como una dermatitis irritativa simple: al lavarnos las manos, restos de jabón alcalino, gel hidroalcohólico o crema hidratante quedan atrapados entre la cara interna de la sortija y la piel.",
+        "La irritación por humedad suele mejorar en 48 horas si secas bien el dedo tras cada lavado y dejas respirar la zona por la noche. En cambio, la alergia verdadera al níquel es una hipersensibilidad retardada de tipo IV: el sudor corroe mínimamente la aleación, libera iones de níquel y el sistema inmunitario responde con picor intenso, pequeñas vesículas, piel agrietada o placas descamativas que persisten o reaparecen a las pocas horas de volver a colocar el anillo."
+      ],
+      "bullets": [
+        "Mancha verde o negra sin picor: suele ser oxidación del cobre de la plata o el bronce con tu pH cutáneo, no alergia.",
+        "Picor, calor local y ampollas pequeñas: signo claro de dermatitis alérgica de contacto.",
+        "El níquel es acumulativo: puedes tolerar una sortija durante meses hasta que un desgaste del baño deja expuesto el metal base."
+      ]
+    },
+    {
+      "id": "trampa-oro-blanco-y-acero-inoxidable",
+      "heading": "La trampa del oro blanco, el rodio y el acero inoxidable 316L",
+      "paragraphs": [
+        "Existe la creencia extendida de que basta con comprar oro auténtico o acero quirúrgico para olvidarse de las alergias. Sin embargo, el oro puro de 24 quilates es demasiado blando para sortijas de uso diario y siempre se alea con otros metales. Mientras el oro amarillo de 18k suele mezclarse con plata fina y cobre, el oro blanco tradicional —especialmente en piezas antiguas o de importación estadounidense de 14k— utiliza níquel para blanquear el tono dorado.",
+        "Cuando ese anillo de oro blanco lleva un baño superficial de rodio, el metal queda aislado al principio. El problema surge entre uno y dos años después: el roce diario desgasta el rodio y el níquel entra en contacto directo con el dedo. Si buscas oro blanco hipoalergénico, exige por escrito que la aleación sea oro blanco con paladio, o da el salto directo al platino 950."
+      ],
+      "callout": {
+        "label": "Ojo con el acero 316L",
+        "text": "Aunque se comercialice como acero quirúrgico hipoalergénico, el 316L contiene entre un 10 % y un 14 % de níquel fuertemente ligado en su estructura cristalina. La mayoría de personas lo tolera, pero si tienes alergia diagnosticada con pruebas epicutáneas, conviene evitarlo."
+      }
+    },
+    {
+      "id": "metales-100-hipoalergenicos-verificados",
+      "heading": "Lista verificada de metales y materiales 100 % libres de níquel",
+      "paragraphs": [
+        "Para elegir una alianza o anillo de diario sin sorpresas, la clave no está en los reclamos comerciales genéricos, sino en verificar la ficha técnica de la aleación. Estos son los cuatro materiales de referencia en dermatología y alta joyería:"
+      ],
+      "bullets": [
+        "Titanio Grado 23 (Ti-6Al-4V ELI) o Titanio Puro Grado 1/2: completamente inerte, ligero y exento de níquel.",
+        "Platino 950 (Pt 950): se alea con un 5 % de rutenio, iridio o tungsteno; es blanco natural, denso y no requiere baños galvánicos.",
+        "Niobio: metal refractario similar al titanio que puede anodizarse en colores oscuros o azulados sin tintes ni recubrimientos.",
+        "Oro amarillo u oro rosa de 18k (750) certificado bajo normativa europea REACH: libres de níquel en joyería europea contrastada."
+      ]
+    },
+    {
+      "id": "cuidados-y-ajuste-para-pieles-sensibles",
+      "heading": "Cómo elegir el ancho y la talla para evitar brotes en pieles atópicas",
+      "paragraphs": [
+        "Incluso con un anillo de platino o titanio puro, un mal tallaje puede reactivar la inflamación. Las bandas muy anchas (7 mm u 8 mm) cubren más superficie cutánea y dificultan la evaporación del sudor, creando un microclima húmedo que debilita la barrera lipídica del dedo.",
+        "Opta siempre por perfiles interiores abombados (comfort-fit), que reducen la superficie de contacto plana contra la piel, y elige una talla que permita un ligero paso de aire sin bailar. Retira el anillo para fregar, aplicar cremas o ducharte, y seca por completo tanto el dedo como el interior del aro antes de volver a ponértelo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El esmalte de uñas transparente en el interior del anillo cura la alergia?",
+      "answer": "No es una solución definitiva. Una capa de esmalte transparente puede aislar temporalmente el metal durante unos días en una emergencia, pero el sudor y el lavado de manos la descascarillan rápido y los propios acrilatos del esmalte también pueden irritar una piel ya inflamada."
+    },
+    {
+      "question": "¿La plata de ley 925 tiene níquel?",
+      "answer": "La plata de ley 925 auténtica se compone de un 92,5 % de plata pura y un 7,5 % de cobre, por lo que no contiene níquel en su aleación base. No obstante, algunas piezas de bisutería bañada en plata o cierres y soldaduras de baja calidad sí pueden incorporar níquel como capa intermedia."
+    },
+    {
+      "question": "¿Qué hago si mi anillo de compromiso de oro blanco me da alergia?",
+      "answer": "Tienes dos opciones en un taller de joyería: volver a darle un baño de rodio grueso cada 12 o 18 meses para sellar la aleación, o encargar un forrado interior (camisa interna) con una lámina fina de platino o paladio para que el oro blanco no toque tu piel."
+    }
+  ],
+  "relatedSlugs": [
+    "como-saber-talla-anillo-en-casa-sin-medidor",
+    "tabla-equivalencias-tallas-anillos-espana-usa-mexico-europa",
+    "equivalencia-tallas-anillos-latinoamerica-chile-argentina-colombia-peru",
+    "como-averiguar-talla-anillo-pareja-en-secreto"
+  ]
+}

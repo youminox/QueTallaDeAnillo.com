@@ -1,0 +1,263 @@
+{
+  "id": 111,
+  "slug": "presidium-diamond-mate-tester-diamantes-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "medidores-ajustadores-talla",
+  "title": "Presidium Diamond Mate: Análisis del Tester de Diamantes",
+  "metaDescription": "Analizamos el comprobador térmico Presidium Diamond Mate-A para distinguir diamantes reales de circonitas, sus límites ante moissanita y alternativas.",
+  "primaryKeyword": "presidium diamond mate tester diamantes",
+  "secondaryKeywords": [
+    "comprobador diamantes profesional",
+    "tester termico diamantes",
+    "presidium pdmt",
+    "verificar diamante real"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y recomendar modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Presidium Diamond Mate-A",
+    "Presidium Multi Tester III (PMuT)",
+    "HMKIS Diamond Selector II"
+  ],
+  "ringSpecBadge": {
+    "material": "Punta termoeléctrica retráctil de precisión (0,6 mm)",
+    "purityOrGrade": "Distingue diamante natural/lab frente a circonita, zafiro blanco y cristal",
+    "recommendedWidth": "Apto para gemas montadas desde 0,02 quilates",
+    "sizeEquivalenceHint": "Incluye alerta acústica de contacto metálico para anillos con garras pequeñas",
+    "keyAlert": "No distingue diamante de moissanita por conductividad térmica; para eso necesitas el PMuT III"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-01",
+  "publishedAt": "2027-02-01",
+  "updatedAt": "2027-02-01",
+  "readTime": "11 min de lectura",
+  "wordCount": 2219,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Presidium Diamond Mate-A (PDMT-A) es el comprobador térmico de bolsillo más fiable en Amazon para separar al instante diamantes reales de circonitas cúbicas, cristal o zafiros blancos en anillos montados. Su punto débil es que reacciona igual ante la moissanita; si compras anillos de segunda mano o necesitas detectar moissanita, sube al Presidium Multi Tester III.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica entre el Presidium Diamond Mate-A y sus 3 alternativas principales en Amazon",
+    "headers": [
+      "Modelo",
+      "Tecnología de detección",
+      "¿Detecta moissanita?",
+      "Grosor de punta",
+      "Alimentación",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Presidium Diamond Mate-A (PDMT-A)",
+        "Conductividad térmica",
+        "No (la marca como diamante)",
+        "0,6 mm retráctil",
+        "3 pilas AAA o adaptador",
+        "140 € – 175 €"
+      ],
+      [
+        "Presidium Multi Tester III (PMuT)",
+        "Térmica + conductividad eléctrica",
+        "Sí (LED diferenciado)",
+        "0,6 mm retráctil",
+        "3 pilas AAA o USB/adaptador",
+        "280 € – 340 €"
+      ],
+      [
+        "HMKIS Diamond Selector II",
+        "Conductividad térmica básica",
+        "No (la marca como diamante)",
+        "~1,0 mm fija",
+        "1 pila 9V",
+        "18 € – 28 €"
+      ],
+      [
+        "Presidium Gem Tester II (PGT II)",
+        "Conductividad térmica calibrada",
+        "No (pero separa gemas de color)",
+        "0,7 mm retráctil",
+        "2 pilas AA o adaptador",
+        "210 € – 260 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Presidium Diamond Mate-A (PDMT-A)",
+      "badge": "Modelo Analizado",
+      "bestFor": "Joyeros, compraventa rápida y particulares que quieren descartar circonitas con fiabilidad profesional",
+      "material": "Carcasa ergonómica ABS engomada con punta retráctil de cobre-aleación",
+      "sizesOrDimensions": "160 x 21 x 30 mm; peso 45 g sin pilas; punta de 0,6 mm",
+      "finishOrPurity": "Calibración de fábrica sin rueda de ajuste manual",
+      "priceRange": "140 € – 175 €",
+      "keySpecs": [
+        "Calentamiento inicial en menos de 10 segundos",
+        "Alarma sonora si la punta toca accidentalmente el engaste metálico",
+        "Punta termoeléctrica retráctil que asegura presión constante sobre la faceta",
+        "Barra de LED verdes con pitido continuo al confirmar diamante"
+      ],
+      "pros": [
+        "Sin calibración manual: no depende de ajustar una rueda según la temperatura ambiente",
+        "Punta fina de 0,6 mm apta para diamantes pavé pequeños desde 0,02 quilates",
+        "Alerta de metal integrada que evita falsos positivos al rozar las garras del anillo"
+      ],
+      "cons": [
+        "No diferencia el diamante de la moissanita sintética",
+        "Precio muy superior al de los selectores genéricos de 20 euros"
+      ],
+      "analysis": "El Presidium Diamond Mate-A resuelve el mayor defecto de los comprobadores térmicos baratos: la inconsistencia en la presión manual y los falsos positivos provocados por la temperatura ambiente. Gracias a su punta retráctil accionada por resorte de apenas 0,6 milímetros, ejerce siempre la misma fuerza perpendicular sobre la tabla de la piedra, incluso en solitarios pequeños o alianzas pavé donde un selector grueso resbala hacia el metal. Al no requerir ajustar manualmente una rueda de luces según el tamaño de la gema o el calor de la sala, cualquier usuario obtiene lecturas repetibles en diez segundos. Su único límite físico es la propia termodinámica: mide conductividad térmica, un parámetro en el que la moissanita iguala al diamante. Si tu objetivo es descartar circonitas cúbicas, vidrio o espinelas con precisión profesional de joyería, cumple sin fallos; si temes cruzarte con moissanitas, necesitarás dar el salto a un equipo dual.",
+      "queryES": "presidium diamond mate a tester diamantes",
+      "queryUS": "presidium diamond mate a tester pdmt"
+    },
+    {
+      "name": "Presidium Multi Tester III (PMuT)",
+      "badge": "Solución Dual Diamante + Moissanita",
+      "bestFor": "Compradores de segunda mano, casas de empeño y quienes necesitan separar diamante de moissanita",
+      "material": "Carcasa ergonómica con punta retráctil dual térmico-eléctrica",
+      "sizesOrDimensions": "165 x 25 x 38 mm; pantalla LED multicolor de 3 resultados",
+      "finishOrPurity": "Diferencia Diamante, Moissanita y Simulante en una sola lectura",
+      "priceRange": "280 € – 340 €",
+      "keySpecs": [
+        "Combina conductividad térmica y eléctrica en la misma sonda",
+        "Indicador visual diferenciado para Diamante, Moissanita y Metal/Simulante",
+        "Punta retráctil de 0,6 mm para gemas desde 0,02 quilates",
+        "Apagado automático tras 10 minutos de inactividad"
+      ],
+      "pros": [
+        "Elimina por completo el punto ciego de los tester térmicos frente a la moissanita",
+        "Misma ergonomía rápida y sin calibración manual que el Diamond Mate-A",
+        "Reconoce tanto diamantes naturales como diamantes de laboratorio (CVD/HPHT)"
+      ],
+      "cons": [
+        "Cuesta prácticamente el doble que el Diamond Mate-A",
+        "La sonda eléctrica requiere que la piedra esté bien limpia y seca para leer sin fallos"
+      ],
+      "analysis": "El Presidium Multi Tester III es el hermano mayor que corrige la única carencia del Diamond Mate-A en el mercado actual. Dado que la moissanita de alta pureza se ha popularizado enormemente en anillos de compromiso y presenta una conductividad térmica casi idéntica a la del diamante, cualquier comprobador térmico puro siempre dará luz verde ante ella. El PMuT añade una segunda comprobación de conductividad eléctrica en el mismo toque de punta: la moissanita es semiconductora eléctrica mientras que el diamante natural o de laboratorio es aislante. En menos de tres segundos el LED se ilumina en verde para diamante o en azul/ámbar para moissanita, sin necesidad de cambiar de aparato ni aplicar geles conductores. Es una inversión elevada para un uso ocasional en casa, pero resulta prácticamente obligatoria si compras o tasas sortijas vintage y de segunda mano entre particulares donde abundan las imitaciones modernas.",
+      "queryES": "presidium multi tester iii pmut diamantes moissanita",
+      "queryUS": "presidium multi tester iii pmut diamond moissanite"
+    },
+    {
+      "name": "HMKIS Diamond Selector II",
+      "badge": "Alternativa Económica",
+      "bestFor": "Uso doméstico esporádico para descartar circonitas o cristal en bisutería básica",
+      "material": "Plástico rígido estándar con sonda térmica fija",
+      "sizesOrDimensions": "160 x 40 x 22 mm; funciona con pila cuadrada de 9V",
+      "finishOrPurity": "Calibración manual mediante rueda lateral según temperatura y quilates",
+      "priceRange": "18 € – 28 €",
+      "keySpecs": [
+        "Escala de 9 LED con pitido al alcanzar la zona roja de diamante",
+        "Incluye bandeja metálica pequeña para probar piedras sueltas",
+        "Precio muy accesible para comprobaciones puntuales en casa"
+      ],
+      "pros": [
+        "Cuesta seis veces menos que el Presidium Diamond Mate-A",
+        "Suficiente para separar rápidamente una circonita cúbica de un diamante grande"
+      ],
+      "cons": [
+        "Exige recalibrar la rueda lateral cada vez que cambia la temperatura de la habitación",
+        "La punta fija de 1 mm resbala fácil en piedras pequeñas y tarda más en calentar"
+      ],
+      "analysis": "El HMKIS Diamond Selector II es el clásico comprobador económico que domina los listados de Amazon por debajo de los treinta euros. Frente al Presidium Diamond Mate-A juega en otra liga de construcción y precisión, pero cumple si solo quieres verificar un par de anillos familiares en casa sin gastar más de cien euros. Su principal inconveniente es la curva de aprendizaje y la sensibilidad ambiental: antes de cada prueba debes contar cuántas luces encender en la rueda lateral según el tamaño estimado de la piedra y la temperatura de la sala, ya que si la calibración inicial queda alta marcará un zafiro o incluso un cristal grueso como si fuera diamante. Además, su punta térmica no es retráctil y resulta bastante más ancha, por lo que en engastes pavé finos exige mucho pulso para no tocar el oro y falsear la lectura.",
+      "queryES": "hmkis diamond selector ii comprobador diamantes",
+      "queryUS": "hmkis diamond selector ii tester"
+    },
+    {
+      "name": "Presidium Gem Tester II (PGT II)",
+      "badge": "Para Gemas de Color",
+      "bestFor": "Coleccionistas que además de diamantes quieren identificar zafiros, rubíes, esmeraldas y topacios",
+      "material": "Unidad de mesa compacta con lápiz térmico conectado por cable",
+      "sizesOrDimensions": "Base de 165 x 77 x 75 mm con dial analógico a color",
+      "finishOrPurity": "Dial calibrado para 16 tipos de gemas según conductividad térmica",
+      "priceRange": "210 € – 260 €",
+      "keySpecs": [
+        "Dial analógico de aguja que señala zonas de diamante, zafiro, esmeralda, cuarzo o vidrio",
+        "Lápiz ligero con punta retráctil de 0,7 mm",
+        "Disco de calibración integrado para vidrio y simulantes"
+      ],
+      "pros": [
+        "No se limita a decir sí o no al diamante: orienta sobre zafiros, rubíes y aguamarinas",
+        "Lápiz unido por cable muy cómodo para sesiones largas sobre mesa de trabajo"
+      ],
+      "cons": [
+        "Tampoco separa diamante de moissanita",
+        "Más voluminoso para llevar en el bolsillo que el Diamond Mate-A"
+      ],
+      "analysis": "Si tu joyero o tu colección no se limita a solitarios de diamante y sueles comprar anillos con zafiros, rubíes, esmeraldas, aguamarinas o topacios, el Presidium Gem Tester II ofrece mucha más información diagnóstica que el Diamond Mate-A. En lugar de una simple luz verde de aprobado o suspenso, su aguja analógica recorre un arco graduado con las bandas de conductividad térmica de las principales gemas naturales de joyería. Así puedes saber al instante si un zafiro azul vintage heredado es corindón real, espinela sintética o simple vidrio coloreado. Conserva la precisión de la punta retráctil de Presidium y el aviso acústico de contacto metálico para evitar errores en garras pequeñas, aunque sacrifica la portabilidad de bolsillo por una base de escritorio conectada por cable y sigue compartiendo exactamente la misma limitación térmica frente a la moissanita sintética o de laboratorio.",
+      "queryES": "presidium gem tester ii pgt ii",
+      "queryUS": "presidium gem tester ii pgt ii"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-diamond-mate",
+      "heading": "Cómo funciona el Presidium Diamond Mate-A y por qué es tan preciso",
+      "paragraphs": [
+        "El diamante posee una conductividad térmica excepcionalmente alta —unas cinco veces superior a la del cobre y decenas de veces mayor que la de la circonita cúbica o el vidrio—. El Presidium Diamond Mate-A aprovecha esta propiedad física mediante una micro-punta calefactada que transfiere un pulso de calor hacia la gema en el instante del contacto.",
+        "Mientras la punta toca la tabla de la piedra, un sensor interno mide a qué velocidad cae la temperatura en el extremo metálico. Si el calor se disipa de golpe, el procesador enciende la barra verde y emite un pitido continuo indicando diamante. Al incorporar una punta retráctil calibrada por muelle, elimina el error humano de apretar más o menos fuerte, garantizando que el contacto térmico sea idéntico en cada medición."
+      ],
+      "bullets": [
+        "Tiempo de precalentamiento: listo en menos de 10 segundos tras encenderlo.",
+        "Grosor de punta (0,6 mm): permite tocar diamantes montados de hasta 0,02 quilates sin rozar las garras.",
+        "Sensor de metal: si la punta resbala hacia el oro o la plata de la montura, pita de forma intermitente para avisar del error."
+      ]
+    },
+    {
+      "id": "limite-moissanita-diamante-lab",
+      "heading": "El límite real: moissanita frente a diamantes naturales y de laboratorio",
+      "paragraphs": [
+        "Conviene aclarar dos conceptos que generan mucha confusión antes de comprar el Presidium Diamond Mate-A. En primer lugar, este tester dará positivo exactamente igual tanto ante un diamante natural de mina como ante un diamante creado en laboratorio (CVD o HPHT). Esto no es un fallo: químicamente y térmicamente ambos son carbono cristalino puro y tienen exactamente la misma conductividad.",
+        "El verdadero punto ciego del Diamond Mate-A es la moissanita (carburo de silicio). Como su conductividad térmica es casi indistinguible de la del diamante, cualquier comprobador exclusivamente térmico marcará verde ante una moissanita moderna. Para separarlas necesitarás combinarlo con una lupa 10X buscando la doble refracción de las aristas interiores de la moissanita, o dar el salto al Presidium Multi Tester III."
+      ],
+      "callout": {
+        "label": "Nota sobre diamantes tratados o recubiertos",
+        "text": "En gemas de zafiro o circonita recubiertas con una capa ultrafina de carbono tipo diamante (DLC), la lectura térmica suele fallar o fluctuar, por lo que conviene inspeccionar siempre la piedra también con lupa."
+      }
+    },
+    {
+      "id": "consejos-uso-anillos-montados",
+      "heading": "Cómo usar el comprobador paso a paso en anillos sin falsos positivos",
+      "paragraphs": [
+        "Incluso un equipo profesional como el Presidium Diamond Mate-A puede arrojar lecturas erráticas si la piedra está sucia o si sujetas mal el anillo. La grasa de los dedos, los restos de crema de manos y el jabón seco actúan como aislantes térmicos sobre la tabla del diamante, frenando el paso del calor y provocando un falso negativo.",
+        "Antes de medir un anillo usado, límpialo con agua tibia, jabón neutro y un cepillo suave, y sécalo por completo con un paño sin pelusas. Sujeta el anillo por el aro metálico con la mano desnuda —nunca con guantes de látex o tela, porque el cuerpo humano cierra el circuito de detección metálica— y apoya la punta completamente perpendicular a 90 grados sobre la faceta plana central."
+      ]
+    },
+    {
+      "id": "cuando-merece-pena-frente-rivales",
+      "heading": "Cuándo merece la pena el Diamond Mate-A frente a modelos de 20 € o el PMuT III",
+      "paragraphs": [
+        "Si solo vas a comprobar una vez en la vida un par de sortijas heredadas con piedras grandes, gastar más de 140 euros en el Diamond Mate-A difícilmente se amortiza: un selector básico de 20 euros o una visita rápida a un tasador local te sacará de dudas. En cambio, el PDMT-A brilla si compras joyería vintage en subastas, revisas lotes en mercadillos o trabajas en tienda y necesitas velocidad sin recalibrar ruedas.",
+        "Por su parte, si tu actividad implica comprar anillos de compromiso de segunda mano entre particulares, el sobrecoste hasta el Presidium Multi Tester III es la decisión más inteligente: hoy en día existen moissanitas incoloras de excelente talla que engañan a la vista y a cualquier tester térmico puro."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: qué revisar antes de pedir tu tester de diamantes en Amazon",
+    "paragraphs": [
+      "Al buscar el Presidium Diamond Mate-A en Amazon España o Estados Unidos, verifica siempre que la caja incluya la funda protectora rígida, el disco metálico de prueba de simulantes y el certificado de garantía del fabricante. Existen dos versiones habituales del modelo clásico (PDMT-A y el antiguo PDMT-C con batería recargable); la versión A con tres pilas AAA estándar suele resultar más práctica a largo plazo porque evita que una batería interna degradada deje inutilizable el lápiz tras un par de años en el cajón.",
+      "Evalúa también el tamaño mínimo de las piedras que sueles revisar. Los selectores genéricos de bajo coste montan puntas fijas de 1 milímetro que resbalan con facilidad en alianzas eternity o medias alianzas pavé. La punta retráctil de 0,6 milímetros de Presidium marca una diferencia tangible en piedras de 1,5 mm a 2 mm de diámetro, reduciendo los errores por contacto con el oro blanco o el platino.",
+      "Por último, recuerda que ningún comprobador electrónico portátil emite un certificado gemológico oficial ni distingue entre diamante natural extraído de mina y diamante sintético HPHT/CVD. Utiliza el tester térmico o dual para filtrar simulantes (circonita, cristal, zafiro blanco, moissanita) y, ante una pieza de alto valor, combina siempre la prueba electrónica con una inspección bajo lupa de 10X o 30X."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Presidium Diamond Mate-A distingue entre diamante natural y diamante de laboratorio?",
+      "answer": "No. Tanto el diamante natural como el de laboratorio (CVD o HPHT) están compuestos por carbono puro con idéntica conductividad térmica, por lo que ambos darán lectura positiva de diamante. Separar origen natural y sintético requiere equipos de espectroscopía de laboratorio."
+    },
+    {
+      "question": "¿Por qué el tester pita de forma intermitente al tocar el diamante?",
+      "answer": "El pitido rápido e intermitente es la alerta de contacto metálico: significa que la punta ha resbalado ligeramente o está tocando una garra de oro o platino del engaste. Levanta el lápiz, limpia la tabla de la piedra y vuelve a apoyar la punta exactamente a 90 grados en el centro."
+    },
+    {
+      "question": "¿Puede dañar o rayar el comprobador la superficie del diamante o de una circonita?",
+      "answer": "No. La punta está fabricada en una aleación metálica mucho más blanda que el diamante (10 en la escala de Mohs) e incluso que la circonita cúbica (8,5), y su mecanismo retráctil amortigua la presión para no dañar ni siquiera gemas más blandas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-talla-anillo-amazon",
+    "mejores-reductores-ajustadores-talla-anillo",
+    "eiito-ajustador-invisible-anillos-analisis",
+    "como-medir-diametro-interior-anillo-regla-calibre"
+  ]
+}

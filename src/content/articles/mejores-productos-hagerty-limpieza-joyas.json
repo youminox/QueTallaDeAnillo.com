@@ -1,0 +1,260 @@
+{
+  "id": 205,
+  "slug": "mejores-productos-hagerty-limpieza-joyas",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "limpieza-cuidado-joyas",
+  "title": "Limpiadores Hagerty: Guía de Baños, Gamuzas y Líquido Ultrasónico",
+  "metaDescription": "Qué producto de Hagerty corresponde a cada metal y gema: Silver Clean, Jewel Clean, Fine Stones Clean (perlas/esmeraldas) y gamuzas.",
+  "primaryKeyword": "productos hagerty limpieza joyas comparativa",
+  "secondaryKeywords": [
+    "hagerty silver cloth jewel cloth",
+    "concentrado ultrasonico hagerty",
+    "hagerty perlas delicadas",
+    "marca hagerty joyeria"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) orientada a comparar y recomendar modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Hagerty Silver Clean",
+    "Hagerty Jewel Clean",
+    "Hagerty Fine Stones Clean",
+    "Hagerty Silver Cloth"
+  ],
+  "ringSpecBadge": {
+    "material": "Baños químicos por inmersión y algodón impregnado 100 %",
+    "purityOrGrade": "Fórmulas específicas por metal (plata 925, oro 18k, gemas orgánicas)",
+    "recommendedWidth": "Cestillo interior apto para anillos de 1 mm a 14 mm",
+    "sizeEquivalenceHint": "Botes estándar de 170 ml para anillos, pendientes y cadenas finas",
+    "keyAlert": "Nunca sumerjas perlas, ópalos, turquesas ni plata envejecida en Silver Clean"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-01",
+  "publishedAt": "2027-04-01",
+  "updatedAt": "2027-04-01",
+  "readTime": "10 min de lectura",
+  "wordCount": 2004,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para elegir el limpiador Hagerty adecuado debes fijarte en el metal y la gema de tu joya: Silver Clean elimina el sulfuro negro de la plata 925 en segundos, Jewel Clean devuelve el brillo al oro, platino y diamantes, Fine Stones Clean protege perlas y esmeraldas sin ácidos agresivos, y la gamuza Silver Cloth mantiene el lustre diario en seco.",
+  "comparisonTable": {
+    "caption": "Comparativa de los 4 productos clave de Hagerty para limpieza de joyas",
+    "headers": [
+      "Producto Hagerty",
+      "Formato",
+      "Metales y gemas aptos",
+      "Tiempo de acción",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Hagerty Silver Clean",
+        "Baño líquido 170 ml con cestillo",
+        "Plata de ley 925 y baño de plata sin gemas porosas",
+        "5 – 10 segundos",
+        "10 € – 14 €"
+      ],
+      [
+        "Hagerty Jewel Clean",
+        "Baño líquido 170 ml con cepillo",
+        "Oro amarillo/blanco, platino, diamantes, zafiros y rubíes",
+        "2 minutos",
+        "11 € – 15 €"
+      ],
+      [
+        "Hagerty Fine Stones Clean",
+        "Baño suave 170 ml",
+        "Perlas, esmeraldas, ópalos, turquesas y coral",
+        "2 minutos",
+        "11 € – 16 €"
+      ],
+      [
+        "Hagerty Silver Cloth",
+        "Gamuza impregnada 30 × 45 cm",
+        "Plata 925, plata envejecida y mantenimiento en seco",
+        "Frotado suave en seco",
+        "9 € – 13 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Hagerty Silver Clean",
+      "badge": "Rey para Plata 925",
+      "bestFor": "Anillos y cadenas de plata maciza ennegrecidos por oxidación o sulfuro",
+      "material": "Solución química reductora de sulfuro de plata",
+      "sizesOrDimensions": "Bote de boca ancha de 170 ml con cesta extraíble",
+      "finishOrPurity": "Fórmula sin abrasivos mecánicos; no raya el pulido espejo",
+      "priceRange": "10 € – 14 €",
+      "keySpecs": [
+        "Cesta perforada integrada para sumergir varios anillos a la vez sin mancharse",
+        "Acción ultrarrápida de 5 a 10 segundos sobre el óxido oscuro",
+        "Reutilizable múltiples veces hasta que el líquido pierda transparencia",
+        "Apto para plata 925 y piezas con baño de plata liso"
+      ],
+      "pros": [
+        "Disuelve el ennegrecimiento en segundos sin frotar ni desgastar el metal",
+        "Llega a grabados, cadenas de eslabones y filigranas inaccesibles para un paño"
+      ],
+      "cons": [
+        "Elimina la pátina oscura intencionada en anillos de plata oxidada o estilo vintage",
+        "Olor azufrado intenso durante la inmersión; conviene usar en estancia ventilada"
+      ],
+      "analysis": "Hagerty Silver Clean es el baño químico de referencia cuando un anillo de plata de ley 925 ha perdido su tono blanco original y luce amarillento o negruzco. Su fórmula actúa reduciendo químicamente la capa de sulfuro de plata que se forma al contacto con el aire, el sudor o los cosméticos, por lo que no arranca micras de metal como ocurre con las pastas abrasivas tradicionales. El envase de 170 ml incorpora un práctico cestillo de plástico: basta con colocar las sortijas dentro, sumergirlas entre cinco y diez segundos, aclarar bajo el grifo con agua tibia y secar a conciencia con un paño suave. Eso sí, requiere precaución con las piezas de diseño que llevan fondos ennegrecidos adrede para dar relieve, ya que el líquido borrará ese contraste en segundos. Tampoco debe usarse sobre gemas orgánicas ni circonitas pegadas con adhesivo, pues la inmersión puede debilitar las resinas de fijación.",
+      "queryES": "hagerty silver clean limpiador plata 170ml",
+      "queryUS": "hagerty silver clean dip jewelry 170ml"
+    },
+    {
+      "name": "Hagerty Jewel Clean",
+      "badge": "Oro y Diamantes",
+      "bestFor": "Alianzas de oro 18k, platino y solitarios con diamantes, rubíes o zafiros",
+      "material": "Solución tensioactiva desengrasante sin amoníaco agresivo",
+      "sizesOrDimensions": "Bote de 170 ml con cestillo y minicepillo suave incluido",
+      "finishOrPurity": "Respeta baños de rodio en oro blanco y engastes de garras",
+      "priceRange": "11 € – 15 €",
+      "keySpecs": [
+        "Incluye cepillo de cerdas finas para limpiar la parte trasera del engaste",
+        "Elimina restos de crema de manos, jabón y grasa cutánea acumulada",
+        "Seguro para oro amarillo, oro rosa, oro blanco rodiado y platino",
+        "Compatible con piedras duras (Mohs 9–10): diamante, zafiro y rubí"
+      ],
+      "pros": [
+        "Devuelve el fuego y la refracción a los diamantes opacos por la grasa diaria",
+        "No ataca el rodio del oro blanco ni debilita las soldaduras del aro"
+      ],
+      "cons": [
+        "No sirve para eliminar óxido oscuro de plata maciza",
+        "Hay que aclarar muy bien tras el baño para no dejar película jabonosa"
+      ],
+      "analysis": "Cuando un solitario de oro blanco o una alianza con pavé de diamantes pierde chispa, el culpable rara vez es un arañazo: casi siempre es una película invisible de jabón, crema hidratante y grasa natural alojada bajo la culata de la piedra. Hagerty Jewel Clean está formulado exactamente para disolver esos residuos orgánicos sin dañar los metales nobles ni el baño de rodio. A diferencia de los remedios caseros con amoníaco o bicarbonato, su composición equilibrada permite sumergir la pieza durante dos minutos y repasar suavemente la parte inferior de las garras con el minicepillo que acompaña al bote. Tras un aclarado con agua tibia y secado con paño sin pelusa, la luz vuelve a entrar por el pabellón del diamante con nitidez de estreno. Es imprescindible no confundirlo con Silver Clean si tu anillo tiene gemas preciosas, y recordar que las piezas con perlas o esmeraldas necesitan la fórmula específica Fine Stones Clean.",
+      "queryES": "hagerty jewel clean limpiador oro diamantes",
+      "queryUS": "hagerty jewel clean gold diamond cleaner"
+    },
+    {
+      "name": "Hagerty Fine Stones Clean",
+      "badge": "Gemas Delicadas",
+      "bestFor": "Anillos con perlas cultivadas, esmeraldas, ópalos, turquesas y piedras porosas",
+      "material": "Solución neutra a base de glicerina vegetal y agentes limpiadores suaves",
+      "sizesOrDimensions": "Bote de 170 ml con cesta protectora de inmersión",
+      "finishOrPurity": "Libre de ácidos, alcoholes y disolventes que resecan gemas orgánicas",
+      "priceRange": "11 € – 16 €",
+      "keySpecs": [
+        "Diseñado específicamente para gemas con alta porosidad o tratamientos de aceite",
+        "Apto para perlas naturales y cultivadas, nácar, coral, ópalo y turquesa",
+        "Protege las fisuras aceitadas de las esmeraldas frente al blanqueamiento",
+        "Limpieza por inmersión suave de 2 minutos sin cepillado agresivo"
+      ],
+      "pros": [
+        "Evita que las perlas pierdan su oriente o que el ópalo se agriete por deshidratación",
+        "Única gama segura de Hagerty para sortijas vintage con piedras blandas o pegadas"
+      ],
+      "cons": [
+        "Poder desengrasante menor que Jewel Clean sobre suciedad muy incrustada",
+        "No blanquea plata muy oxidada; su objetivo es proteger la gema"
+      ],
+      "analysis": "Muchas joyas familiares se estropean en casa por usar un limpiador universal sobre piedras que no toleran la química estándar. Las perlas están formadas por carbonato cálcico orgánico que se disuelve con ácidos suaves, los ópalos contienen agua interna y las esmeraldas suelen llevar aceites naturales en sus microfisuras. Hagerty Fine Stones Clean resuelve este problema con un baño de pH controlado enriquecido con agentes hidratantes suaves que retiran el polvo y los restos de perfume sin resecar ni opacar la superficie. Basta con sumergir el anillo dos minutos en su cesta, aclarar brevemente con agua templada —nunca caliente— y secar al instante con un tejido suave. Si tienes un anillo con turquesa, lapislázuli, ámbar o perla, este es el único baño líquido de la marca que puedes usar con tranquilidad, evitando también cualquier cepillado mecánico agresivo sobre engastes antiguos, porosos, frágiles o muy delicados.",
+      "queryES": "hagerty fine stones clean perlas esmeraldas",
+      "queryUS": "hagerty fine stones clean pearl emerald"
+    },
+    {
+      "name": "Hagerty Silver Cloth",
+      "badge": "Mantenimiento Diario",
+      "bestFor": "Abrillantar anillos de plata en seco y respetar diseños con pátina oscura",
+      "material": "Algodón 100 % tejido de alta densidad impregnado con agentes antipátina",
+      "sizesOrDimensions": "Paño amplio de 30 × 45 cm",
+      "finishOrPurity": "Impregnación seca no tóxica con efecto protector temporal contra el deslustre",
+      "priceRange": "9 € – 13 €",
+      "keySpecs": [
+        "Tejido de algodón suave que no genera microrrayas en acabados espejo",
+        "Incluye inhibidor de oxidación que retrasa el nuevo ennegrecimiento",
+        "Permite limpiar solo las zonas elevadas de anillos con relieve envejecido",
+        "Formato reutilizable durante meses mientras no se lave la tela"
+      ],
+      "pros": [
+        "Uso inmediato en cualquier lugar sin agua, aclarados ni olores químicos",
+        "Permite controlar exactamente qué zonas del anillo brillan y cuáles conservan pátina"
+      ],
+      "cons": [
+        "No debe lavarse nunca en lavadora o perderá el tratamiento impregnado",
+        "No alcanza el interior de cadenas cerradas ni engastes profundos"
+      ],
+      "analysis": "La gamuza Hagerty Silver Cloth es el complemento perfecto de los baños líquidos y la herramienta más segura para el mantenimiento semanal de cualquier joyero. Al estar fabricada en algodón 100 % impregnado con un compuesto pulidor ultrafino y agentes antideslustre, devuelve el brillo a un anillo de plata ligeramente apagado con apenas diez segundos de frotado suave. Su gran ventaja técnica frente a Silver Clean es la precisión selectiva: en sortijas de estilo celta, sellos grabados o piezas con plata envejecida, puedes pulir únicamente los bordes y relieves exteriores manteniendo intacto el fondo oscuro que da profundidad al diseño. Además, deja una película microscópica que frena la oxidación ambiental durante semanas. Recuerda guardarla siempre en su bolsa protectora y no lavarla jamás en lavadora, aunque con el uso la tela se vaya volviendo negra por el sulfuro retirado; sigue puliendo hasta quedar completamente saturada.",
+      "queryES": "hagerty silver cloth gamuza limpiar plata",
+      "queryUS": "hagerty silver cloth polishing cloth"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-banos-hagerty-y-ultrasonico",
+      "heading": "Diferencias entre Silver Clean, Jewel Clean, Fine Stones y el concentrado ultrasónico",
+      "paragraphs": [
+        "El catálogo de Hagerty se distingue por no vender un único líquido milagroso para todo, sino fórmulas separadas según la química de cada material. Confundir los botes es el fallo más frecuente: usar Silver Clean en un anillo de oro con perla puede manchar la plata de las garras y dañar irremediablemente el nácar.",
+        "Si además dispones de una cubeta de ultrasonidos en casa, Hagerty ofrece su concentrado específico (Hagerty Jewelry Ultrasonic Concentrate), pensado para diluirse en agua tibia dentro de la máquina. Este concentrado potencia la cavitación para expulsar suciedad de eslabones y pavés, pero mantiene las mismas restricciones que Jewel Clean: úsalo únicamente con metales macizos y gemas duras sin fisuras."
+      ],
+      "bullets": [
+        "Silver Clean: exclusivo para plata y baño de plata sin piedras porosas ni pátinas intencionadas.",
+        "Jewel Clean: ideal para oro, platino, rodio, diamantes, zafiros y rubíes.",
+        "Fine Stones Clean: obligado para perlas, esmeraldas, ópalos, turquesas y bisutería fina pegada.",
+        "Concentrado ultrasónico: para máquinas de cavitación con metales nobles y gemas de alta dureza."
+      ]
+    },
+    {
+      "id": "como-usar-banos-hagerty-sin-danar-joyas",
+      "heading": "Protocolo paso a paso para limpiar tus anillos con seguridad",
+      "paragraphs": [
+        "La eficacia de los baños líquidos de Hagerty depende tanto de la fórmula como de respetar los tiempos de inmersión. Dejar un anillo de plata veinte minutos dentro de Silver Clean no lo dejará más brillante; al contrario, puede provocar una reacción superficial mate difícil de revertir sin pulidora de taller.",
+        "Trabaja siempre sobre una superficie protegida, con el tapón cerrado cuando no sumerjas piezas y aclarando siempre con agua tibia del grifo antes de secar."
+      ],
+      "callout": {
+        "label": "Regla de oro del aclarado",
+        "text": "Tras sacar cualquier anillo del baño químico, acláralo 15 segundos bajo agua tibia corriente y sécalo a toques con papel suave o microfibra limpia antes de guardarlo."
+      }
+    },
+    {
+      "id": "que-joyas-no-deben-entrar-en-liquidos",
+      "heading": "Joyas y acabados que debes limpiar solo en seco con gamuza",
+      "paragraphs": [
+        "No todas las piezas del joyero toleran la inmersión. Los anillos con circonitas o cristales fijados con pegamento pueden despegarse tras varios baños líquidos, y las piezas de acero negro mate o tungsteno con recubrimiento PVD no necesitan químicos reductores porque no se oxidan como la plata.",
+        "En estos casos, la gamuza Hagerty Silver Cloth (para plata y metales blancos) o su equivalente Hagerty Jewel Cloth (para oro y platino) resuelven el mantenimiento diario sin riesgo de afectar adhesivos, resinas ni contrastes oscurecidos."
+      ]
+    },
+    {
+      "id": "frecuencia-y-conservacion-del-bote",
+      "heading": "Cuántas veces se puede reutilizar cada bote y cómo conservarlo",
+      "paragraphs": [
+        "Un bote de 170 ml de Hagerty rinde fácilmente para decenas de limpiezas domésticas si introduces las joyas previamente libres de polvo grueso y mantienes el envase bien cerrado lejos de la luz solar directa. En el caso de Silver Clean, notarás que el líquido va adquiriendo un tono grisáceo con el paso de los meses; sigue funcionando mientras elimine el óxido en menos de diez segundos.",
+        "Cuando el tiempo de acción supere los veinte segundos o aparezcan sedimentos oscuros abundantes en el fondo, conviene renovar el bote para evitar depósitos sobre la plata limpia."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: qué pack de Hagerty elegir según tu joyero",
+    "paragraphs": [
+      "Antes de comprar un producto Hagerty en Amazon, haz un inventario rápido de los materiales que más llevas a diario. Si tu uso principal son alianzas de plata 925 y cadenas lisas, la combinación ganadora es un bote de Hagerty Silver Clean para restauraciones puntuales cada pocos meses junto a una gamuza Silver Cloth para el brillo semanal.",
+      "Si en cambio tu joyero se compone de un anillo de compromiso de oro blanco con diamante, alianzas de boda o pendientes con zafiros, apuesta directamente por Hagerty Jewel Clean y su cepillo incluido. Y si coleccionas sortijas con perlas, ópalos, turquesas o esmeraldas heredadas, no improvises: añade Hagerty Fine Stones Clean para limpiar sin riesgo de grietas ni pérdida de oriente.",
+      "Comprueba también en la ficha del vendedor que el formato sea el bote de 170 ml con cestillo interior si vas a limpiar anillos y pendientes pequeños, ya que facilita extraer las piezas sin introducir los dedos en la solución."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo limpiar un anillo de oro blanco con diamante usando Hagerty Silver Clean?",
+      "answer": "No es recomendable. Silver Clean está formulado para disolver sulfuro de plata y puede alterar el acabado del rodio o dañar ciertas gemas. Para oro blanco, platino y diamantes debes usar Hagerty Jewel Clean."
+    },
+    {
+      "question": "¿Sirve Hagerty Silver Cloth para quitar arañazos profundos en un anillo?",
+      "answer": "No. La gamuza impregnada elimina el deslustre superficial, las huellas y la oxidación leve devolviendo el brillo, pero no rellena ni rebaja arañazos profundos, que requieren un pulido mecánico profesional en taller."
+    },
+    {
+      "question": "¿Cuánto dura un bote de 170 ml de Hagerty antes de caducar?",
+      "answer": "Bien cerrado y guardado en un lugar fresco sin luz directa, un bote mantiene su eficacia entre 12 y 24 meses tras la apertura, permitiendo decenas de inmersiones de anillos y cadenas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-limpiadores-ultrasonicos-joyas-anillos",
+    "magnasonic-mguc500-limpiador-ultrasonico-analisis",
+    "hagerty-silver-clean-jewel-clean-analisis",
+    "como-limpiar-anillo-plata-925-ennegrecida-sin-rayar"
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "id": 82,
+  "slug": "equivalencia-tallas-anillos-brasil-italia-francia-suiza",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "guia-tallas-materiales-tendencias",
+  "title": "Tallas de Anillos en Italia, Francia, Suiza y Brasil: Equivalencias",
+  "metaDescription": "Cómo interpretar tallas europeas e italianas/brasileñas al comprar joyería de diseño o vintage y su conversión exacta en milímetros.",
+  "primaryKeyword": "equivalencia tallas anillos italia francia suiza brasil",
+  "secondaryKeywords": [
+    "talla italiana a espanola",
+    "talla francesa iso anillo",
+    "talla suiza joyeria",
+    "equivalencia brasil anillo"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español basada en consultas reales sobre tallas, materiales, compromiso o cuidado de joyas.",
+  "amazonBrandsModels": [
+    "Mandril Graduado 4 Escalas",
+    "Anillero Profesional"
+  ],
+  "ringSpecBadge": {
+    "material": "Conversión matemática basada en circunferencia interior (ISO 8653)",
+    "purityOrGrade": "Regla base: ES / IT = Circunferencia (mm) − 40",
+    "recommendedWidth": "Compensa +0,5 talla en anillos italianos o suizos de caña ancha (> 6 mm)",
+    "sizeEquivalenceHint": "Francia/Suiza = 54 equivale a España/Italia = 14 y Brasil = 14",
+    "keyAlert": "Brasil y España coinciden en el número nominal en el rango medio, pero Brasil salta distinto en extremos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-14",
+  "publishedAt": "2027-01-14",
+  "updatedAt": "2027-01-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 1218,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Francia y Suiza emplean la escala ISO 8653 basada directamente en la circunferencia interior en milímetros (tallas 44 a 70), mientras que Italia y España usan el mismo sistema restando 40 (tallas 4 a 30). Por su parte, Brasil sigue una escala propia (aro 10 al 33) que coincide casi por completo con el número español e italiano entre las tallas 12 y 20.",
+  "comparisonTable": {
+    "caption": "Tabla de equivalencia exacta entre milímetros, España/Italia, Francia/Suiza y Brasil",
+    "headers": [
+      "Diámetro interior (mm)",
+      "Francia / Suiza (ISO)",
+      "España / Italia",
+      "Brasil (Aro)",
+      "USA (referencia)"
+    ],
+    "rows": [
+      [
+        "15,3 mm",
+        "48",
+        "8",
+        "8 – 9",
+        "4,5"
+      ],
+      [
+        "15,9 mm",
+        "50",
+        "10",
+        "10",
+        "5,25"
+      ],
+      [
+        "16,5 mm",
+        "52",
+        "12",
+        "12",
+        "6"
+      ],
+      [
+        "17,2 mm",
+        "54",
+        "14",
+        "14",
+        "6,75"
+      ],
+      [
+        "17,8 mm",
+        "56",
+        "16",
+        "16",
+        "7,5"
+      ],
+      [
+        "18,5 mm",
+        "58",
+        "18",
+        "18",
+        "8,5"
+      ],
+      [
+        "19,1 mm",
+        "60",
+        "20",
+        "20",
+        "9,25"
+      ],
+      [
+        "19,7 mm",
+        "62",
+        "22",
+        "22",
+        "10"
+      ],
+      [
+        "20,4 mm",
+        "64",
+        "24",
+        "24",
+        "10,75"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Mandril de Aluminio Graduado 4 Escalas Internacionales",
+      "badge": "Conversión Instantánea",
+      "bestFor": "Comprobar a qué talla francesa, italiana o estadounidense equivale un anillo que ya tienes",
+      "material": "Aluminio anodizado macizo",
+      "sizesOrDimensions": "25 cm; cubre EU/FR/CH (41–76), US (2–15), UK (D–Z+5) y HK",
+      "finishOrPurity": "Grabado longitudinal láser con marcas de medias tallas",
+      "priceRange": "10 € – 15 €",
+      "keySpecs": [
+        "Lectura directa de la escala francesa/suiza (41–76 mm)",
+        "Resta 40 al número EU para obtener al instante la talla de España e Italia",
+        "Superficie lisa que protege piezas de oro o plata vintage",
+        "Cuerpo rígido sin rebabas plásticas"
+      ],
+      "pros": [
+        "Elimina errores al comprar en joyerías francesas, italianas o suizas",
+        "Permite verificar si una sortija vintage coincide con la talla anunciada"
+      ],
+      "cons": [
+        "No incluye la escala numérica de Brasil grabada directamente, aunque la equivalencia EU−40 sirve de guía"
+      ],
+      "analysis": "Cuando compras joyería de diseño en boutiques de París, Milán o Zúrich, el principal riesgo no está en el cálculo teórico, sino en partir de una medida estimada. Un mandril graduado con la escala europea ISO (41 a 76) te permite colocar cualquier anillo que te quede cómodo y leer en el acto su número francés y suizo. Con ese dato exacto en la mano, obtener la talla italiana o española es tan sencillo como restar cuarenta.",
+      "queryES": "mandril aluminio medidor anillos 4 escalas",
+      "queryUS": "aluminum ring mandrel 4 scales international"
+    },
+    {
+      "name": "Anillero Metálico Profesional 27 Piezas (ES / EU / US)",
+      "badge": "Máxima Precisión",
+      "bestFor": "Medir tu dedo directamente antes de encargar un anillo en el extranjero",
+      "material": "Acero inoxidable 304",
+      "sizesOrDimensions": "27 aros de talla US 1–15 con equivalencia europea 41–76 mm",
+      "finishOrPurity": "Grabado permanente de doble escala",
+      "priceRange": "8 € – 12 €",
+      "keySpecs": [
+        "Aros metálicos rígidos de 3 mm de ancho",
+        "Cable desenroscable para probar cada talla de forma individual",
+        "Incluye la escala ISO francesa/suiza grabada en cada aro"
+      ],
+      "pros": [
+        "Evita devoluciones internacionales costosas por errores de conversión",
+        "Reproduce fielmente el paso por el nudillo"
+      ],
+      "cons": [
+        "Requiere comprobar siempre en la tabla si la tienda usa tallaje ISO o español"
+      ],
+      "analysis": "Si vas a encargar una pieza en una firma italiana o francesa sin posibilidad de cambio gratuito, medir el dedo con un anillero metálico de acero evita cualquier desviación. Al traer grabada la circunferencia ISO (del 41 al 76), te da directamente la talla de Francia y Suiza, y con una simple resta obtienes la de Italia y España.",
+      "queryES": "anillero metalico profesional acero inoxidable",
+      "queryUS": "stainless steel ring sizer gauge set"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tallas-francia-y-suiza-sistema-iso",
+      "heading": "Cómo funciona la talla de Francia y Suiza (sistema ISO 8653)",
+      "paragraphs": [
+        "Francia y Suiza —junto con Alemania, Austria y gran parte de los catálogos europeos de alta relojería y joyería— aplican de forma directa la norma internacional ISO 8653. En este sistema no hay códigos arbitrarios: el número de talla representa exactamente la circunferencia interior del anillo expresada en milímetros.",
+        "Así, una talla 52 en Cartier París o en una joyería de Ginebra significa que el contorno interno de la sortija mide exactamente 52 milímetros (lo que equivale a un diámetro interior de 16,55 mm). Esta claridad convierte al sistema franco-suizo en el estándar más fácil de comprobar con una tira de papel rígido o un mandril europeo."
+      ],
+      "bullets": [
+        "Rango femenino habitual en Francia y Suiza: del 48 al 58.",
+        "Rango masculino habitual: del 58 al 66.",
+        "Conversión rápida a España: Talla Francia/Suiza − 40 = Talla España (ejemplo: 54 − 40 = 14)."
+      ]
+    },
+    {
+      "id": "talla-italiana-vs-espanola",
+      "heading": "Talla italiana vs. talla española: coincidencia exacta y matices en joyería",
+      "paragraphs": [
+        "Una excelente noticia para quienes compran firmas italianas como Bulgari, Pomellato, Damiani o piezas vintage de oro italiano es que Italia utiliza exactamente la misma escala numérica que España: el sistema tradicional llamado 'Tatum' o europeo reducido, que resulta de restar 40 a la circunferencia en milímetros.",
+        "Por tanto, una talla 14 en Madrid equivale matemáticamente a una talla 14 en Milán o Roma (54 mm de circunferencia). El único matiz práctico aparece en el diseño de la sortija: muchas piezas italianas de alta joyería presentan cañas gruesas, interiores abombados o formas cuadradas que tienden a sentirse ligeramente más justas que un aro fino español."
+      ],
+      "callout": {
+        "label": "Atención en firmas de lujo italianas",
+        "text": "Aunque el número de talla coincida entre España e Italia, algunas casas italianas etiquetan sus catálogos internacionales con la escala francesa/ISO (48–62) en lugar de la italiana (8–22). Comprueba siempre si el número está en el rango 8–26 o 48–66."
+      }
+    },
+    {
+      "id": "equivalencia-tallas-anillos-brasil",
+      "heading": "El sistema de tallas de Brasil (Aro 10 al 33): dónde coincide y dónde cambia",
+      "paragraphs": [
+        "En Brasil, las joyerías utilizan la escala local conocida como 'Aro' (habitualmente del 10 al 33). Lo curioso de esta tabla es que, en el rango central más común —entre las tallas 12 y 22—, los números brasileños coinciden prácticamente uno a uno con la talla española e italiana, aunque con ligeras variaciones de décimas de milímetro según el fabricante del mandril local (padrão ABNT).",
+        "Por ejemplo, un aro 14 brasileño mide en torno a 16,6–17,0 mm de diámetro interior (muy próximo al 14 español de 17,2 mm), mientras que un aro 18 brasileño ronda los 18,1–18,4 mm. En tallas muy pequeñas (aro 8–10) o muy grandes (aro 26–30) pueden producirse desfases de hasta media talla respecto a España, por lo que siempre conviene confirmar la medida en milímetros."
+      ],
+      "bullets": [
+        "Aro 12 Brasil ≈ Talla 12 España / Italia ≈ 52 Francia / Suiza.",
+        "Aro 16 Brasil ≈ Talla 16 España / Italia ≈ 56 Francia / Suiza.",
+        "Aro 20 Brasil ≈ Talla 20 España / Italia ≈ 60 Francia / Suiza."
+      ]
+    },
+    {
+      "id": "consejos-comprar-joyeria-internacional-vintage",
+      "heading": "Consejos clave al comprar anillos europeos o vintage por internet",
+      "paragraphs": [
+        "Cuando compres una sortija de segunda mano o de diseño europeo en portales internacionales, nunca te fíes únicamente de la etiqueta del país si el vendedor no especifica el diámetro o la circunferencia en milímetros. Un error frecuente en tiendas alemanas o italianas es confundir el diámetro interior (por ejemplo, 17 mm) con la talla española (17, que en realidad son 18,1 mm de diámetro).",
+        "Pide siempre al vendedor una fotografía del anillo colocado sobre un mandril graduado o sobre un pie de rey digital midiendo el hueco interior. Con esa cifra en milímetros podrás convertir con cero margen de error a la escala de Francia, Suiza, Italia, Brasil o España."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Una talla 54 francesa es igual que una 14 en España e Italia?",
+      "answer": "Sí, exactamente igual. El sistema francés y suizo indica la circunferencia en milímetros (54 mm), mientras que España e Italia restan 40 a esa medida (54 − 40 = 14)."
+    },
+    {
+      "question": "¿Por qué a veces una talla 14 de Brasil me queda un poco más justa que una 14 de España?",
+      "answer": "Aunque ambos sistemas comparten numeración similar en tallas medias, la norma brasileña (ABNT) parte de pasos de diámetro ligeramente distintos, situando algunos aros brasileños entre 0,2 y 0,4 mm por debajo del equivalente español exacto."
+    },
+    {
+      "question": "¿Qué talla usan en Suiza para anillos de compromiso?",
+      "answer": "En Suiza se utiliza de forma estándar la escala ISO europea (circunferencia en mm, habitualmente del 48 al 64), idéntica a la de Francia y Alemania."
+    }
+  ],
+  "relatedSlugs": [
+    "como-saber-talla-anillo-en-casa-sin-medidor",
+    "tabla-equivalencias-tallas-anillos-espana-usa-mexico-europa",
+    "equivalencia-tallas-anillos-latinoamerica-chile-argentina-colombia-peru",
+    "como-averiguar-talla-anillo-pareja-en-secreto"
+  ]
+}

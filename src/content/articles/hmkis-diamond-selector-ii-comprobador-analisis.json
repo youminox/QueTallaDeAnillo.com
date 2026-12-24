@@ -1,0 +1,261 @@
+{
+  "id": 123,
+  "slug": "hmkis-diamond-selector-ii-comprobador-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "medidores-ajustadores-talla",
+  "title": "Diamond Selector II (HMKIS): Análisis del Comprobador Económico",
+  "metaDescription": "Todo sobre el tester térmico Diamond Selector II más vendido en Amazon: calibración paso a paso, qué detecta bien y por qué la moissanita da positivo.",
+  "primaryKeyword": "diamond selector ii comprobador opiniones",
+  "secondaryKeywords": [
+    "tester diamantes barato amazon",
+    "hmkis diamond selector",
+    "comprobar anillo compromiso",
+    "probador piedras preciosas"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y recomendar modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "HMKIS Diamond Selector II",
+    "Presidium Diamond Mate-A",
+    "BTMETER Comprobador Gemas"
+  ],
+  "ringSpecBadge": {
+    "material": "Sensor térmico de punta fina en carcasa ABS portátil",
+    "purityOrGrade": "Distingue diamante natural/lab frente a circonita cúbica (CZ) y cristal",
+    "recommendedWidth": "Requiere calibración manual según tamaño de piedra y temperatura ambiente",
+    "sizeEquivalenceHint": "Incluye soporte metálico para piedras sueltas y pila de 9V (según lote)",
+    "keyAlert": "Mide solo conductividad térmica: da positivo en moissanita porque conduce el calor igual"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-09",
+  "publishedAt": "2027-02-09",
+  "updatedAt": "2027-02-09",
+  "readTime": "10 min de lectura",
+  "wordCount": 2082,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El HMKIS Diamond Selector II es el comprobador de diamantes más vendido en Amazon por menos de 20 euros y resulta fiable para descartar imitaciones de circonita cúbica, cristal o vidrio en segundos. Su única gran limitación técnica es que solo mide conductividad térmica, por lo que marcará positivo tanto en diamantes auténticos como en moissanitas.",
+  "comparisonTable": {
+    "caption": "Comparativa del HMKIS Diamond Selector II frente a otros comprobadores de gemas en Amazon",
+    "headers": [
+      "Modelo",
+      "Tecnología de medición",
+      "¿Distingue circonita?",
+      "¿Distingue moissanita?",
+      "Alimentación",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "HMKIS Diamond Selector II",
+        "Conductividad térmica",
+        "Sí (con total claridad)",
+        "No (da falso positivo)",
+        "1 pila 9V",
+        "12 € – 18 €"
+      ],
+      [
+        "Presidium Diamond Mate-A",
+        "Térmica de precisión",
+        "Sí",
+        "No (solo térmica)",
+        "3 pilas AAA o USB",
+        "140 € – 180 €"
+      ],
+      [
+        "Comprobador Dual Térmico + Moissanita",
+        "Térmica + eléctrica",
+        "Sí",
+        "Sí (doble sensor)",
+        "1 pila 9V",
+        "28 € – 45 €"
+      ],
+      [
+        "BTMETER Comprobador Gemas",
+        "Conductividad térmica",
+        "Sí",
+        "No",
+        "1 pila 9V",
+        "14 € – 20 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "HMKIS Diamond Selector II",
+      "badge": "Modelo Analizado",
+      "bestFor": "Verificar rápidamente en casa si un anillo heredado o de segunda mano lleva diamante o circonita",
+      "material": "Carcasa ABS ligera con sonda térmica metálica retractable",
+      "sizesOrDimensions": "16 × 4 × 2,2 cm; peso ~100 g con funda de polipiel y bandeja para gemas",
+      "finishOrPurity": "Escala LED de 9 segmentos con alerta acústica y aviso de contacto metálico",
+      "priceRange": "12 € – 18 €",
+      "keySpecs": [
+        "Tiempo de precalentamiento rápido de unos 20 a 30 segundos",
+        "Rueda lateral de calibración manual según temperatura y quilataje",
+        "Pitido de error diferente si la punta toca accidentalmente el metal del engaste",
+        "Incluye bandeja metálica pequeña para medir piedras sin montar"
+      ],
+      "pros": [
+        "Precio muy accesible para descartar vidrio, plástico y circonitas cúbicas",
+        "Aviso sonoro claro que alerta si rozas las garras de oro o plata por descuido",
+        "Ligero y fácil de llevar en el bolsillo a mercadillos o tiendas de segunda mano"
+      ],
+      "cons": [
+        "No diferencia entre diamante natural/de laboratorio y moissanita",
+        "Exige reajustar la rueda cada vez que cambia la temperatura de la habitación"
+      ],
+      "analysis": "El HMKIS Diamond Selector II se ha ganado su fama en Amazon porque cumple exactamente con lo que necesita cualquier comprador particular sin conocimientos de gemología: saber al instante si la piedra de un anillo heredado o comprado de ocasión es un diamante real o una simple circonita cúbica. Su funcionamiento se basa en la altísima conductividad térmica del diamante: al apoyar la punta caliente perpendicularmente sobre la tabla de la piedra, la escala de luces LED sube rápidamente hasta la zona roja y emite un pitido continuo. Incluye además una alerta de metal que avisa con un zumbido distinto si tocas la garra del engaste, evitando falsas lecturas. Eso sí, requiere paciencia en los primeros treinta segundos de encendido y una correcta calibración manual con la rueda lateral según el tamaño de la gema y la temperatura ambiente de la sala.",
+      "queryES": "hmkis diamond selector ii comprobador diamantes",
+      "queryUS": "hmkis diamond selector ii tester"
+    },
+    {
+      "name": "Presidium Diamond Mate-A",
+      "badge": "Estándar Profesional",
+      "bestFor": "Joyeros, compraventas y coleccionistas que necesitan lecturas repetibles sin calibración manual",
+      "material": "Cuerpo ergonómico industrial con sonda retráctil ultrafina (0,6 mm)",
+      "sizesOrDimensions": "16,5 × 2,6 × 2,1 cm",
+      "finishOrPurity": "Punta de alta precisión para gemas diminutas desde 0,02 quilates",
+      "priceRange": "140 € – 180 €",
+      "keySpecs": [
+        "Sonda térmica ultrafina apta para diamantes pequeños de pavé",
+        "Calibración automática sin necesidad de ajustar ruedas antes de cada prueba",
+        "Alimentación mediante pilas AAA o adaptador USB incluido según pack"
+      ],
+      "pros": [
+        "Mide con fiabilidad piedras minúsculas donde el Selector II resbala",
+        "Sin errores humanos por mala calibración de la rueda lateral"
+      ],
+      "cons": [
+        "Precio diez veces superior al HMKIS para uso ocasional",
+        "Tampoco distingue moissanita al ser únicamente térmico"
+      ],
+      "analysis": "Cuando pasas de comprobar un par de anillos familiares a revisar lotes frecuentes de joyería vintage, el Presidium Diamond Mate-A justifica la diferencia de precio frente al HMKIS Selector II. Su gran ventaja no está en el principio físico —sigue siendo un tester térmico que tampoco separa moissanita—, sino en la estabilidad de la electrónica y en el grosor de su aguja retráctil de 0,6 mm, capaz de posarse sobre microdiamantes de 0,02 quilates en alianzas pavé sin tocar las garras metálicas alrededor. Además, prescinde por completo de la rueda de calibración manual: lo enciendes, esperas unos pocos segundos a que alcance su temperatura de trabajo y mides cualquier tamaño de gema sin reajustar parámetros. Es la herramienta habitual en mostradores de tasación profesional, tiendas de compraventa de oro y casas de empeño exigentes.",
+      "queryES": "presidium diamond mate a comprobador",
+      "queryUS": "presidium diamond mate-a tester"
+    },
+    {
+      "name": "Comprobador Dual Térmico + Moissanita (2 en 1)",
+      "badge": "Distingue Moissanita",
+      "bestFor": "Compradores de anillos de compromiso online que quieren confirmar que no les han dado moissanita",
+      "material": "Carcasa ABS con doble sonda de conductividad térmica y eléctrica",
+      "sizesOrDimensions": "17 × 4,5 × 2,5 cm",
+      "finishOrPurity": "Indicadores luminosos separados para diamante, moissanita y simulantes",
+      "priceRange": "28 € – 45 €",
+      "keySpecs": [
+        "Combina prueba de conductividad térmica con análisis de conductividad eléctrica",
+        "Separa con precisión diamante (no conductor eléctrico) de moissanita (semiconductora)",
+        "Aviso acústico independiente para contacto accidental con el metal"
+      ],
+      "pros": [
+        "Resuelve el punto ciego principal del Diamond Selector II frente a la moissanita",
+        "Coste contenido frente a los equipos duales de marca profesional"
+      ],
+      "cons": [
+        "Algo más sensible a tener los dedos limpios y secos al sujetar la placa trasera",
+        "Punta algo gruesa para piedras muy pequeñas por debajo de 0,10 quilates"
+      ],
+      "analysis": "Si el motivo principal de tu compra es comprobar un anillo de compromiso adquirido por internet o en una plataforma de segunda mano, un comprobador dual térmico y eléctrico es más seguro que el Selector II básico. Hoy en día la moissanita se utiliza muchísimo como alternativa brillante al diamante y engaña a cualquier probador puramente térmico. Este formato 2 en 1 realiza dos lecturas en el mismo toque: primero confirma que la gema conduce el calor como un diamante (descartando circonitas, topacios y cristal) y a continuación mide si conduce electricidad. Como la moissanita es semiconductora y el diamante es aislante eléctrico, el equipo enciende un LED específico diferenciando ambas gemas por un precio muy razonable, siempre que sujetes con firmeza la placa metálica trasera teniendo los dedos completamente limpios y secos.",
+      "queryES": "comprobador diamantes y moissanita 2 en 1",
+      "queryUS": "diamond and moissanite tester 2 in 1"
+    },
+    {
+      "name": "BTMETER Comprobador Gemas Portátil",
+      "badge": "Alternativa Económica",
+      "bestFor": "Presupuestos ajustados cuando el HMKIS está agotado o buscas un kit con lupa incluida",
+      "material": "Plástico ABS con sonda metálica protegida por capuchón",
+      "sizesOrDimensions": "16 × 4 × 2,2 cm",
+      "finishOrPurity": "Panel LED de 9 barras con tabla guía impresa en el cuerpo",
+      "priceRange": "14 € – 20 €",
+      "keySpecs": [
+        "Mismo principio térmico que el Diamond Selector II con tabla de referencia frontal",
+        "Muchos lotes en Amazon incluyen lupa de joyero 30x/60x en el mismo paquete",
+        "Placa trasera metálica para cerrar circuito con la mano al medir"
+      ],
+      "pros": [
+        "Suele venir acompañado de lupa iluminada útil para leer sellos 750 o 585",
+        "Lectura intuitiva mediante escala de colores verde, amarillo y rojo"
+      ],
+      "cons": [
+        "Misma limitación frente a la moissanita que el HMKIS",
+        "Requiere pila alcalina de 9V de buena calidad para lecturas estables"
+      ],
+      "analysis": "En Amazon encontrarás el comprobador de BTMETER compitiendo cara a cara con el HMKIS Diamond Selector II, ya que ambos comparten una arquitectura electrónica y una precisión térmica prácticamente equivalentes. Su atractivo principal frente al modelo estándar radica en los paquetes combinados: por apenas unos euros más suele incluir una lupa de joyero plegable de 30x y 60x con luz LED integrada de gran utilidad. Esa lupa complementa muy bien al tester térmico porque te permite inspeccionar al mismo tiempo el sello interior del anillo (como 750 para oro de 18k o 925 para plata de ley) y buscar con claridad la doble refracción característica de las moissanitas bajo aumento, compensando así parcialmente la limitación del sensor térmico sin gastar el triple en un equipo dual de taller profesional.",
+      "queryES": "btmeter comprobador diamantes lupa",
+      "queryUS": "btmeter diamond tester jeweler loupe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-calibrar-diamond-selector-ii",
+      "heading": "Cómo calibrar el Diamond Selector II paso a paso sin falsos negativos",
+      "paragraphs": [
+        "La mayoría de las opiniones negativas sobre el HMKIS Diamond Selector II se deben a saltarse la calibración inicial. El aparato no tiene un punto cero fijo universal: la cantidad de luces LED que debes encender antes de tocar la piedra depende tanto de la temperatura de la sala como del tamaño aproximado de la gema.",
+        "Enciende el interruptor, espera unos 25 segundos hasta que se ilumine el piloto verde de 'Ready' y apoya un dedo sobre la placa metálica rectangular de la parte trasera. Antes de tocar la piedra, gira la rueda lateral hasta ajustar el número de LEDs verdes iniciales según la tabla impresa en el reverso del tester: normalmente 4 luces para piedras pequeñas de hasta 0,5 quilates en una habitación a 20–24 °C, o 2–3 luces si la gema supera el quilate."
+      ],
+      "bullets": [
+        "Limpia siempre la piedra con un paño seco: la grasa de los dedos aísla el calor y falsea la lectura.",
+        "Coloca la punta exactamente en ángulo recto (90°) sobre la cara plana superior (tabla) de la piedra.",
+        "Si suena un pitido intermitente rápido al instante, has rozado una garra de metal: levanta y repite en el centro."
+      ]
+    },
+    {
+      "id": "que-piedras-detecta-y-cuales-no",
+      "heading": "Qué detecta bien y por qué la moissanita da positivo",
+      "paragraphs": [
+        "El Diamond Selector II distingue de forma contundente un diamante de una circonita cúbica (CZ), un cristal de Swarovski, un topacio blanco o un vidrio común. Mientras que la circonita apenas mueve las luces hasta la zona amarilla (4 o 5 barras), un diamante auténtico dispara inmediatamente los LEDs hasta el bloque rojo (8–9 luces) acompañado de un pitido continuo.",
+        "El gran matiz que debes conocer es la moissanita. Esta gema sintética posee una conductividad térmica casi idéntica a la del diamante, por lo que el Selector II marcará rojo y pitará exactamente igual que con un diamante natural. Además, tampoco distingue un diamante natural extraído de mina frente a un diamante creado en laboratorio, ya que ambos tienen idéntica composición de carbono y comportamiento térmico."
+      ],
+      "callout": {
+        "label": "Truco visual para la moissanita",
+        "text": "Si el tester marca rojo pero dudas entre diamante y moissanita, mira la piedra de lado con una lupa 10x: la moissanita muestra líneas de facetas duplicadas (birrefringencia) y destellos arcoíris más intensos."
+      }
+    },
+    {
+      "id": "errores-frecuentes-al-medir-anillos",
+      "heading": "Errores típicos al probar un anillo puesto o recién comprado",
+      "paragraphs": [
+        "Nunca pruebes un anillo mientras lo llevas puesto en el dedo si la piedra está fría o si acabas de entrar de la calle. Tu calor corporal se transmite por el aro metálico y altera la referencia térmica de la punta. Sujeta el anillo por el aro con dos dedos secos apoyando uno de ellos en la placa trasera del tester, o déjalo reposar diez minutos sobre una mesa a temperatura ambiente.",
+        "También es habitual frustrarse con piedras muy pequeñas de menos de 0,05 quilates en brazos en pavé. La aguja del HMKIS tiene un diámetro algo mayor que la de un Presidium profesional, por lo que en microengastes es muy fácil que el borde de la punta toque una garra de oro blanco y active la alarma de metal."
+      ]
+    },
+    {
+      "id": "cuando-compensa-comprarlo-o-ir-a-joyeria",
+      "heading": "Cuándo merece la pena comprarlo y cuándo acudir a un gemólogo",
+      "paragraphs": [
+        "Por unos 15 euros, el HMKIS Diamond Selector II es una compra muy rentable si heredas joyas familiares sin papeles, compras sortijas vintage en mercadillos o simplemente quieres salir de dudas sobre unos pendientes antiguos guardados en un cajón. En diez segundos sabes si estás ante bisutería de circonita o ante una piedra de carbono real.",
+        "Ahora bien, si vas a invertir cientos o miles de euros en un anillo de compromiso o una pieza de segunda mano de alto valor, no confíes tu decisión únicamente a un comprobador térmico de bolsillo. En esos casos exige certificado gemológico (GIA, IGI o HRD) o acude a un tasador con probador dual y microscopio."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: cómo elegir un comprobador de diamantes fiable en Amazon",
+    "paragraphs": [
+      "Al buscar un comprobador de diamantes en Amazon verás decenas de unidades casi idénticas bajo marcas distintas como HMKIS, BTMETER o genéricos sin marca. Antes de añadirlo al carrito, comprueba si el vendedor incluye la pila de 9V (muchos envíos llegan sin batería por normativa de transporte) y verifica que cuente con bandeja metálica de apoyo para gemas sueltas.",
+      "Ten claro qué necesitas descartar antes de gastar dinero. Si solo quieres separar diamantes de circonitas cúbicas y cristal en joyas antiguas, un tester térmico básico como el Diamond Selector II de 12 a 18 euros cumple sobradamente. En cambio, si compras anillos modernos donde la moissanita es una falsificación o sustituto frecuente, invierte un poco más en un comprobador dual que mida también conductividad eléctrica.",
+      "Por último, recuerda cuidar la punta de la sonda: es una aguja térmica delicada. Pon siempre el capuchón protector plástico tras cada uso y no presiones con fuerza excesiva sobre piedras pequeñas o bordes metálicos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Diamond Selector II distingue entre diamante natural y diamante de laboratorio?",
+      "answer": "No. Los diamantes de laboratorio tienen exactamente la misma estructura cristalina de carbono y la misma conductividad térmica que los diamantes de mina, por lo que ambos darán positivo idéntico. Para separarlos se requiere equipo gemológico de espectroscopia avanzada."
+    },
+    {
+      "question": "¿Por qué pita raro y no suben las luces cuando toco la piedra?",
+      "answer": "Si emite un pitido rápido intermitente nada más tocar, significa que la punta ha rozado el metal de la garra o del bisel en lugar de apoyarse solo sobre la gema. Limpia la piedra, apunta bien al centro de la tabla superior y asegúrate de tener un dedo en la placa metálica trasera."
+    },
+    {
+      "question": "¿Funciona con la pila casi gastada?",
+      "answer": "No de forma fiable. Cuando la batería de 9V baja de voltaje, la punta no alcanza la temperatura de referencia correcta y un diamante auténtico puede quedarse a mitad de la escala amarilla. Usa siempre una pila alcalina nueva."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-talla-anillo-amazon",
+    "mejores-reductores-ajustadores-talla-anillo",
+    "eiito-ajustador-invisible-anillos-analisis",
+    "como-medir-diametro-interior-anillo-regla-calibre"
+  ]
+}

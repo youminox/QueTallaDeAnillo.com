@@ -1,0 +1,219 @@
+{
+  "id": 29,
+  "slug": "equivalencia-tallas-anillos-latinoamerica-chile-argentina-colombia-peru",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "guia-tallas-materiales-tendencias",
+  "title": "Tallas de Anillos en Latinoamérica: Chile, Argentina, Colombia y Perú",
+  "metaDescription": "Qué escala usa cada joyería en Chile, Argentina, Colombia, Perú y México, y cómo traducirla a milímetros exactos para comprar en Amazon.",
+  "primaryKeyword": "tallas anillos latinoamerica chile argentina colombia peru",
+  "secondaryKeywords": [
+    "talla anillo chile a usa",
+    "medida anillo colombia peru",
+    "tallas anillos argentina mm",
+    "equivalencia joyeria latam"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español basada en consultas reales sobre tallas, materiales, compromiso o cuidado de joyas.",
+  "amazonBrandsModels": [
+    "Anillero Metálico US/ISO",
+    "Eiito Reductor Invisible"
+  ],
+  "ringSpecBadge": {
+    "material": "Tablas de conversión locales (US, ISO europea y escalas de taller)",
+    "purityOrGrade": "Referencia universal en milímetros (ISO 8653)",
+    "recommendedWidth": "Aro estándar de 2 mm a 4 mm para equivalencia directa",
+    "sizeEquivalenceHint": "Talla US 6 = 16,5 mm diámetro = 52 mm contorno = Talla 12",
+    "keyAlert": "Una talla 14 en Chile o Argentina equivale a una talla 7 USA, no a una 14 americana"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1275,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En Latinoamérica no existe una talla única: México, Colombia y Perú utilizan mayoritariamente la escala americana (números del 4 al 13), mientras que en Argentina y Chile conviven la numeración europea (restar 40 al perímetro en milímetros) con la escala US. Para comprar sin errores en tiendas internacionales, convierte siempre tu medida a milímetros de diámetro interior o circunferencia.",
+  "comparisonTable": {
+    "caption": "Tabla de equivalencia de tallas de anillos en Latinoamérica, España y Estados Unidos",
+    "headers": [
+      "Diámetro interior (mm)",
+      "Circunferencia (mm)",
+      "México / Colombia / Perú (US)",
+      "Chile / Argentina (ES-EU)",
+      "Talla España"
+    ],
+    "rows": [
+      [
+        "15,3 mm",
+        "48 mm",
+        "4,5",
+        "8",
+        "8"
+      ],
+      [
+        "15,7 mm",
+        "49,3 mm",
+        "5",
+        "9 – 10",
+        "9"
+      ],
+      [
+        "16,5 mm",
+        "51,9 mm",
+        "6",
+        "12",
+        "12"
+      ],
+      [
+        "17,3 mm",
+        "54,4 mm",
+        "7",
+        "14",
+        "14"
+      ],
+      [
+        "18,1 mm",
+        "57,0 mm",
+        "8",
+        "17",
+        "17"
+      ],
+      [
+        "18,9 mm",
+        "59,5 mm",
+        "9",
+        "19 – 20",
+        "19"
+      ],
+      [
+        "19,8 mm",
+        "62,1 mm",
+        "10",
+        "22",
+        "22"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Anillero Metálico US/ISO de Doble Escala",
+      "badge": "Referencia Universal",
+      "bestFor": "Traducir al instante tallas locales de Chile, Argentina o Colombia a formato Amazon",
+      "material": "Acero inoxidable con grabado láser",
+      "sizesOrDimensions": "Aros de talla US 1–15 y equivalencia europea 41–76 mm",
+      "finishOrPurity": "Acabado pulido sin rebabas",
+      "priceRange": "9 € – 14 €",
+      "keySpecs": [
+        "Doble marcaje en cada aro: número americano (US) y perímetro ISO en mm",
+        "Cable flexible con rosca para probar cada anilla de forma independiente",
+        "Aros rígidos de 3 mm ideales para medir alianzas y solitarios"
+      ],
+      "pros": [
+        "Evita confusiones entre numeración chilena, argentina y americana",
+        "Permite comprobar el paso por el nudillo con metal rígido real"
+      ],
+      "cons": [
+        "Si vas a comprar un anillo muy ancho (8 mm), debes sumar media talla al resultado"
+      ],
+      "analysis": "Cuando compras un anillo en Amazon Estados Unidos o en joyerías europeas desde Latinoamérica, el mayor riesgo no es medir mal el dedo, sino interpretar erróneamente la escala del catálogo. Un anillero metálico de doble escala resuelve el problema de raíz porque cada aro muestra simultáneamente la talla americana y la circunferencia europea en milímetros. Al probar la anilla metálica directamente en tu dedo, obtienes el número exacto que debes seleccionar en el desplegable de compra sin depender de conversiones aproximadas de internet. Además, te sirve para comprobar el paso por el nudillo antes de encargar piezas grabadas o importadas.",
+      "queryES": "anillero metalico doble escala us eu",
+      "queryUS": "ring sizer gauge set us uk eu"
+    },
+    {
+      "name": "Eiito Reductor Invisible de Talla en Espiral",
+      "badge": "Seguro Antierrores",
+      "bestFor": "Ajustar un anillo importado que ha llegado media o una talla más grande",
+      "material": "TPU transparente hipoalergénico",
+      "sizesOrDimensions": "Compatible con cañas de 1 mm a 10 mm de ancho",
+      "finishOrPurity": "Transparente casi imperceptible",
+      "priceRange": "6 € – 9 €",
+      "keySpecs": [
+        "Incluye espirales para anillos finos, medianos y sellos anchos",
+        "Reduce entre 0,5 y 1,5 tallas sin rayar el oro o la plata",
+        "Se corta a medida en segundos con tijeras domésticas"
+      ],
+      "pros": [
+        "Salva cualquier compra internacional si redondeaste al alza por seguridad",
+        "No altera la estética ni requiere llevar la pieza al joyero"
+      ],
+      "cons": [
+        "Con el paso de los meses conviene sustituir la espiral por higiene"
+      ],
+      "analysis": "Incluso utilizando tablas de equivalencia, el salto entre una escala chilena o argentina y una tabla estadounidense puede dejarte justo entre dos números. En esos casos, pedir la talla superior y tener a mano un reductor invisible Eiito es la estrategia más práctica. La espiral de TPU se enrolla en la parte inferior del aro, estabiliza el giro de la piedra sobre el dedo y evita que la joya se deslice en días fríos sin dañar baños de rodio ni grabados internos. Es una solución económica que evita devoluciones internacionales costosas cuando compras fuera de tu país.",
+      "queryES": "eiito reductor talla anillo invisible",
+      "queryUS": "eiito ring size adjuster invisible"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-cambian-las-tallas-en-latinoamerica",
+      "heading": "Por qué las tallas de anillos cambian tanto de un país a otro",
+      "paragraphs": [
+        "A diferencia del calzado, donde las etiquetas son reconocibles, la joyería en América Latina heredó distintos estándares según sus maestros orfebres. Los países con mayor influencia comercial estadounidense adoptaron la escala numérica americana (US), mientras que el Cono Sur mantuvo los mandriles europeos basados en la circunferencia.",
+        "El problema surge cuando alguien busca una talla 14 pensando en su joyería de Buenos Aires o Santiago y elige un 14 en Estados Unidos, donde esa cifra corresponde a casi 23 mm de diámetro. Conocer qué sistema usa cada país evita errores al añadir cualquier sortija al carrito."
+      ],
+      "callout": {
+        "label": "Regla de oro para compras online",
+        "text": "Desconfía de cualquier tienda que solo muestre un número entero sin indicar si es talla US, EU o milímetros. Ante la duda, pregunta siempre el diámetro interior en milímetros."
+      }
+    },
+    {
+      "id": "chile-y-argentina-convivencia-europea-y-us",
+      "heading": "Chile y Argentina: convivencia entre la escala europea y la americana",
+      "paragraphs": [
+        "En Argentina, las joyerías tradicionales utilizan la escala numérica clásica (del 8 al 28), equivalente a la talla española o francesa. Una talla 14 argentina corresponde a 54 mm de circunferencia interior (17,2 mm de diámetro), es decir, una talla 7 estadounidense.",
+        "En Chile conviven ambos sistemas: las tiendas departamentales suelen trabajar con tallas americanas (del 5 al 11), mientras muchos talleres tradicionales miden con la escala europea (del 10 al 24) o en milímetros ISO (50, 52, 54). Una talla 12 chilena equivale a 6 US; si dicen talla 6, ya es formato americano."
+      ],
+      "bullets": [
+        "Argentina (talla tradicional): resta 40 a tu perímetro en mm (ej. 54 mm = talla 14).",
+        "Chile (talleres clásicos): escala del 8 al 26 idéntica a España y Argentina.",
+        "Chile (retail y marcas importadas): escala US del 4,5 al 12."
+      ]
+    },
+    {
+      "id": "colombia-peru-y-mexico-predominio-escala-us",
+      "heading": "Colombia, Perú y México: predominio de la escala americana (US)",
+      "paragraphs": [
+        "En México, Colombia y Perú el estándar comercial dominante es la escala americana (US), que avanza en números enteros y medios números desde el 4 hasta el 13. Una mujer de complexión media suele situarse entre la talla 6 y la 7 US, mientras que la mayoría de hombres oscila entre la talla 9 y la 10,5 US.",
+        "Sin embargo, en mercados de plata artesanal —como Taxco en México o talleres independientes de Lima y Bogotá— todavía puedes encontrar piezas etiquetadas por diámetro en milímetros o bajo antiguas numeraciones internas de taller. Si compras un anillo artesanal sin etiqueta US clara, mide el hueco interior con una regla o pie de rey para verificar a qué talla americana corresponde."
+      ]
+    },
+    {
+      "id": "como-convertir-tu-talla-a-amazon-sin-fallos",
+      "heading": "Cómo traducir tu talla local a milímetros para comprar en Amazon",
+      "paragraphs": [
+        "Cuando vayas a comprar en Amazon Estados Unidos o Amazon España desde Latinoamérica, sigue un protocolo de tres pasos. Primero, confirma qué escala usa la tienda: Amazon.com lista casi siempre en talla US, mientras Amazon.es combina talla española (8 a 26) con tallas europeas ISO (48 a 66).",
+        "Segundo, mide el diámetro interior de un anillo propio en ese mismo dedo. Tercero, cruza ese dato con la tabla superior: 17,3 mm equivalen a talla 7 US en Colombia, Perú o México, y a talla 14 en España o Argentina."
+      ],
+      "bullets": [
+        "16,5 mm de diámetro = Talla 6 US = Talla 12 España/Argentina = 52 ISO.",
+        "17,3 mm de diámetro = Talla 7 US = Talla 14 España/Argentina = 54,4 ISO.",
+        "18,9 mm de diámetro = Talla 9 US = Talla 19–20 España/Argentina = 59,5 ISO."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿A qué talla de Estados Unidos equivale una talla 14 en Argentina o Chile?",
+      "answer": "Una talla 14 en la escala tradicional de Argentina, Chile o España equivale aproximadamente a 54 mm de circunferencia interior y 17,2 mm de diámetro. Al traducirla al sistema estadounidense usado en Amazon.com, México o Colombia, corresponde exactamente a una talla 7 US, ideal para dedos anulares de tamaño medio."
+    },
+    {
+      "question": "¿Qué talla de anillo usan en Colombia y Perú normalmente?",
+      "answer": "En Colombia y Perú casi todas las joyerías comerciales emplean la escala americana (US), con tallas femeninas habituales entre el 5,5 y el 7,5, y masculinas entre el 8,5 y el 11. Aun así, en talleres artesanales o mercados de plata conviene confirmar siempre el diámetro interior en milímetros antes de pagar."
+    },
+    {
+      "question": "¿Cómo sé si una tienda online muestra tallas US o europeas?",
+      "answer": "Fíjate en el rango de números disponibles en el selector del producto. Si ves cifras entre 4 y 13 con medios puntos (6, 6.5, 7), es escala americana. Si van del 8 al 28, es escala española o argentina. Si van del 44 al 70, corresponde a la circunferencia europea ISO 8653."
+    }
+  ],
+  "relatedSlugs": [
+    "como-saber-talla-anillo-en-casa-sin-medidor",
+    "tabla-equivalencias-tallas-anillos-espana-usa-mexico-europa",
+    "como-averiguar-talla-anillo-pareja-en-secreto",
+    "que-significa-sello-s925-ale-750-585-375-316l-anillo"
+  ]
+}

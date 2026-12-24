@@ -1,0 +1,193 @@
+{
+  "id": 88,
+  "slug": "talla-media-anillo-mujer-hombre-segun-altura-peso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "guia-tallas-materiales-tendencias",
+  "title": "Talla Media de Anillo en Mujer y Hombre Según Complexión",
+  "metaDescription": "Descubre las tallas más frecuentes en España y Latinoamérica (12–14 ES / 6–7 US en mujer y 20–22 ES / 9–10 US en hombre) cuando compras sin medir.",
+  "primaryKeyword": "talla media anillo mujer hombre estandar",
+  "secondaryKeywords": [
+    "cual es la talla mas comun anillo mujer",
+    "talla promedio anillo hombre",
+    "talla anillo segun complexion",
+    "comprar anillo a ciegas"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español basada en consultas reales sobre tallas, materiales, compromiso o cuidado de joyas.",
+  "amazonBrandsModels": [
+    "Eiito Reductor Invisible",
+    "Anillo Ajustable Plata 925"
+  ],
+  "ringSpecBadge": {
+    "material": "Referencia estadística para alianzas y solitarios estándar (2–5 mm)",
+    "purityOrGrade": "Talla media Mujer: 12–14 ES (6–7 US) | Hombre: 20–22 ES (9–10 US)",
+    "recommendedWidth": "Ajusta +0,5 talla en anillos anchos de más de 6 mm",
+    "sizeEquivalenceHint": "Circunferencia (mm) − 40 = Talla España",
+    "keyAlert": "La altura y el peso orientan, pero la forma del nudillo manda siempre"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-18",
+  "publishedAt": "2027-01-18",
+  "updatedAt": "2027-01-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1218,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La talla media de anillo en España y Latinoamérica para mujer se sitúa entre la 12 y la 14 ES (6 y 7 US/México), mientras que en hombre la más común está entre la 20 y la 22 ES (9 a 10 US). Si compras a ciegas, elige la talla media-alta del rango, ya que ajustar o encoger resulta mucho más sencillo.",
+  "comparisonTable": {
+    "caption": "Estimación orientativa de talla de anillo (dedo anular) según complexión física",
+    "headers": [
+      "Perfil / Complexión",
+      "Mujer (Talla ES)",
+      "Mujer (Talla US / MX)",
+      "Hombre (Talla ES)",
+      "Hombre (Talla US / MX)"
+    ],
+    "rows": [
+      [
+        "Menuda / Delgada (< 55 kg M / < 68 kg H)",
+        "10 – 12",
+        "5 – 6",
+        "17 – 19",
+        "8 – 8,75"
+      ],
+      [
+        "Media estándar (55–68 kg M / 68–84 kg H)",
+        "12 – 14",
+        "6 – 7",
+        "20 – 22",
+        "9 – 10"
+      ],
+      [
+        "Alta o manos anchas (68–82 kg M / 84–98 kg H)",
+        "15 – 17",
+        "7,25 – 8",
+        "23 – 25",
+        "10,25 – 11"
+      ],
+      [
+        "Complexión grande (> 82 kg M / > 98 kg H)",
+        "18 – 20",
+        "8,5 – 9,25",
+        "26 – 28",
+        "11,5 – 12,25"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Eiito Reductor Invisible de Talla de Anillos (Pack 12 Piezas)",
+      "badge": "Seguro Antierrores",
+      "bestFor": "Ajustar en segundos un anillo regalado a ciegas que ha quedado ligeramente grande",
+      "material": "TPU transparente de grado médico suave al tacto",
+      "sizesOrDimensions": "4 tamaños en espiral + 8 insertos planos para anchos de 1 mm a 10 mm",
+      "finishOrPurity": "Transparente invisible desde el exterior de la mano",
+      "priceRange": "7 € – 10 €",
+      "keySpecs": [
+        "Permite reducir entre media y una talla y media sin cortar ni soldar la joya",
+        "Compatible con alianzas de oro, plata, acero y tungsteno",
+        "Se coloca y retira sin pegamentos ni daños en el metal"
+      ],
+      "pros": [
+        "Resuelve el miedo a pasarse de talla cuando compras un anillo sorpresa",
+        "Muy cómodo; no roza ni retiene humedad como las tiras de espuma"
+      ],
+      "cons": [
+        "No sirve si el anillo comprado ha quedado demasiado pequeño y no pasa el nudillo"
+      ],
+      "analysis": "Si has tenido que estimar la talla de tu pareja por su complexión física y prefieres pecar de holgado antes que quedarte corto en la pedida, tener un pack de reductores Eiito a mano es el mejor salvavidas. Permite que el anillo luzca puesto desde el primer minuto sin bailar ni resbalarse, ganando tiempo para llevarlo al taller de joyería cuando ya sea suyo.",
+      "queryES": "Eiito ajustador reductor talla anillo invisible",
+      "queryUS": "Eiito ring size adjuster invisible"
+    },
+    {
+      "name": "Anillo Ajustable en Plata de Ley 925",
+      "badge": "Cero Riesgo de Talla",
+      "bestFor": "Regalos sorpresa en los que resulta imposible averiguar la talla previa",
+      "material": "Plata de primera ley 925 maciza",
+      "sizesOrDimensions": "Diseño abierto regulable entre tallas 10 y 18 ES aproximadamente",
+      "finishOrPurity": "Contraste 925 con acabado rodinado antideslustre",
+      "priceRange": "22 € – 39 €",
+      "keySpecs": [
+        "Banda abierta que se adapta suavemente presionando los extremos",
+        "Apto para llevar en anular, corazón o índice según el momento",
+        "Plata hipoalergénica sin níquel"
+      ],
+      "pros": [
+        "Elimina por completo el estrés de acertar una talla exacta al regalar",
+        "Se adapta a los cambios de volumen del dedo entre invierno y verano"
+      ],
+      "cons": [
+        "No conviene abrirlo y cerrarlo decenas de veces seguidas para no fatigar la plata"
+      ],
+      "analysis": "Cuando el presupuesto es moderado y no se trata de un solitario de compromiso tradicional, un anillo abierto ajustable en plata 925 evita cualquier devolución por talla. Basta con adaptarlo una sola vez a la falange de quien lo recibe para que asiente con comodidad.",
+      "queryES": "anillo ajustable mujer plata 925",
+      "queryUS": "adjustable 925 sterling silver ring women"
+    }
+  ],
+  "sections": [
+    {
+      "id": "talla-media-mujer-espana-latinoamerica",
+      "heading": "Cuál es la talla de anillo más común en mujer (ES, México y USA)",
+      "paragraphs": [
+        "En joyerías de España y Latinoamérica, más del 60 % de los anillos de compromiso y alianzas femeninas se venden en un rango muy estrecho: entre la talla 12 y la 14 española (circunferencia interior de 52 a 54 milímetros). En tiendas internacionales que utilizan tallaje estadounidense o mexicano, ese mismo promedio equivale a las tallas 6, 6,5 y 7 US.",
+        "Para una mujer de estatura media (entre 1,60 m y 1,70 m) y complexión proporcionada, la talla 14 ES (54 mm) suele ser el comodín estadístico más seguro en el dedo anular izquierdo. Si sueles fijarte en que tiene dedos particularmente finos, muñeca estrecha y manos pequeñas, baja a una 11 o 12 ES (51–52 mm)."
+      ],
+      "bullets": [
+        "Dedo anular femenino estándar: 12 a 14 ES (6 a 7 US).",
+        "Dedo índice o corazón femenino: suele requerir entre 1 y 2 tallas más (14 a 16 ES).",
+        "Dedo meñique femenino: habitualmente entre talla 6 y 9 ES (3,5 a 5 US)."
+      ]
+    },
+    {
+      "id": "talla-media-hombre-espana-latinoamerica",
+      "heading": "Talla promedio de anillo en hombre según complexión y mano",
+      "paragraphs": [
+        "En joyería masculina, el promedio se concentra entre la talla 20 y la 22 española (60 a 62 milímetros de contorno interior), lo que corresponde a las tallas 9, 9,5 y 10 de Estados Unidos. A diferencia de las mujeres, en los hombres influye muchísimo el tipo de trabajo manual o deporte que practiquen.",
+        "Un hombre que trabaja en oficina con manos estilizadas y pesa alrededor de 75 kilos puede usar una talla 19 o 20 ES perfectamente. En cambio, otro hombre con el mismo peso y estatura que entrena fuerza en gimnasio, toca instrumentos o realiza oficios manuales desarrolla articulaciones y nudillos más anchos, subiendo fácilmente a una 22 o 23 ES."
+      ]
+    },
+    {
+      "id": "por-que-altura-y-peso-no-siempre-aciertan",
+      "heading": "Por qué la altura y el peso solo son orientativos al elegir talla",
+      "paragraphs": [
+        "Aunque las tablas de complexión ayudan a acotar el rango cuando compras a ciegas, el grosor de los dedos responde sobre todo a la estructura ósea genética y a la prominencia del nudillo. Es habitual encontrar personas delgadas con nudillos marcados que necesitan una talla 15 española, y personas más corpulentas con dedos cónicos de talla 13.",
+        "Otro factor decisivo es el ancho de la banda que vas a comprar. Una alianza masculina de tungsteno o acero de 8 milímetros de ancho oprime más tejido blando que un anillo fino de 2 milímetros; en bandas anchas conviene sumar media o una talla completa respecto al promedio teórico de la tabla."
+      ],
+      "callout": {
+        "label": "Consejo para compras a ciegas",
+        "text": "Si dudas entre dos tallas al comprar una sorpresa, elige siempre la superior. Un anillo medio número grande se puede ajustar con un reductor invisible o encoger en taller; uno pequeño ni siquiera entrará en el momento de entregarlo."
+      }
+    },
+    {
+      "id": "estrategia-comprar-sin-medir-dedo",
+      "heading": "Cómo acertar si tienes que comprar un anillo sin medir",
+      "paragraphs": [
+        "Antes de resignarte a usar únicamente la talla media estadística, comprueba si la persona tiene algún anillo guardado en su mesilla que se ponga en el anular o corazón. Aunque sea bisutería, medir su diámetro interior con una regla te dará una precisión infinitamente superior a cualquier cálculo por peso y altura.",
+        "Si no hay ningún anillo de referencia posible, quédate con la talla 14 ES (6,5–7 US) en mujer estándar o 21 ES (9,5 US) en hombre estándar, y verifica antes de pagar que la joyería o el vendedor de Amazon permite un cambio de talla gratuito durante los primeros 30 días sin haber grabado el interior."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la talla de anillo más vendida para mujer en España?",
+      "answer": "La talla 14 española (54 mm de circunferencia, equivalente a 6,75–7 US) junto con la talla 12 (52 mm, equivalente a 6 US) son las dos medidas más frecuentes para el dedo anular en mujer."
+    },
+    {
+      "question": "¿Qué talla equivale a una M o mediana en anillos?",
+      "answer": "Cuando algunas marcas de bisutería usan tallas por letras (S, M, L), la talla M suele corresponder a una 12–14 española en mujer (52–54 mm) y a una 20–22 española en hombre (60–62 mm), aunque conviene revisar la tabla exacta de cada fabricante."
+    },
+    {
+      "question": "¿Si compro un anillo para regalar, es mejor pedir talla 12 o 14 en mujer?",
+      "answer": "Si la mujer tiene complexión media y no estás seguro, es más seguro pedir la talla 14 ES. Entrará con facilidad el día del regalo y, si le queda un poco holgado, se puede ajustar fácilmente o cambiar antes de grabarlo."
+    }
+  ],
+  "relatedSlugs": [
+    "como-saber-talla-anillo-en-casa-sin-medidor",
+    "tabla-equivalencias-tallas-anillos-espana-usa-mexico-europa",
+    "equivalencia-tallas-anillos-latinoamerica-chile-argentina-colombia-peru",
+    "como-averiguar-talla-anillo-pareja-en-secreto"
+  ]
+}

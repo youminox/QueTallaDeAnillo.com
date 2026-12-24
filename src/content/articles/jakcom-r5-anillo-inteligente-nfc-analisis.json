@@ -1,0 +1,263 @@
+{
+  "id": 125,
+  "slug": "jakcom-r5-anillo-inteligente-nfc-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "anillos-inteligentes",
+  "title": "Jakcom R5 Anillo NFC Inteligente: Análisis, Usos y Límites",
+  "metaDescription": "Probamos el anillo cerámico Jakcom R5 con 6 chips RFID/NFC sin batería: qué tarjetas clona realmente, compatibilidad móvil y sus limitaciones.",
+  "primaryKeyword": "jakcom r5 anillo nfc opiniones",
+  "secondaryKeywords": [
+    "anillo nfc tarjetas acceso",
+    "anillo inteligente barato sin bateria",
+    "jakcom r5 configuracion",
+    "anillo rfid ceramica"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y recomendar modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Jakcom R5 NFC Smart Ring",
+    "McLEAR RingPay NFC",
+    "Asttar Anillo NFC Cerámica"
+  ],
+  "ringSpecBadge": {
+    "material": "Cerámica microcristalina fina y acero inoxidable interior",
+    "purityOrGrade": "6 módulos RFID/NFC pasivos (IC, ID, NFC sin batería)",
+    "recommendedWidth": "Ancho de banda de 7,5 mm a 8 mm (grosor ~2,5 mm)",
+    "sizeEquivalenceHint": "Tallas S (8/16 ES), M (9/19 ES), L (10/22 ES), XL (11-12/25-27 ES)",
+    "keyAlert": "No sirve para pagos bancarios contactless en Europa ni clona tarjetas cifradas MIFARE DESFire"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-10",
+  "publishedAt": "2027-02-10",
+  "updatedAt": "2027-02-10",
+  "readTime": "11 min de lectura",
+  "wordCount": 2121,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Jakcom R5 es un anillo NFC pasivo sin batería fabricado en cerámica resistente, ideal para sustituir tarjetas de acceso sencillas (125 kHz / 13,56 MHz no cifradas), compartir tu tarjeta digital de contacto o lanzar automatizaciones en Android y iPhone. Sin embargo, no permite pagar en datáfonos ni mide salud, por lo que conviene conocer sus límites técnicos antes de comprarlo.",
+  "comparisonTable": {
+    "caption": "Comparativa del Jakcom R5 frente a otros anillos NFC sin batería en Amazon",
+    "headers": [
+      "Modelo",
+      "Chips integrados",
+      "Pagos contactless",
+      "Material",
+      "Resistencia agua",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Jakcom R5 NFC Smart Ring",
+        "2 IC + 2 ID + 2 NFC (6 módulos)",
+        "No compatible",
+        "Cerámica fina + piedra energética",
+        "IP68 (ducha y piscina)",
+        "22 € – 32 €"
+      ],
+      [
+        "McLEAR RingPay NFC",
+        "1 chip EMV certificado",
+        "Sí (Visa/Mastercard vía app)",
+        "Cerámica de circonio",
+        "Sumergible 5 ATM",
+        "89 € – 115 €"
+      ],
+      [
+        "Asttar Anillo NFC Cerámica",
+        "1 chip NFC NTAG215",
+        "No compatible",
+        "Cerámica negra pulida",
+        "IP68",
+        "14 € – 20 €"
+      ],
+      [
+        "CNICK Tesla / Smart Ring NFC",
+        "1 chip dual o NFC específico",
+        "No (solo acceso y vehículo)",
+        "Madera resinada o cerámica",
+        "IP68",
+        "45 € – 99 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Jakcom R5 NFC Smart Ring",
+      "badge": "Modelo Analizado",
+      "bestFor": "Unificar llaves de garaje o portal sin cifrado junto con automatizaciones NFC en el móvil",
+      "material": "Cerámica microcristalina negra o blanca con incrustaciones minerales interiores",
+      "sizesOrDimensions": "Tallas S (57 mm), M (60 mm), L (63 mm) y XL (66 mm) aprox.; ancho 7,8 mm",
+      "finishOrPurity": "Acabado espejo antirrayaduras con 6 zonas de lectura señalizadas",
+      "priceRange": "22 € – 32 €",
+      "keySpecs": [
+        "Seis módulos independientes: 2 chips IC (13,56 MHz), 2 chips ID (125 kHz) y 2 chips NFC",
+        "Funcionamiento pasivo sin batería ni cargador, alimentado por inducción del lector",
+        "Compatible con iOS (atajos NFC) y Android para abrir URLs, Wi-Fi o vCard",
+        "Resistencia al polvo y agua IP68 apta para lavado de manos y ducha"
+      ],
+      "pros": [
+        "Permite llevar hasta 6 tarjetas o funciones distintas en un solo anillo",
+        "La cerámica apenas se raya con el uso diario y no requiere recargas"
+      ],
+      "cons": [
+        "No clona tarjetas de transporte o acceso con cifrado avanzado (MIFARE Classic/DESFire)",
+        "Para copiar chips IC o ID necesitas un lector/grabador RFID externo"
+      ],
+      "analysis": "El Jakcom R5 destaca en el catálogo de Amazon porque resuelve el principal problema de los anillos NFC convencionales: la limitación a un único chip. Al integrar seis módulos separados —dos para frecuencia baja ID de 125 kHz, dos para alta frecuencia IC de 13,56 MHz y dos memorias NFC estándar—, puedes dedicar un lateral del anillo a la cerradura de tu oficina y el otro a compartir tu perfil de LinkedIn o activar el Wi-Fi de casa. Eso sí, conviene ser realista con la puesta en marcha. Los dos módulos NFC se graban directamente desde el teléfono con apps gratuitas como NFC Tools, pero los módulos IC e ID requieren acudir a una cerrajería con copiadora de mandos o comprar un grabador USB de 15 euros. Además, su banda de casi 8 mm de ancho se nota gruesa en dedos finos, y sus tallas S/M/L/XL obligan a medir bien el contorno antes de pedir.",
+      "queryES": "jakcom r5 anillo inteligente nfc",
+      "queryUS": "jakcom r5 smart ring nfc rfid"
+    },
+    {
+      "name": "McLEAR RingPay NFC",
+      "badge": "Único para Pagos",
+      "bestFor": "Pagar en datáfonos contactless sin sacar el móvil ni la cartera",
+      "material": "Cerámica de circonio grado joyería",
+      "sizesOrDimensions": "Tallas US 5 a 13 (equivalencia ES 9 a 29); perfil más estilizado de 6 mm",
+      "finishOrPurity": "Negro satinado o blanco brillo hipoalergénico",
+      "priceRange": "89 € – 115 €",
+      "keySpecs": [
+        "Chip seguro EMV tokenizado autorizado para pagos contactless",
+        "Vinculación con tarjetas Visa y Mastercard mediante aplicación propia o Curve",
+        "Sin batería: funciona incluso si tu teléfono se queda sin carga",
+        "Sumergible hasta 50 metros para natación y ducha"
+      ],
+      "pros": [
+        "Funciona de verdad en comercios y transporte con pago contactless",
+        "Variedad real de tallas medias y completas frente al tallaje genérico S-XL"
+      ],
+      "cons": [
+        "Precio muy superior al del Jakcom R5 y requiere verificar compatibilidad bancaria",
+        "No incluye chips de 125 kHz para clonar llaves antiguas de portal"
+      ],
+      "analysis": "Muchos compradores buscan el Jakcom R5 creyendo que podrán pagar el café acercando la mano al datáfono, algo técnicamente imposible por los protocolos de seguridad bancaria EMV. Si tu objetivo principal es sustituir la tarjeta de débito o crédito, la alternativa real en Amazon es el McLEAR RingPay. A diferencia de los anillos NFC genéricos, incorpora un elemento seguro certificado y se vincula a través de su plataforma con tu tarjeta bancaria habitual. Su acabado en cerámica de circonio es más fino y cómodo que el del Jakcom R5, y ofrece un abanico de tallas mucho más preciso para el dedo anular o índice. Eso sí, no esperes utilizarlo para abrir la puerta del garaje ni para programar atajos en el móvil: está diseñado exclusivamente como monedero pasivo de muñeca o mano.",
+      "queryES": "mclear ringpay anillo pago nfc",
+      "queryUS": "mclear ringpay contactless payment ring"
+    },
+    {
+      "name": "Asttar Anillo NFC Cerámica",
+      "badge": "Opción Minimalista",
+      "bestFor": "Usos exclusivos con el móvil (tarjetas de visita digitales, atajos y enlaces)",
+      "material": "Cerámica de circonio negra con núcleo de acero",
+      "sizesOrDimensions": "Tallas US 6 a 12 (ES 12 a 27); ancho de 6 mm",
+      "finishOrPurity": "Negro piano pulido con biselado interior suave",
+      "priceRange": "14 € – 20 €",
+      "keySpecs": [
+        "Chip NTAG215 de alta compatibilidad con iOS y Android",
+        "Memoria regrabable de 504 bytes para URLs, vCard o automatizaciones",
+        "Sin bordes metálicos externos que interfieran con la antena del teléfono",
+        "Banda estrecha de 6 mm más discreta para uso diario"
+      ],
+      "pros": [
+        "Más económico, ligero y delgado que el Jakcom R5",
+        "Lectura rápida con el smartphone sin necesidad de hardware externo"
+      ],
+      "cons": [
+        "Solo cuenta con un chip NFC; no sirve para llaves RFID de 125 kHz",
+        "El alcance de lectura exige acercar el anillo exactamente a la antena del móvil"
+      ],
+      "analysis": "Si después de revisar las especificaciones del Jakcom R5 te das cuenta de que no vas a clonar llaves de edificios ni a comprar un grabador RFID aparte, el anillo Asttar con chip NTAG215 es una compra más sensata y cómoda. Al prescindir de las bobinas extra de 125 kHz y 13,56 MHz, reduce su ancho a unos discretos 6 milímetros y pesa bastante menos en el dedo. Su única memoria NFC se configura en menos de dos minutos desde cualquier Android o iPhone reciente para abrir tu tarjeta de contacto digital, lanzar una lista de reproducción o activar un modo de enfoque. Para quienes solo quieren experimentar con automatizaciones NFC o impresionar compartiendo su Instagram o web profesional con un toque, ofrece el mismo resultado práctico a menor coste y con mejor estética.",
+      "queryES": "anillo nfc ceramica ntag215",
+      "queryUS": "ceramic nfc smart ring ntag215"
+    },
+    {
+      "name": "CNICK Tesla / Smart Ring NFC",
+      "badge": "Gama Alta Acceso",
+      "bestFor": "Propietarios de vehículos compatibles o cerraduras inteligentes de alta fiabilidad",
+      "material": "Madera natural estabilizada o cerámica blanca y negra",
+      "sizesOrDimensions": "Tallas US 5 a 14 con medidor previo recomendado; ancho 6,5 mm",
+      "finishOrPurity": "Acabado artesanal sellado con resina protectora o cerámica mate",
+      "priceRange": "45 € – 99 €",
+      "keySpecs": [
+        "Antena optimizada de largo alcance para lectores de puertas y vehículos",
+        "Compatible con modelos Tesla (Model 3/Y/S/X) y cerraduras inteligentes NFC",
+        "Diseño ligero sin aspecto tecnológico evidente",
+        "Garantía de lectura estable sin puntos muertos alrededor del aro"
+      ],
+      "pros": [
+        "Antena perimetral mucho más fácil de alinear que los microchips del R5",
+        "Estética cuidada disponible en maderas nobles o cerámica"
+      ],
+      "cons": [
+        "Precio elevado para un anillo sin sensores biométricos",
+        "Debes elegir la variante correcta según sea para coche o para uso NFC estándar"
+      ],
+      "analysis": "Uno de los puntos débiles más comentados del Jakcom R5 es que sus seis chips ocupan secciones muy pequeñas de la circunferencia: si no orientas exactamente el punto grabado contra el lector de la puerta, el sensor no responde a la primera. El anillo CNICK soluciona este inconveniente mediante una antena envolvente calibrada para ofrecer mayor tolerancia angular al acercar la mano. Aunque es famoso entre conductores de vehículos compatibles para abrir y arrancar sin llave física, sus versiones NFC estándar también funcionan con cerraduras electrónicas domésticas y smartphones. Su coste triplica al del Jakcom R5, pero la diferencia se nota tanto en la facilidad de lectura cotidiana como en la comodidad de sus acabados, especialmente si buscas una pieza que parezca una alianza tradicional y no un gadget de plástico o cerámica gruesa.",
+      "queryES": "cnick anillo inteligente nfc",
+      "queryUS": "cnick smart ring nfc"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-jakcom-r5-sin-bateria",
+      "heading": "Cómo funciona el Jakcom R5 sin batería y qué lleva realmente dentro",
+      "paragraphs": [
+        "A diferencia de un anillo inteligente de salud como el Oura Ring o el Galaxy Ring, el Jakcom R5 no tiene batería, ni Bluetooth, ni sensores ópticos de pulso. Es un dispositivo completamente pasivo que toma la energía electromagnética mínima que emite el lector de una puerta o la antena NFC de tu teléfono móvil.",
+        "En el interior de su aro cerámico aloja seis microchips independientes repartidos por el perímetro: dos módulos NFC (para interactuar con smartphones), dos módulos IC a 13,56 MHz (frecuencia habitual en oficinas, hoteles y gimnasios modernos) y dos módulos ID a 125 kHz (frecuencia clásica en porteros automáticos y llaves de garaje antiguas)."
+      ],
+      "bullets": [
+        "No necesita cargador ni mantenimiento eléctrico: su vida útil depende solo de la integridad física del aro.",
+        "Cada zona del anillo tiene una marca discreta para que sepas qué cara acercar al lector.",
+        "Incluye pequeñas incrustaciones minerales interiores de marketing ('piedras energéticas') que no afectan a la señal."
+      ]
+    },
+    {
+      "id": "que-tarjetas-clona-y-limites-reales",
+      "heading": "Qué tarjetas puede clonar y sus limitaciones técnicas reales",
+      "paragraphs": [
+        "La promesa comercial de sustituir todas tus llaves con un anillo tiene un matiz técnico importante que suele generar devoluciones en Amazon. El Jakcom R5 solo puede copiar tarjetas de radiofrecuencia sin cifrado complejo o con sectores abiertos (como llaveros básicos EM4100 de 125 kHz o tarjetas MIFARE UID modificables).",
+        "Si la tarjeta de tu comunidad de vecinos, tu abono de transporte público o el control de acceso de tu empresa utiliza cifrado dinámico (como MIFARE DESFire EV1/EV2 o tarjetas bancarias EMV), el anillo no podrá emularla. Además, para grabar los chips IC e ID no basta con el móvil: necesitarás un duplicador RFID externo o pedir en una tienda de copia de llaves que vuelquen tu llavero en el anillo."
+      ],
+      "callout": {
+        "label": "Advertencia sobre pagos",
+        "text": "El Jakcom R5 NO sirve para pagar con tarjeta en tiendas ni datáfonos. Ningún anillo NFC genérico puede emular Apple Pay, Google Wallet o una tarjeta Visa/Mastercard sin certificación bancaria."
+      }
+    },
+    {
+      "id": "tallaje-comodidad-y-orientacion-de-lectura",
+      "heading": "Tallas S, M, L, XL del Jakcom R5 y comodidad de uso diario",
+      "paragraphs": [
+        "En joyería convencional estamos acostumbrados a saltos de un milímetro entre tallas, pero el Jakcom R5 se comercializa únicamente en cuatro tallas genéricas: S (aproximadamente 57 mm de circunferencia, talla 17 española), M (60 mm, talla 20 ES), L (63 mm, talla 23 ES) y XL (66 mm, talla 26 ES). Al ser cerámica rígida, no se puede agrandar ni encoger en taller.",
+        "Con un ancho cercano a los 8 mm y un grosor superior al de una alianza clásica para dar cabida a las seis antenas, tiende a sentirse más ajustado. Si tu medida cae justo en el límite superior de una talla o tienes nudillos marcados, conviene elegir la talla siguiente o llevarlo en el dedo índice o corazón, que además facilita girar la mano hacia los lectores."
+      ]
+    },
+    {
+      "id": "jakcom-r5-vs-anillos-salud-y-pagos",
+      "heading": "Jakcom R5 frente a anillos de pago y smart rings biométricos",
+      "paragraphs": [
+        "Conviene no confundir categorías antes de pasar por caja. Si buscas monitorizar tu sueño, frecuencia cardíaca o pasos sin llevar reloj, el Jakcom R5 no hace absolutamente nada de eso; necesitarías dar el salto a modelos con batería y sensores ópticos cuyo precio parte de los 200 euros.",
+        "Por otro lado, si tu única intención es pagar el metro o el supermercado acercando el nudillo, el único camino legal y funcional en Europa es un anillo certificado para pagos como el McLEAR RingPay. El Jakcom R5 brilla exclusivamente como llavero pasivo múltiple y disparador de acciones NFC en tu teléfono por menos de 30 euros."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: cuándo merece la pena comprar el Jakcom R5",
+    "paragraphs": [
+      "Antes de comprar el Jakcom R5 en Amazon, comprueba qué tipo de tarjeta o llavero quieres sustituir. Si usas un smartphone Android con NFC, descarga una aplicación gratuita como NFC Tools o MIFARE Classic Tool y acerca tu tarjeta de acceso a la parte trasera del teléfono: si el móvil la detecta como un chip cifrado o propietario, es muy probable que el anillo no pueda copiarla sin ayuda técnica.",
+      "Verifica también tu talla de dedo al final del día con una tira de papel rígido o un anillero metálico. Recuerda que las cuatro tallas del R5 (S, M, L y XL) son más amplias y gruesas que una sortija femenina estándar: la talla S equivale ya a un 17 español (US 8), por lo que en dedos delgados puede quedar demasiado holgado incluso en el dedo índice.",
+      "Por último, ten en cuenta que para aprovechar los chips IC e ID tendrás que sumar el coste de una copia en cerrajería o un pequeño clonador RFID portátil. Si solo vas a usar funciones NFC con el teléfono (compartir contacto, abrir enlaces o automatizar rutinas), te resultará más cómodo y económico un anillo NTAG215 sencillo de 6 mm de ancho."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Jakcom R5 necesita cargarse o conectarse por Bluetooth?",
+      "answer": "No. Funciona de forma totalmente pasiva por inducción electromagnética, igual que una tarjeta de plástico sin contacto. Nunca se queda sin batería ni requiere emparejamiento Bluetooth con el móvil."
+    },
+    {
+      "question": "¿Puedo usar el Jakcom R5 para pagar con tarjeta en tiendas?",
+      "answer": "No. Aunque tiene chips NFC, carece de elemento seguro certificado por Visa o Mastercard y no es compatible con Google Wallet ni Apple Pay. Para pagos contactless necesitas un anillo específico como McLEAR RingPay."
+    },
+    {
+      "question": "¿Cómo se elige la talla correcta si solo hay S, M, L y XL?",
+      "answer": "Mide el contorno del dedo índice o corazón en milímetros: S equivale a unos 57 mm (talla 17 ES), M a 60 mm (talla 20 ES), L a 63 mm (talla 23 ES) y XL a 66 mm (talla 26 ES). Al ser un aro ancho de casi 8 mm, si estás entre dos medidas elige la mayor."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-anillos-inteligentes-calidad-precio",
+    "oura-ring-4-analisis-opiniones",
+    "samsung-galaxy-ring-analisis-opiniones",
+    "ultrahuman-ring-air-analisis-opiniones"
+  ]
+}

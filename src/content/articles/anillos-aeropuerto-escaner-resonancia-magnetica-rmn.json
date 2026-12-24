@@ -1,0 +1,205 @@
+{
+  "id": 196,
+  "slug": "anillos-aeropuerto-escaner-resonancia-magnetica-rmn",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "guia-tallas-materiales-tendencias",
+  "title": "Anillos en el Aeropuerto y Resonancia Magnética (RMN): Qué Debes Saber",
+  "metaDescription": "Por qué tus anillos de oro o plata rara vez activan el arco del aeropuerto, pero debes retirar cualquier metal (incluso no ferromagnético) en una RMN.",
+  "primaryKeyword": "anillos aeropuerto detector metales resonancia magnetica",
+  "secondaryKeywords": [
+    "pitan anillos oro plata aeropuerto",
+    "anillo titanio resonancia magnetica",
+    "quitar joyas rmn hospital",
+    "metales ferromagneticos anillos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español basada en consultas reales sobre tallas, materiales, compromiso o cuidado de joyas.",
+  "amazonBrandsModels": [
+    "Benevolence LA Joyero Viaje",
+    "Enso Rings Silicona"
+  ],
+  "ringSpecBadge": {
+    "material": "Oro, plata, platino, titanio, tungsteno y silicona médica",
+    "purityOrGrade": "No ferromagnéticos en aeropuerto vs. riesgo térmico/artefacto en RMN",
+    "recommendedWidth": "Retira cualquier anillo metálico antes de entrar en sala RMN",
+    "sizeEquivalenceHint": "Si el dedo se hincha en vuelo, no quites el anillo a bordo",
+    "keyAlert": "En una resonancia magnética debes quitarte TODOS los anillos metálicos, aunque no sean magnéticos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-26",
+  "publishedAt": "2027-03-26",
+  "updatedAt": "2027-03-26",
+  "readTime": "7 min de lectura",
+  "wordCount": 1379,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los anillos de oro, plata, platino o titanio rara vez hacen pitar el arco detector de metales del aeropuerto por su pequeña masa y baja respuesta ferromagnética, por lo que normalmente puedes pasarlos puestos. En cambio, en una resonancia magnética (RMN) debes quitarte absolutamente cualquier anillo metálico antes de entrar en la sala, ya que incluso metales no magnéticos pueden calentarse o distorsionar la imagen.",
+  "comparisonTable": {
+    "caption": "Comportamiento de los materiales de anillos en controles de aeropuerto y resonancia magnética (RMN)",
+    "headers": [
+      "Material del anillo",
+      "Arco aeropuerto (WTMD)",
+      "Escáner corporal (mmWave)",
+      "Resonancia magnética (RMN)",
+      "Recomendación práctica"
+    ],
+    "rows": [
+      [
+        "Oro (14k / 18k) y Platino",
+        "No suele pitar",
+        "Puede verse si es muy voluminoso",
+        "Retirar obligatorio",
+        "Dejar puesto en vuelo; quitar en RMN"
+      ],
+      [
+        "Plata de ley 925",
+        "No suele pitar",
+        "Rara vez genera alerta",
+        "Retirar obligatorio",
+        "Guardar en estuche rígido si viajas"
+      ],
+      [
+        "Titanio y Carburo de Tungsteno",
+        "No suele pitar (masa baja)",
+        "Posible revisión visual si es ancho",
+        "Retirar obligatorio",
+        "Avisa si el anillo no sale del dedo"
+      ],
+      [
+        "Acero inoxidable 316L / aleaciones",
+        "Puede activar si es muy grueso",
+        "Posible detección en anillos anchos",
+        "Retirar obligatorio",
+        "Mejor llevar en bandeja si es sello pesado"
+      ],
+      [
+        "Silicona",
+        "Nunca pita",
+        "Invisible / sin metal",
+        "Apto (confirmar con técnico)",
+        "Ideal para viajes activos y hospital"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Benevolence LA Joyero Viaje",
+      "badge": "Seguro en Viajes",
+      "bestFor": "Guardar anillos de valor en el equipaje de mano sin que se rayen ni se pierdan",
+      "material": "Terciopelo exterior con ranuras acolchadas y cremallera metálica",
+      "sizesOrDimensions": "10 x 10 x 5 cm (formato cuadrado compacto de mano)",
+      "finishOrPurity": "7 ranuras específicas para anillos + compartimentos de pendientes",
+      "priceRange": "15 € – 22 €",
+      "keySpecs": [
+        "Ranuras de espuma forrada que sujetan cada alianza sin que choquen entre sí",
+        "Tamaño compacto para llevar siempre en la mochila o bolso de cabina",
+        "Cierre perimetral completo con cremallera para evitar caídas en controles"
+      ],
+      "pros": [
+        "Evita perder anillos sueltos en las bandejas grises del control de seguridad",
+        "Protege gemas delicadas y oro pulido frente a roces con llaves o monedas"
+      ],
+      "cons": [
+        "No es ignífugo ni incluye cerradura con combinación"
+      ],
+      "analysis": "Dejar un anillo de compromiso o una alianza suelta en la bandeja de plástico del aeropuerto es una de las causas más frecuentes de extravío durante un viaje. Si prefieres quitarte anillos grandes, sellos pesados o piezas con diamantes antes de pasar el filtro, un estuche rígido de viaje como el de Benevolence LA permite guardarlos en el bolso de cabina bien sujetos en ranuras acolchadas y cerrados con cremallera antes de acercarte a la cinta.",
+      "queryES": "Benevolence LA joyero viaje pequeño terciopelo",
+      "queryUS": "Benevolence LA velvet travel jewelry box"
+    },
+    {
+      "name": "Enso Rings Silicona",
+      "badge": "Alternativa Sin Metal",
+      "bestFor": "Viajar cómodo o sustituir temporalmente tu alianza habitual en deportes o pruebas médicas",
+      "material": "Silicona hipoalergénica de grado médico con canales de ventilación",
+      "sizesOrDimensions": "Tallas US 3 a 14; anchos entre 4,3 mm y 6,6 mm",
+      "finishOrPurity": "Libre de metales, no conductivo y flexible",
+      "priceRange": "20 € – 35 €",
+      "keySpecs": [
+        "Material totalmente no metálico que no activa arcos ni escáneres",
+        "Diseño flexible con canales interiores para evitar humedad si los dedos se hinchan",
+        "Sistema de rotura segura ante tirones fuertes"
+      ],
+      "pros": [
+        "Comodidad total en vuelos largos donde los dedos tienden a retener líquidos",
+        "Cero riesgo de rayar o perder tu alianza de oro durante escapadas"
+      ],
+      "cons": [
+        "Estética casual que no sustituye a la joyería clásica en eventos formales"
+      ],
+      "analysis": "Si viajas con frecuencia o trabajas en entornos sanitarios donde te exigen retirar el metal continuamente, los anillos de silicona de Enso Rings resuelven el problema de raíz. Al carecer por completo de componentes metálicos, nunca activan detectores de seguridad, toleran la dilatación natural de los dedos en cabina y evitan el estrés de tener que quitarte y guardar tu alianza de oro cada vez que entras en una zona restringida.",
+      "queryES": "Enso Rings anillo silicona alianza",
+      "queryUS": "Enso Rings silicone ring"
+    }
+  ],
+  "sections": [
+    {
+      "id": "anillos-en-control-seguridad-aeropuerto",
+      "heading": "Por qué tus anillos casi nunca pitan en el control del aeropuerto",
+      "paragraphs": [
+        "Los arcos detectores de metales de los aeropuertos (WTMD) están calibrados para identificar objetos metálicos con masa suficiente como para suponer un riesgo de seguridad, ignorando deliberadamente piezas pequeñas de uso cotidiano. Una alianza de oro de 18 quilates, un solitario de platino o un anillo fino de plata 925 tienen muy poca masa y no contienen hierro ferromagnético.",
+        "Por esa razón, en la inmensa mayoría de aeropuertos internacionales no hace falta quitarse las alianzas ni los anillos discretos para cruzar el arco. La excepción aparece con los anillos de sello muy voluminosos, múltiples sortijas metálicas acumuladas en la misma mano o los escáneres corporales de ondas milimétricas (mmWave), que no pitan por metal sino que dibujan siluetas sobre el cuerpo y a veces piden una comprobación visual rápida de la mano."
+      ],
+      "bullets": [
+        "Nunca dejes un anillo suelto sobre la bandeja de plástico: si te piden retirarlo, mételo dentro de un bolsillo con cremallera de tu mochila.",
+        "Evita quitarte anillos en el baño del avión o justo antes de embarcar con prisas.",
+        "Los smart rings como Oura o Galaxy Ring tampoco suelen activar el arco, aunque si el agente lo solicita basta con mostrarlo en la mano."
+      ]
+    },
+    {
+      "id": "hinchazon-dedos-en-vuelos-largos",
+      "heading": "El peligro oculto de los vuelos: por qué se hinchan los dedos",
+      "paragraphs": [
+        "Más que el detector de metales, el verdadero problema de viajar en avión con anillos ajustados es la retención de líquidos en cabina. La combinación de baja presión atmosférica equivalente a unos 2.400 metros de altitud, aire seco y horas sentado provoca que los dedos aumenten ligeramente de volumen durante los vuelos de media y larga distancia.",
+        "Si ya notas tu anillo justo en tierra firme, es muy probable que a mitad del vuelo te cueste sacarlo. En ese caso, no fuerces la sortija tirando en seco dentro del avión porque irritarás la piel del nudillo y empeorarás la inflamación; espera a aterrizar, hidrátate bien y retíralo en frío si sigue apretando."
+      ],
+      "callout": {
+        "label": "Consejo de cabina",
+        "text": "Si llevas una alianza ancha o muy justa antes de un vuelo de más de 4 horas, cámbiala por una talla cómoda o guárdala en un joyero de viaje dentro de tu equipaje de mano antes de despegar."
+      }
+    },
+    {
+      "id": "resonancia-magnetica-rmn-metales-no-ferromagneticos",
+      "heading": "Resonancia magnética (RMN): por qué debes quitar incluso oro, plata y titanio",
+      "paragraphs": [
+        "Existe la creencia extendida de que, como el oro, la plata o el titanio no se pegan a un imán, pueden quedarse puestos durante una resonancia magnética nuclear (RMN). Es un error peligroso. Aunque estos metales no son ferromagnéticos y no saldrán disparados hacia el tubo del escáner como sí ocurriría con aceros magnéticos o piezas de hierro, interactúan con los pulsos de radiofrecuencia de alta potencia del equipo.",
+        "Ese campo electromagnético induce corrientes eléctricas dentro de cualquier anillo conductor cerrado, lo que puede provocar un calentamiento rápido capaz de causar quemaduras en la piel del dedo. Además, cualquier metal cercano a la zona explorada (por ejemplo, una RMN de mano, muñeca o cadera) genera artefactos visuales que distorsionan la imagen médica y obligan a repetir la prueba."
+      ],
+      "bullets": [
+        "Metales ferromagnéticos (riesgo de atracción + calor): ciertas aleaciones de acero, níquel o hierro.",
+        "Metales no ferromagnéticos (riesgo de quemadura térmica + artefacto): oro, plata, platino, titanio y tungsteno.",
+        "Anillos inteligentes (smart rings): contienen batería de litio y bobinas metálicas; retirada obligatoria siempre."
+      ]
+    },
+    {
+      "id": "que-hacer-si-anillo-no-sale-antes-de-rmn",
+      "heading": "Qué hacer si el anillo está atascado antes de una prueba médica",
+      "paragraphs": [
+        "Si tienes programada una resonancia magnética y notas días antes que tu alianza no pasa por el nudillo, no esperes a estar en la sala de espera del hospital para intentar sacarla con jabón a tirones. Cuanto más manipules el dedo en seco, más se hinchará la articulación.",
+        "En casa puedes reducir el volumen aplicando frío suave durante cinco minutos con la mano elevada por encima del corazón, y después lubricar con crema hidratante o aceite antes de girar lentamente el anillo. Si aun así resulta imposible extraerlo —algo relativamente común tras una lesión o embarazo—, acude antes de la cita a una joyería o servicio de urgencias para que lo corten de forma limpia con una cizalla de anillo; en el hospital no te permitirán entrar en la sala del imán si existe riesgo de quemadura."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Pitan los anillos de oro o plata en el detector del aeropuerto?",
+      "answer": "En la gran mayoría de casos no pitan. Los arcos de seguridad están calibrados para ignorar joyas pequeñas y metales no ferromagnéticos de poca masa como el oro, la plata o el platino."
+    },
+    {
+      "question": "¿Puedo entrar a una resonancia magnética con un anillo de titanio o tungsteno?",
+      "answer": "No. Aunque el titanio y el tungsteno no son magnéticos, son conductores eléctricos y forman un aro cerrado que puede calentarse por radiofrecuencia durante la RMN, además de distorsionar las imágenes médicas."
+    },
+    {
+      "question": "¿Es mejor quitarse el anillo de compromiso antes de viajar en avión?",
+      "answer": "Solo si te queda muy justo o vas a realizar actividades con riesgo de pérdida como playa, piscina o senderismo. Si decides quitártelo, guárdalo siempre en un estuche cerrado dentro del equipaje de mano, nunca en el equipaje facturado."
+    }
+  ],
+  "relatedSlugs": [
+    "como-saber-talla-anillo-en-casa-sin-medidor",
+    "tabla-equivalencias-tallas-anillos-espana-usa-mexico-europa",
+    "equivalencia-tallas-anillos-latinoamerica-chile-argentina-colombia-peru",
+    "como-averiguar-talla-anillo-pareja-en-secreto"
+  ]
+}

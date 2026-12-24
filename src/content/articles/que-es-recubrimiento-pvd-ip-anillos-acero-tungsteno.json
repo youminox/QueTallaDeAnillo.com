@@ -1,0 +1,190 @@
+{
+  "id": 50,
+  "slug": "que-es-recubrimiento-pvd-ip-anillos-acero-tungsteno",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "anillos-tungsteno-acero-hombre",
+  "title": "Recubrimiento PVD e IP en Anillos: Qué Es y Cuánto Resiste al Agua",
+  "metaDescription": "Por qué la deposición física de vapor (PVD) sobre acero 316L o tungsteno aguanta ducha y sudor mucho mejor que un baño electrolítico tradicional.",
+  "primaryKeyword": "que es recubrimiento pvd ip anillos acero",
+  "secondaryKeywords": [
+    "acero inoxidable dorado pvd waterproof",
+    "cuanto dura ion plating",
+    "anillo negro pvd se pela",
+    "pvd vs bano electrolitico"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español basada en consultas reales sobre tallas, materiales, compromiso o cuidado de joyas.",
+  "amazonBrandsModels": [
+    "King Will Basic Negro PVD",
+    "Hey Harper Acero PVD"
+  ],
+  "ringSpecBadge": {
+    "material": "Acero quirúrgico 316L o carburo de tungsteno + capa PVD/IP",
+    "purityOrGrade": "Espesor típico de 0,5 a 2 micras adheridas al vacío",
+    "recommendedWidth": "Anillos de 2 mm a 8 mm según estilo",
+    "sizeEquivalenceHint": "El recubrimiento no altera la talla interior del anillo",
+    "keyAlert": "Resiste ducha, sudor y mar, pero un roce fuerte contra piedra u hormigón sí puede rayarlo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-25",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "readTime": "6 min de lectura",
+  "wordCount": 1240,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El recubrimiento PVD (Physical Vapor Deposition) o IP (Ion Plating) es un proceso industrial en cámara de vacío que vaporiza nitruro de titanio u oro y lo fusiona a nivel molecular sobre acero inoxidable 316L o tungsteno. A diferencia del baño electrolítico clásico, no se descascarilla con el agua, el sudor ni el jabón y multiplica por diez la resistencia al roce diario.",
+  "comparisonTable": {
+    "caption": "Diferencias técnicas entre recubrimiento PVD/IP y baño electrolítico tradicional en anillos",
+    "headers": [
+      "Criterio técnico",
+      "Recubrimiento PVD / IP",
+      "Baño electrolítico tradicional"
+    ],
+    "rows": [
+      [
+        "Método de unión",
+        "Deposición física en cámara de vacío",
+        "Inmersión química galvánica"
+      ],
+      [
+        "Resistencia al agua y ducha",
+        "Muy alta (impermeable / waterproof)",
+        "Baja: se oscurece o levanta con humedad"
+      ],
+      [
+        "Resistencia al sudor y pH",
+        "Excelente sin oxidación ni manchas verdes",
+        "Se degrada rápido con sudor ácido"
+      ],
+      [
+        "Riesgo de descamación",
+        "Prácticamente nulo: se desgasta por abrasión",
+        "Alto: puede pelarse en láminas finas"
+      ],
+      [
+        "Duración media uso diario",
+        "2 a 5+ años según metal base y color",
+        "3 a 12 meses en anillos de uso continuo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "King Will Basic Negro PVD",
+      "badge": "Referencia en Tungsteno PVD",
+      "bestFor": "Alianza masculina negra de uso diario resistente a arañazos domésticos",
+      "material": "Carburo de tungsteno con recubrimiento IP negro mate",
+      "sizesOrDimensions": "Ancho de 6 mm u 8 mm; tallas US 6 a 14",
+      "finishOrPurity": "Ion Plating negro cepillado con interior comfort-fit",
+      "priceRange": "18 € – 26 €",
+      "keySpecs": [
+        "Base de carburo de tungsteno de alta densidad que no se dobla",
+        "Recubrimiento negro aplicado mediante ion plating al vacío",
+        "Bordes biselados y cara interior pulida para paso suave por el nudillo"
+      ],
+      "pros": [
+        "No pierde color con la ducha, la piscina ni el lavado frecuente de manos",
+        "Excelente relación durabilidad-precio frente a anillos pintados o lacados"
+      ],
+      "cons": [
+        "Si golpeas con fuerza contra ladrillo o acero rugoso, puede aparecer un microarañazo plateado",
+        "El tungsteno no se puede ajustar de talla en joyería"
+      ],
+      "analysis": "El modelo Basic de King Will demuestra por qué el Ion Plating cambió el mercado de las alianzas masculinas oscuras. Al aplicar el pigmento negro de nitruro de titanio en cámara de vacío sobre carburo de tungsteno, la capa queda anclada con firmeza y soporta el agua diaria sin desconcharse como ocurre con la pintura epoxi o los baños baratos.",
+      "queryES": "king will anillo tungsteno negro pvd",
+      "queryUS": "king will black tungsten ring ip plated"
+    },
+    {
+      "name": "Hey Harper Acero PVD",
+      "badge": "Referencia Waterproof Dorado",
+      "bestFor": "Anillos dorados de diario que se mojan en ducha, gimnasio o playa",
+      "material": "Acero inoxidable 316L con PVD en tono oro 18k",
+      "sizesOrDimensions": "Tallas habituales S, M, L o numeración US 5 a 9",
+      "finishOrPurity": "PVD dorado resistente al agua y al sudor",
+      "priceRange": "28 € – 45 €",
+      "keySpecs": [
+        "Acero quirúrgico 316L hipoalergénico libre de níquel reactivo",
+        "Capa PVD dorada pensada para uso continuo bajo el agua",
+        "Brillo cálido muy similar al oro de 18 quilates sin oxidarse"
+      ],
+      "pros": [
+        "Permite ducharse, nadar y entrenar sin que el dorado se vuelva cobrizo a las semanas",
+        "No mancha la piel aunque sudes en verano"
+      ],
+      "cons": [
+        "Más caro que un anillo genérico de latón chapado",
+        "El acero 316L puede sufrir microarañazos superficiales si se roza con llaves"
+      ],
+      "analysis": "Hey Harper popularizó la joyería waterproof usando exactamente esta fórmula: acero inoxidable 316L sellado con PVD dorado. Para quien busca el aspecto del oro amarillo en un anillo de diario sin preocuparse por quitárselo al lavarse las manos, ofrece una estabilidad cromática muy superior al baño electrolítico sobre plata o latón.",
+      "queryES": "anillo acero inoxidable dorado pvd waterproof",
+      "queryUS": "stainless steel 18k pvd waterproof ring"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-pvd-e-ip",
+      "heading": "Qué es exactamente el recubrimiento PVD y en qué se diferencia del IP",
+      "paragraphs": [
+        "Las siglas PVD responden a Physical Vapor Deposition (deposición física de vapor), una tecnología heredada de la relojería suiza de alta gama y la industria aeroespacial. El proceso se realiza dentro de una cámara de alto vacío donde un metal sólido —habitualmente titanio, circonio u oro— se vaporiza mediante un arco eléctrico o bombardeo de iones y se condensa átomo a átomo sobre la superficie del anillo.",
+        "Por su parte, el término IP (Ion Plating o chapado iónico) es una variante avanzada dentro de la familia PVD. En el IP se aplica una carga eléctrica negativa al anillo dentro de la cámara para que los iones vaporizados impacten con mayor energía cinética contra el acero inoxidable o el tungsteno. El resultado es una capa más densa, uniforme y adherida sin porosidades microscópicas."
+      ],
+      "bullets": [
+        "No utiliza baños ácidos contaminantes ni deja residuos líquidos agresivos.",
+        "Permite obtener colores imposibles en joyería clásica: negro carbón, azul cobalto, bronce o dorado 18k de alta resistencia.",
+        "Mantiene intactos los biseles y grabados láser del anillo porque la capa mide entre 0,5 y 2 micras."
+      ]
+    },
+    {
+      "id": "resiste-agua-ducha-y-sudor",
+      "heading": "¿Aguanta de verdad la ducha, el mar, la piscina y el sudor?",
+      "paragraphs": [
+        "Sí. El recubrimiento PVD sobre acero quirúrgico 316L o carburo de tungsteno es químicamente inerte frente al agua dulce, el jabón neutro y el sudor humano. A diferencia del latón o del cobre bañados por electrólisis, aquí no hay un metal poroso debajo que se oxide y levante el color desde dentro.",
+        "Por eso las marcas que etiquetan sus anillos como waterproof suelen emplear PVD sobre acero 316L. Puedes lavarte las manos veinte veces al día, entrenar en el gimnasio o ducharte sin que el anillo pierda su tono ni deje cercos oscuros en el dedo. Incluso en agua salada o piscinas cloradas responde bien, aunque siempre conviene aclarar con agua dulce después para evitar acumulación de sal o cloro seco entre las aristas."
+      ],
+      "callout": {
+        "label": "Matiz importante sobre el cloro",
+        "text": "Aunque el PVD dorado resiste el baño ocasional en piscina, la exposición diaria prolongada a cloro concentrado y agua muy caliente en spas puede apagar ligeramente el brillo espejo del acero con los años."
+      }
+    },
+    {
+      "id": "se-pela-o-se-raya-un-anillo-pvd",
+      "heading": "¿Un anillo negro o dorado con PVD se pela o se raya con el tiempo?",
+      "paragraphs": [
+        "Un anillo con PVD auténtico no se pela ni se descascarilla en tiras como ocurre con los anillos pintados o con baños flash baratos. Al estar adherido a nivel iónico, no existe una película blanda que pueda levantarse con la uña o con la humedad.",
+        "Sin embargo, resistente no significa indestructible. El recubrimiento tiene apenas unas micras de espesor: si golpeas el anillo contra una barra de gimnasio moleteada, una pared de hormigón o una encimera de granito, la abrasión mecánica puede desgastar la capa superficial en ese punto concreto y dejar ver el gris metálico del acero o del tungsteno inferior. Por este motivo, los anillos de color negro integral con acabado cepillado disimulan mejor el paso del tiempo que los de brillo espejo."
+      ]
+    },
+    {
+      "id": "como-saber-si-es-pvd-real-antes-de-comprar",
+      "heading": "Cómo identificar un buen anillo PVD al comprar por internet",
+      "paragraphs": [
+        "En fichas de producto de Amazon conviene revisar tres datos antes de pulsar el botón de compra. Primero, el metal base debe ser explícitamente acero inoxidable 316L o carburo de tungsteno; si el anuncio menciona aleación de zinc o latón, el acabado será un baño electrolítico convencional aunque use palabras de marketing llamativas.",
+        "Segundo, comprueba que especifique PVD o IP (Ion Plating) y desconfía de los anillos negros excesivamente ligeros y brillantes a precio de saldo, ya que suelen estar lacados. Tercero, recuerda que ni el acero 316L con PVD ni el tungsteno se pueden agrandar o achicar mediante soldadura sin destruir el recubrimiento, así que acierta con tu talla exacta desde el principio."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto dura el color de un anillo con recubrimiento PVD?",
+      "answer": "Con uso diario normal, un anillo de acero 316L o tungsteno con PVD de buena calidad conserva su color entre 2 y más de 5 años. El desgaste llega solo por roce abrasivo continuado contra superficies duras, no por el agua."
+    },
+    {
+      "question": "¿El recubrimiento PVD puede provocar alergia en la piel?",
+      "answer": "No. El PVD suele utilizar nitruro de titanio o compuestos biocompatibles empleados también en implantes médicos y relojería, y al aplicarse sobre acero quirúrgico 316L o tungsteno libre de cobalto resulta seguro para pieles sensibles."
+    },
+    {
+      "question": "¿Se puede pulir un anillo con PVD si se raya?",
+      "answer": "No es recomendable usar pastas abrasivas ni discos de pulido, porque al rebajar unas micras eliminarías por completo la capa de color PVD y dejarías a la vista el metal base gris."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-anillos-tungsteno-hombre-amazon",
+    "king-will-basic-8mm-tungsteno-analisis",
+    "mejores-anillos-acero-inoxidable-hombre",
+    "mejores-anillos-silicona-gimnasio-deporte"
+  ]
+}

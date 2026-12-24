@@ -1,0 +1,197 @@
+{
+  "id": 92,
+  "slug": "tallas-anillos-samsung-galaxy-ring-vs-oura-ring-4",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "anillos-inteligentes",
+  "title": "Tallas Samsung Galaxy Ring vs Oura Ring 4: Por Qué No Coinciden",
+  "metaDescription": "Comparamos el tallaje interno del Galaxy Ring (tallas 5–15) y el Oura Ring 4 (4–15) frente a tallas US de joyería para evitar cambios.",
+  "primaryKeyword": "tallas samsung galaxy ring vs oura ring 4",
+  "secondaryKeywords": [
+    "talla 9 oura equivale a galaxy ring",
+    "diferencia tallaje smart rings",
+    "sizing kit galaxy ring",
+    "tallas 4 a 15 oura"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español basada en consultas reales sobre tallas, materiales, compromiso o cuidado de joyas.",
+  "amazonBrandsModels": [
+    "Oura Ring 4 Sizing Kit",
+    "Samsung Galaxy Ring"
+  ],
+  "ringSpecBadge": {
+    "material": "Titanio grado 5 (Oura Ring 4) / Titanio (Galaxy Ring)",
+    "purityOrGrade": "Ancho 8 mm (Oura 4) vs 7 mm (Galaxy Ring)",
+    "recommendedWidth": "Rango tallas US propietarias: Oura 4–15 / Galaxy 5–15",
+    "sizeEquivalenceHint": "NO coinciden exactamente con joyería tradicional ni entre sí",
+    "keyAlert": "Usa SIEMPRE el Sizing Kit oficial de cada marca durante 24 horas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-20",
+  "publishedAt": "2027-01-20",
+  "updatedAt": "2027-01-20",
+  "readTime": "7 min de lectura",
+  "wordCount": 1291,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las tallas del Samsung Galaxy Ring (5 a 15) y del Oura Ring 4 (4 a 15) no coinciden con las de joyería tradicional ni son totalmente intercambiables entre sí. Aunque el Oura Ring 4 eliminó los bultos internos, su ancho de 8 mm frente a los 7 mm y las protuberancias de sensores del Galaxy Ring alteran el ajuste en hasta una talla.",
+  "comparisonTable": {
+    "caption": "Comparativa de tallaje, dimensiones y sensores: Samsung Galaxy Ring vs. Oura Ring 4",
+    "headers": [
+      "Característica",
+      "Samsung Galaxy Ring",
+      "Oura Ring 4",
+      "Joyería tradicional (US)"
+    ],
+    "rows": [
+      [
+        "Rango de tallas",
+        "5 a 15 (sin medias tallas)",
+        "4 a 15 (sin medias tallas)",
+        "1 a 15 (con medias tallas)"
+      ],
+      [
+        "Ancho de banda",
+        "7,0 mm (perfil cóncavo)",
+        "8,0 mm (perfil redondeado)",
+        "2 mm a 6 mm habitual"
+      ],
+      [
+        "Grosor",
+        "2,6 mm",
+        "2,88 mm",
+        "1,5 mm a 2,2 mm"
+      ],
+      [
+        "Interior del aro",
+        "3 protuberancias de sensores ópticos",
+        "Totalmente liso (sensores empotrados)",
+        "Liso plano o comfort-fit"
+      ],
+      [
+        "Equivalencia práctica",
+        "Suele pedir 0,5–1 talla más que joyería",
+        "Suele pedir 0,5–1 talla más que joyería",
+        "Referencia estándar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Oura Ring 4 Sizing Kit",
+      "badge": "Paso Obligatorio Oura",
+      "bestFor": "Probar durante 24 horas tu talla exacta de Oura Ring 4 antes de pedir el anillo definitivo",
+      "material": "Polímero rígido moldeado con las cotas exactas de la 4.ª generación",
+      "sizesOrDimensions": "12 aros de prueba (tallas 4 a 15 específicas de Oura Ring 4)",
+      "finishOrPurity": "Interior liso que replica los sensores empotrados del modelo 4",
+      "priceRange": "10 € (descontables en tienda oficial)",
+      "keySpecs": [
+        "Incluye las nuevas tallas 4, 5, 14 y 15 exclusivas del Oura Ring 4",
+        "Ancho real de 8 mm para comprobar la movilidad del dedo",
+        "No es compatible con el tallaje del antiguo Oura Ring Gen 3"
+      ],
+      "pros": [
+        "Evita devoluciones costosas en un anillo inteligente de más de 399 €",
+        "Permite dormir con el aro de prueba para verificar la hinchazón nocturna"
+      ],
+      "cons": [
+        "El plástico pesa menos que el titanio real y desliza ligeramente distinto en piel húmeda"
+      ],
+      "analysis": "Oura cambió su molde interior en el Oura Ring 4 al empotrar los sensores dentro del titanio, por lo que ni siquiera sirve el kit de tallas de la generación anterior. Comprar el Oura Ring 4 Sizing Kit en Amazon o en la web oficial es la única garantía real de acertar entre las tallas 4 y 15, especialmente al no existir medias tallas.",
+      "queryES": "oura ring 4 sizing kit medidor",
+      "queryUS": "oura ring 4 sizing kit"
+    },
+    {
+      "name": "Samsung Galaxy Ring",
+      "badge": "Smart Ring Ligero",
+      "bestFor": "Usuarios del ecosistema Samsung Galaxy que buscan un anillo ligero de 7 mm sin suscripción",
+      "material": "Titanio grado 5 con acabado cóncavo antirrayaduras",
+      "sizesOrDimensions": "Tallas 5 a 15 Samsung; ancho 7,0 mm y grosor 2,6 mm",
+      "finishOrPurity": "Negro titanio, plata titanio y oro titanio",
+      "priceRange": "399 € – 449 €",
+      "keySpecs": [
+        "Incluye 3 sensores internos con ligero relieve para fijar la lectura cardíaca",
+        "Peso ultraligero de 2,3 g a 3,0 g según talla",
+        "Samsung envía su propio Sizing Kit gratuito o lo vende por separado"
+      ],
+      "pros": [
+        "Más estrecho (7 mm) que el Oura Ring 4, lo que facilita cerrar los dedos",
+        "Sin cuota mensual de suscripción para ver sueño y energía"
+      ],
+      "cons": [
+        "Las tres protuberancias internas reducen ligeramente el diámetro útil respecto a un aro liso"
+      ],
+      "analysis": "El Samsung Galaxy Ring apuesta por un perfil cóncavo de 7 mm que protege la superficie exterior frente a roces con mancuernas o mesas. Sin embargo, sus tres pequeños resaltes interiores para los sensores cambian por completo la sensación frente a una alianza convencional: es imprescindible probar el Sizing Kit de Samsung en el dedo índice o corazón antes de confirmar el pedido.",
+      "queryES": "samsung galaxy ring kit tallas",
+      "queryUS": "samsung galaxy ring sizing kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-coinciden-smart-rings-joyeria",
+      "heading": "Por qué un smart ring nunca coincide con tu talla de joyería",
+      "paragraphs": [
+        "Si en tu alianza de boda o anillo habitual llevas una talla 9 estadounidense (equivalente a una 19–20 española), pedir directamente un 9 en un Samsung Galaxy Ring o en un Oura Ring 4 es la receta más segura para tener que devolverlo. El motivo principal es la geometría combinada de anchura y grosor.",
+        "Una alianza clásica mide entre 2 y 4 mm de ancho y unos 1,5 mm de espesor. En cambio, un anillo inteligente mide 7 u 8 mm de ancho y casi 3 mm de grosor para alojar la batería curva, la antena NFC y los fotodiodos. Al ocupar más tramo de falange, necesita más espacio para superar el nudillo y permitir que la sangre circule."
+      ],
+      "bullets": [
+        "En la mayoría de usuarios, la talla de smart ring sube media o una talla completa respecto a una alianza fina.",
+        "Ni Samsung ni Oura fabrican medias tallas: si estás entre una 8,5 y una 9, tendrás que elegir el número entero que mejor estabilice el sensor."
+      ]
+    },
+    {
+      "id": "diferencia-interna-galaxy-ring-vs-oura-4",
+      "heading": "Galaxy Ring vs. Oura Ring 4: cómo influyen los sensores en la talla",
+      "paragraphs": [
+        "Incluso comparando ambos anillos inteligentes entre sí, una talla 9 de Oura Ring 4 no equivale exactamente a una 9 de Samsung Galaxy Ring. En el Oura Ring 4, la marca abandonó los tres bultos de resina de generaciones previas e integró los sensores totalmente al ras del aro interior de titanio, dejando una circunferencia interior limpia.",
+        "El Samsung Galaxy Ring, por el contrario, mantiene tres pequeñas protuberancias internas en la zona inferior. Aunque son discretas, ocupan espacio físico dentro del círculo y hacen que el anillo quede algo más ceñido si lo comparas con un Oura 4 del mismo número. Por otro lado, el Galaxy Ring es 1 mm más estrecho (7 mm frente a 8 mm), lo que ayuda a que pase con algo más de soltura por nudillos pronunciados."
+      ],
+      "callout": {
+        "label": "Dato clave si vienes de Oura Gen 3",
+        "text": "Si ya tenías un Oura Ring 3 en talla 9, no asumas que tu talla en Oura Ring 4 es la misma. Al desaparecer los bultos internos, muchos usuarios sienten el Oura 4 ligeramente más holgado en el mismo número."
+      }
+    },
+    {
+      "id": "en-que-dedo-llevar-anillo-inteligente",
+      "heading": "El dedo importa: índice vs. anular y cambio de mano",
+      "paragraphs": [
+        "Tanto Samsung como Oura recomiendan llevar el anillo inteligente en el dedo índice de la mano no dominante para obtener la señal fotopletismográfica más estable durante el sueño y el ejercicio. Como alternativa válida también funcionan el dedo corazón y el anular.",
+        "Esto explica muchas confusiones al comprar: la gente suele recordar la talla de su dedo anular, pero el dedo índice es normalmente entre 1 y 2 tallas más grueso. Además, elegir una talla que te quede bien en el índice te da un margen de seguridad: si en verano se te hinchan los dedos, siempre puedes pasarlo al anular sin perder mediciones."
+      ]
+    },
+    {
+      "id": "protocolo-24-horas-sizing-kit",
+      "heading": "Cómo usar el Sizing Kit durante 24 horas para no equivocarte",
+      "paragraphs": [
+        "Probarse el aro de plástico cinco minutos en el salón no sirve de nada. La forma correcta de usar el kit de tallas de Samsung o Oura consiste en llevar el aro elegido de forma ininterrumpida durante al menos 24 horas completas, incluyendo una noche de sueño.",
+        "Por la noche y al despertar, los dedos retienen líquido y aumentan de volumen. El aro perfecto debe girar con ligera fricción si lo rotas con la otra mano, pero sin dejar marcas profundas en la piel al levantarte ni deslizarse solo al sacudir la mano mojada."
+      ],
+      "bullets": [
+        "Haz la prueba del puño: cierra la mano con fuerza; si ves un hueco evidente entre el sensor y la piel, necesitas una talla menos.",
+        "Si sientes presión en el nudillo al quitártelo por la mañana, prueba el número inmediatamente superior en otro dedo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Si soy talla 9 en Oura Ring 4, qué talla soy en Samsung Galaxy Ring?",
+      "answer": "No hay una equivalencia exacta garantizada porque el Oura Ring 4 tiene interior liso de 8 mm y el Galaxy Ring tiene 7 mm con tres bultos internos. Muchos usuarios coinciden en número, pero otros necesitan una talla más en Samsung; usa siempre el Sizing Kit de la marca que vayas a comprar."
+    },
+    {
+      "question": "¿Puedo usar un reductor de silicona si el smart ring me queda grande?",
+      "answer": "No es recomendable. Los reductores de silicona elevan el anillo respecto a la piel y bloquean o distorsionan el contacto de los sensores ópticos de pulso, temperatura y oxígeno en sangre."
+    },
+    {
+      "question": "¿Sirve un anillero metálico de joyería tradicional para elegir talla de Oura o Galaxy Ring?",
+      "answer": "Solo como orientación muy aproximada para descartar extremos. Los anilleros metálicos tienen 3 mm de ancho y no reproducen el grosor de casi 3 mm ni los sensores internos de un anillo inteligente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-anillos-inteligentes-calidad-precio",
+    "oura-ring-4-analisis-opiniones",
+    "samsung-galaxy-ring-analisis-opiniones",
+    "ultrahuman-ring-air-analisis-opiniones"
+  ]
+}

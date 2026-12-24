@@ -1,0 +1,193 @@
+{
+  "id": 160,
+  "slug": "que-hacer-si-un-anillo-online-queda-grande-sin-perder-garantia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "medidores-ajustadores-talla",
+  "title": "Qué Hacer si Compraste un Anillo Online y Te Queda Grande",
+  "metaDescription": "Árbol de decisión rápido: cuándo conviene cambiar la talla, cuándo usar un reductor temporal TPU y cuándo llevarlo al taller de joyería.",
+  "primaryKeyword": "que hacer anillo comprado online queda grande",
+  "secondaryKeywords": [
+    "ajustar anillo sin cortarlo",
+    "soluciones temporales anillo grande",
+    "cuando devolver vs ajustar",
+    "reductor invisible anillo"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español basada en consultas reales sobre tallas, materiales, compromiso o cuidado de joyas.",
+  "amazonBrandsModels": [
+    "Eiito Kit Ajustador Invisible",
+    "Gwhole Espirales Silicona"
+  ],
+  "ringSpecBadge": {
+    "material": "Oro, plata, platino, titanio o tungsteno",
+    "purityOrGrade": "Margen seguro de ajuste: 0,5 a 2 tallas",
+    "recommendedWidth": "Reductores TPU para cañas de 1,5 mm a 8 mm",
+    "sizeEquivalenceHint": "1 talla ES equivale a 1 mm de circunferencia",
+    "keyAlert": "No cortes ni limes un anillo en garantía sin autorización escrita de la marca"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "readTime": "7 min de lectura",
+  "wordCount": 1264,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si compraste un anillo online y te queda grande, no lo lleves de inmediato a un taller local: primero revisa si está dentro del plazo de desistimiento o cambio gratuito de talla (habitualmente 14 a 30 días), ya que cualquier manipulación externa anula la garantía. Si la holgura es menor a una talla o el metal no admite soldadura, usa un reductor invisible de TPU.",
+  "comparisonTable": {
+    "caption": "Árbol de decisión: devolver a la tienda, usar reductor temporal o ajustar en taller",
+    "headers": [
+      "Escenario de holgura",
+      "Solución recomendada",
+      "Impacto en la garantía",
+      "Coste estimado"
+    ],
+    "rows": [
+      [
+        "Anillo nuevo sin grabar dentro de 14–30 días",
+        "Cambio de talla con la tienda online",
+        "Mantiene garantía íntegra",
+        "0 € – 15 € (envío)"
+      ],
+      [
+        "Holgura leve (0,5 a 1 talla) o dedos que fluctúan",
+        "Reductor invisible de TPU o espiral",
+        "Cero impacto (reversible)",
+        "6 € – 10 €"
+      ],
+      [
+        "Anillo de titanio, tungsteno o cerámica",
+        "Cambio por talla menor o reductor TPU",
+        "No se pueden cortar ni soldar",
+        "6 € – 10 €"
+      ],
+      [
+        "Joyas heredadas, grabadas o fuera de plazo",
+        "Ajuste en taller de joyería (corte y soldadura)",
+        "Anula garantía de fabricante externo",
+        "25 € – 60 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Eiito Kit Ajustador Invisible",
+      "badge": "Más Discreto",
+      "bestFor": "Anillos de compromiso, solitarios finos y alianzas donde no quieres que se note el reductor",
+      "material": "TPU transparente de grado médico",
+      "sizesOrDimensions": "8 piezas de clip plano + espirales para cañas de 1 mm a 10 mm",
+      "finishOrPurity": "Transparente sin amarilleo rápido",
+      "priceRange": "7 € – 10 €",
+      "keySpecs": [
+        "Clips curvos que abrazan solo la cara interna del aro",
+        "Incluye paño de limpieza y medidor de regalo según lote",
+        "Reduce entre 0,5 y 1,5 tallas sin rayar el metal"
+      ],
+      "pros": [
+        "Prácticamente invisible desde arriba y cómodo al cerrar la mano",
+        "Se instala y retira en segundos sin adhesivos ni calor"
+      ],
+      "cons": [
+        "Conviene sustituir la pieza tras varios meses de uso diario con agua y jabón"
+      ],
+      "analysis": "Cuando recibes un anillo comprado por internet que baila ligeramente pero no quieres quedarte sin él durante semanas esperando un cambio de talla, el kit Eiito de TPU transparente es el recurso más limpio. Sus insertos tipo clip se encajan en la parte inferior de la caña y rellenan el hueco contra la base del dedo sin alterar la estética frontal de la piedra ni dañar el baño de rodio.",
+      "queryES": "eiito ajustador talla anillo invisible",
+      "queryUS": "eiito ring size adjuster invisible"
+    },
+    {
+      "name": "Gwhole Espirales Silicona",
+      "badge": "Mejor Sujeción",
+      "bestFor": "Aros muy holgados (hasta 1,5 tallas de más) o anillos de uso diario que se giran",
+      "material": "Silicona suave flexible libre de BPA",
+      "sizesOrDimensions": "Tiras en espiral de 10 cm recortables para grosores de 1,5 mm a 7 mm",
+      "finishOrPurity": "Translúcido mate suave al tacto",
+      "priceRange": "6 € – 9 €",
+      "keySpecs": [
+        "Formato en espiral continua que envuelve la parte trasera del aro",
+        "Varios diámetros de tubo en el mismo estuche",
+        "Permite regular exactamente cuántas vueltas añadir según la holgura"
+      ],
+      "pros": [
+        "No se suelta al lavarse las manos o quitarse los guantes",
+        "Se corta a medida exacta con unas tijeras pequeñas"
+      ],
+      "cons": [
+        "Aporta algo más de grosor en la zona palmar que un clip plano"
+      ],
+      "analysis": "Si el anillo tiene demasiada holgura para un clip simple o presenta un borde interior muy redondeado donde otros reductores resbalan, las espirales de silicona Gwhole ofrecen un agarre mecánico superior. Al enrollarse alrededor del brazo inferior del anillo, evitan que la sortija cabecee hacia los lados y protegen la garantía mientras decides si solicitas un cambio definitivo.",
+      "queryES": "gwhole ajustador anillos espiral silicona",
+      "queryUS": "gwhole ring size adjuster spiral silicone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "comprobar-politica-cambio-garantia-antes-de-tocar",
+      "heading": "Paso 1: Revisa la política de cambio y garantía antes de tocar el anillo",
+      "paragraphs": [
+        "El error más costoso tras recibir un anillo grande por mensajería es acudir a una joyería local para que lo corten. Casi todas las marcas online incluyen una cláusula estricta: cualquier manipulación por un taller ajeno anula la garantía de fabricación, el baño de rodio gratuito y el derecho de devolución.",
+        "Antes de retirar etiquetas o grabar el interior, comprueba si tu compra tiene primer cambio de talla gratuito. En la Unión Europea dispones además de 14 días de desistimiento en compras online, salvo en piezas personalizadas."
+      ],
+      "bullets": [
+        "Conserva el precinto hasta verificar que el anillo pasa bien por el nudillo.",
+        "Pruébalo al final de la tarde, con las manos templadas.",
+        "Si la marca ofrece reajuste oficial gratuito, tramita el envío asegurado con ellos."
+      ]
+    },
+    {
+      "id": "cuando-usar-reductor-temporal-tpu",
+      "heading": "Paso 2: Cuándo conviene un reductor temporal sin cortar el metal",
+      "paragraphs": [
+        "No todas las holguras justifican pasar por el taller. Si el anillo solo te queda entre media y una talla grande, o si notas que en invierno baila pero en agosto te ajusta bien, reducir el diámetro metálico de forma permanente puede convertirse en un problema cuando suban las temperaturas.",
+        "Un reductor invisible de TPU o una espiral de silicona resulta la opción inteligente en cuatro casos concretos: cuando el nudillo es mucho más ancho que la base del dedo, cuando el anillo tiene pavé completo de piedras alrededor de todo el aro (eternity), cuando está fabricado en tungsteno o titanio, o cuando necesitas llevarlo puesto ya —por ejemplo, tras una pedida de mano— antes de tramitar el ajuste oficial."
+      ],
+      "callout": {
+        "label": "Cuidado con los trucos caseros",
+        "text": "Evita enrollar esparadrapo, cinta aislante o hilo dental en la caña: el adhesivo deja residuos difíciles de limpiar en engastes delicados y puede dañar baños de oro o rodio."
+      }
+    },
+    {
+      "id": "cuando-llevarlo-al-taller-y-que-materiales-no-se-ajustan",
+      "heading": "Paso 3: Qué materiales admite el taller y cuándo merece la pena achicarlo",
+      "paragraphs": [
+        "Si el plazo de cambio expiró o supera por más de dos tallas tu medida real, la solución definitiva es achicar el aro en un taller. El joyero corta la parte inferior de la caña, retira los milímetros sobrantes, suelda los extremos y pule la unión.",
+        "No todos los metales lo permiten: el oro de 18k o 14k, la plata y el platino se ajustan bien (el oro blanco requiere nuevo baño de rodio), mientras que el tungsteno, el titanio, el acero con PVD o la fibra de carbono no pueden soldarse."
+      ],
+      "bullets": [
+        "Oro amarillo, rosa o blanco (18k/14k) y plata 925: totalmente ajustables en taller.",
+        "Anillos con diamantes o circonitas en toda la circunferencia (sin fin): casi imposibles de achicar sin alterar los engastes.",
+        "Tungsteno, cerámica y titanio: requiere cambio de talla con el fabricante o uso permanente de reductor."
+      ]
+    },
+    {
+      "id": "como-medir-desviacion-antes-de-pedir-cambio",
+      "heading": "Paso 4: Calcula exactamente cuántas tallas te sobran antes de pedir el reemplazo",
+      "paragraphs": [
+        "Para no encadenar dos cambios seguidos por internet, no pidas una talla menos a ojo. Si ya tienes el anillo grande en casa, mide su diámetro interior en milímetros con una regla precisa o un calibre y compáralo con la medida real de tu dedo tomada al final de la tarde mediante un anillero metálico o una cinta Multisizer.",
+        "Recuerda que en la escala española y europea cada talla equivale a 1 milímetro de circunferencia interior (aproximadamente 0,32 mm de diámetro). Si tu anillo actual mide 56 mm de contorno (talla 16 ES) y tu dedo mide 54 mm (talla 14 ES), sabes con certeza matemática que debes solicitar un descenso de dos tallas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto cuesta achicar un anillo de oro o plata en una joyería?",
+      "answer": "En España, achicar un anillo liso de plata suele costar entre 20 € y 35 €, mientras que en oro amarillo o rosa de 18 quilates oscila entre 30 € y 50 €. Si es oro blanco y necesita baño de rodio completo tras la soldadura, el precio sube a 45 € – 70 €."
+    },
+    {
+      "question": "¿Los reductores de silicona o TPU rayan el oro de 18 quilates?",
+      "answer": "No. Tanto el TPU como la silicona médica son materiales mucho más blandos que el oro, el platino o la plata, por lo que no arañan el metal. Eso sí, conviene retirarlos cada dos o tres semanas para limpiar el polvo y los restos de crema que puedan acumularse debajo."
+    },
+    {
+      "question": "¿Se puede achicar un anillo ya grabado por dentro sin borrar el texto?",
+      "answer": "Depende de la ubicación del grabado y de cuántas tallas se reduzcan. Si la inscripción está centrada en la parte opuesta a la piedra y solo se quita 1 milímetro, suele conservarse; si el grabado ocupa gran parte del interior, el taller tendrá que volver a grabar esa zona tras soldar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-talla-anillo-amazon",
+    "mejores-reductores-ajustadores-talla-anillo",
+    "eiito-ajustador-invisible-anillos-analisis",
+    "como-medir-diametro-interior-anillo-regla-calibre"
+  ]
+}

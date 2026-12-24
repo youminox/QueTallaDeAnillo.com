@@ -1,0 +1,188 @@
+{
+  "id": 144,
+  "slug": "como-medir-talla-anillo-con-movil-tarjeta-bancaria",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "medidores-ajustadores-talla",
+  "title": "Medir la Talla de Anillo en Pantalla con el Móvil: Precisión Real",
+  "metaDescription": "Cómo calibrar tu pantalla con una tarjeta estándar ISO de 85.60 mm para medir un anillo sobre el cristal y qué margen de error esperar.",
+  "primaryKeyword": "medir talla anillo pantalla movil tarjeta",
+  "secondaryKeywords": [
+    "calibrador pantalla anillo precision",
+    "tarjeta 85.6mm medir anillo",
+    "apps medir anillo fiables",
+    "medir anillo celular"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español basada en consultas reales sobre tallas, materiales, compromiso o cuidado de joyas.",
+  "amazonBrandsModels": [
+    "Cinta Medidora Multisizer",
+    "Anillero Metálico"
+  ],
+  "ringSpecBadge": {
+    "material": "Pantalla de smartphone + tarjeta bancaria ISO/IEC 7810 ID-1",
+    "purityOrGrade": "Calibración obligatoria a 85,60 mm de ancho",
+    "recommendedWidth": "Solo válido para anillos físicos existentes (no dedos)",
+    "sizeEquivalenceHint": "Margen de error típico ±0,3 a ±0,6 mm (hasta 1 talla ES)",
+    "keyAlert": "Sin calibrar con tarjeta, el zoom del navegador o la densidad de píxeles falsean el resultado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-22",
+  "publishedAt": "2027-02-22",
+  "updatedAt": "2027-02-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 1062,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Medir la talla de un anillo sobre la pantalla del móvil tiene una precisión aceptable (±0,5 tallas) solo si calibras primero el medidor digital apoyando una tarjeta bancaria estándar ISO (85,60 mm de ancho) sobre el cristal. Sirve únicamente para anillos que ya tienes; si no calibras la densidad de píxeles, el margen de error supera fácilmente las 2 tallas.",
+  "comparisonTable": {
+    "caption": "Precisión real de medir un anillo en pantalla frente a herramientas físicas",
+    "headers": [
+      "Método de medición",
+      "Qué mide",
+      "Error habitual",
+      "Fiabilidad para oro / boda"
+    ],
+    "rows": [
+      [
+        "Móvil sin calibrar con tarjeta",
+        "Anillo existente",
+        "±1,5 a 3 tallas ES",
+        "Muy baja (no fiable)"
+      ],
+      [
+        "Móvil calibrado con tarjeta 85,60 mm",
+        "Anillo existente",
+        "±0,5 a 1 talla ES",
+        "Media (orientativa)"
+      ],
+      [
+        "Regla escolar / calibre pie de rey",
+        "Anillo existente",
+        "±0,2 a 0,5 mm",
+        "Alta (con calibre)"
+      ],
+      [
+        "Anillero metálico 27 piezas",
+        "Dedo directo",
+        "±0,15 mm",
+        "Muy alta (profesional)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cinta Medidora Multisizer",
+      "badge": "Alternativa Económica",
+      "bestFor": "Salir de dudas si no tienes ningún anillo previo que colocar sobre el móvil",
+      "material": "Polipropileno flexible con lupa lectora",
+      "sizesOrDimensions": "Escala europea 41 a 76 mm (talla ES sumando/restando 40)",
+      "finishOrPurity": "Ventana ampliada para leer milímetros exactos",
+      "priceRange": "4 € – 7 €",
+      "keySpecs": [
+        "Mide directamente el dedo sin depender de la pantalla del teléfono",
+        "Sistema de brida reutilizable con cierre suave",
+        "Pack habitual de 2 unidades"
+      ],
+      "pros": [
+        "Cuesta muy poco y elimina el error de perspectiva al mirar la pantalla",
+        "Permite comprobar el paso real por el nudillo"
+      ],
+      "cons": [
+        "Si aprietas demasiado la tira puedes marcar una talla por debajo de la real"
+      ],
+      "analysis": "Cuando no dispones de un anillo de referencia para apoyar sobre el cristal del smartphone, ninguna app del móvil puede medir tu dedo de forma fiable. En ese caso, una cinta Multisizer física resuelve la duda por apenas unos euros y te da la circunferencia directa en milímetros.",
+      "queryES": "cinta medidora talla anillo multisizer",
+      "queryUS": "multisizer ring sizer belt"
+    },
+    {
+      "name": "Anillero Metálico 27 Piezas",
+      "badge": "Precisión de Taller",
+      "bestFor": "Confirmar la talla exacta antes de comprar alianzas de oro o anillos grabados",
+      "material": "Acero inoxidable 304",
+      "sizesOrDimensions": "27 aros de prueba (US 1–15 / EU 41–76)",
+      "finishOrPurity": "Grabado láser permanente",
+      "priceRange": "8 € – 12 €",
+      "keySpecs": [
+        "Aros rígidos de 3 mm que replican una sortija real",
+        "Permite extraer cada aro del cable para probarlo varios minutos",
+        "Elimina errores de paralaje y pantallas curvas"
+      ],
+      "pros": [
+        "Precisión profesional muy superior a cualquier calibrador digital",
+        "Indispensable si tu anillo tiene banda ancha o nudillo prominente"
+      ],
+      "cons": [
+        "Requiere esperar el envío frente a la inmediatez del móvil"
+      ],
+      "analysis": "La pantalla del móvil sirve como orientación rápida para bisutería o plata económica, pero cuando vas a encargar una pieza de oro de 18 quilates o un anillo personalizado que no admite cambios, un anillero metálico de acero inoxidable elimina por completo el margen de error visual.",
+      "queryES": "anillero metalico 27 piezas medidor anillo",
+      "queryUS": "stainless steel ring sizer 27 pieces"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-es-obligatoria-la-tarjeta-85-60mm",
+      "heading": "Por qué necesitas una tarjeta bancaria de 85,60 mm para calibrar",
+      "paragraphs": [
+        "Cada teléfono móvil tiene una resolución, una densidad de píxeles por pulgada (PPI) y una configuración de zoom del navegador distintas. Si abres una web o aplicación de medición de anillos sin calibrarla antes, el círculo que ves en pantalla puede estar un 10 % más grande o más pequeño que la realidad, arruinando la talla por completo.",
+        "Todas las tarjetas bancarias, el DNI electrónico y el carné de conducir siguen el estándar internacional ISO/IEC 7810 ID-1, lo que significa que miden exactamente 85,60 mm de ancho por 53,98 mm de alto. Al apoyar la tarjeta sobre el cristal y ajustar el deslizador de la app hasta que los bordes coincidan al milímetro, el software calcula la escala real de tu pantalla."
+      ]
+    },
+    {
+      "id": "paso-a-paso-medir-anillo-en-pantalla",
+      "heading": "Cómo medir tu anillo sobre el móvil paso a paso",
+      "paragraphs": [
+        "Una vez calibrada la pantalla con tu tarjeta, coloca el móvil en horizontal sobre una mesa plana y con buena luz cenital. Si lo sujetas en la mano o lo miras desde un ángulo inclinado, el grosor del cristal protector y la perspectiva desplazarán visualmente los bordes del círculo.",
+        "Apoya un anillo que ya te quede cómodo sobre el círculo guía de la pantalla y mueve el control deslizante hasta que la línea luminosa toque exactamente el borde interior del metal, sin incluir el grosor de la banda ni quedar por fuera."
+      ],
+      "bullets": [
+        "Retira cualquier funda con bordes elevados si impide que el anillo apoye plano sobre el cristal.",
+        "Si tu móvil tiene pantalla curva en los laterales, coloca el anillo estrictamente en el centro.",
+        "Repite el ajuste dos veces desde cero para confirmar que obtienes el mismo diámetro."
+      ]
+    },
+    {
+      "id": "errores-que-falsean-medicion-movil",
+      "heading": "Los 3 fallos que arruinan la medición en pantalla",
+      "paragraphs": [
+        "Incluso tras calibrar con una tarjeta bancaria, existen tres errores muy habituales que explican por qué muchas compras fallan por media o una talla completa. El primero es el efecto de paralaje: mirar la pantalla ligeramente de lado hace que el borde interior del anillo parezca coincidir con un círculo mayor o menor.",
+        "El segundo fallo ocurre con los anillos de interior abombado (comfort fit) o con piedras grandes que levantan un extremo del aro. Al no apoyar todo el círculo interior pegado al cristal, la sombra proyectada confunde la lectura exacta del diámetro."
+      ],
+      "callout": {
+        "label": "Regla de seguridad visual",
+        "text": "Cierra un ojo y sitúa la vista justo en vertical sobre el centro del anillo. El círculo de la pantalla debe quedar tangente al borde interno del metal, nunca oculto bajo él."
+      }
+    },
+    {
+      "id": "cuando-fiarse-del-movil-y-cuando-no",
+      "heading": "Cuándo basta el móvil y cuándo usar un medidor físico",
+      "paragraphs": [
+        "El calibrador de pantalla con tarjeta bancaria es una herramienta fantástica para filtrar rápido si necesitas una talla 12 o una 16 antes de comprar un anillo de acero, silicona o plata con devolución gratuita.",
+        "En cambio, no confíes exclusivamente en el móvil si vas a encargar una alianza de oro grabada, si la diferencia de 0,4 mm te deja justo entre dos tallas o si tienes que medir directamente el dedo porque no posees ningún anillo previo. En esos casos, un calibre escolar o un anillero físico de acero marcan la diferencia."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo medir mi dedo directamente en la pantalla del móvil sin tener un anillo?",
+      "answer": "No de forma fiable. Apoyar la yema del dedo sobre el cristal aplasta el tejido blando y distorsiona por completo el ancho real, además de que la pantalla no puede comprobar el paso por el nudillo."
+    },
+    {
+      "question": "¿Sirve cualquier tarjeta de plástico para calibrar la pantalla?",
+      "answer": "Sirven todas las tarjetas de crédito, débito, DNI moderno o tarjeta sanitaria con formato estándar ISO ID-1 (85,60 × 53,98 mm). Evita tarjetas de fidelización mini o de cartón recortado."
+    },
+    {
+      "question": "¿Qué hago si el móvil me marca entre 17,2 mm y 17,6 mm?",
+      "answer": "Ese rango cae justo entre la talla 14 y la 15 española (6,75 a 7,25 US). Ante la duda por el margen de error de la pantalla, redondea siempre hacia la talla superior, sobre todo si el nuevo anillo es ancho."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-talla-anillo-amazon",
+    "mejores-reductores-ajustadores-talla-anillo",
+    "eiito-ajustador-invisible-anillos-analisis",
+    "como-medir-diametro-interior-anillo-regla-calibre"
+  ]
+}

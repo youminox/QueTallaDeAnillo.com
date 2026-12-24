@@ -1,0 +1,194 @@
+{
+  "id": 31,
+  "slug": "como-medir-diametro-interior-anillo-regla-calibre",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "medidores-ajustadores-talla",
+  "title": "Cómo Medir el Diámetro Interior de un Anillo con Regla o Calibre",
+  "metaDescription": "Paso a paso para medir únicamente el hueco interior de un anillo sin sumar el grosor del aro y evitar el típico error de +2 tallas.",
+  "primaryKeyword": "como medir diametro interior anillo regla",
+  "secondaryKeywords": [
+    "medir anillo existente mm",
+    "error medir borde exterior anillo",
+    "usar pie de rey anillo",
+    "diametro a talla"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español basada en consultas reales sobre tallas, materiales, compromiso o cuidado de joyas.",
+  "amazonBrandsModels": [
+    "Mitutoyo 500-196-30",
+    "Adoric Calibre Fibra de Carbono"
+  ],
+  "ringSpecBadge": {
+    "material": "Regla milimetrada plana o calibre (pie de rey) con mordazas internas",
+    "purityOrGrade": "Precisión: ±0,5 mm con regla / ±0,02 mm con calibre",
+    "recommendedWidth": "Medir en el punto medio del círculo interior",
+    "sizeEquivalenceHint": "Cada 0,32 mm de diámetro interior equivalen aprox. a 1 talla española",
+    "keyAlert": "Sumar el grosor del metal exterior añade entre 2 y 4 tallas falsas al resultado"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "6 min de lectura",
+  "wordCount": 1232,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para medir el diámetro interior de un anillo, apoya la joya sobre una regla milimetrada y mide exclusivamente la distancia del hueco interno de borde interior a borde interior, pasando por el centro exacto sin incluir el grosor del metal. Si dispones de un calibre o pie de rey, utiliza las mordazas superiores de medición interna para obtener décimas de milímetro exactas.",
+  "comparisonTable": {
+    "caption": "Impacto real en la talla si cometes errores de lectura al medir el diámetro interior",
+    "headers": [
+      "Diámetro medido",
+      "Talla España real",
+      "Talla USA real",
+      "Error si mides 1 mm de más (borde)"
+    ],
+    "rows": [
+      [
+        "15,3 mm",
+        "8",
+        "4,5",
+        "Marca talla 11 (+3 tallas)"
+      ],
+      [
+        "16,5 mm",
+        "12",
+        "6",
+        "Marca talla 15 (+3 tallas)"
+      ],
+      [
+        "17,3 mm",
+        "14",
+        "7",
+        "Marca talla 17 (+3 tallas)"
+      ],
+      [
+        "18,1 mm",
+        "17",
+        "8",
+        "Marca talla 20 (+3 tallas)"
+      ],
+      [
+        "19,0 mm",
+        "20",
+        "9",
+        "Marca talla 23 (+3 tallas)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Adoric Calibre Digital de Fibra de Carbono 150 mm",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Medir anillos de oro, plata o platino en casa sin riesgo de rayarlos",
+      "material": "Compuesto de fibra de carbono y plástico ABS",
+      "sizesOrDimensions": "0 – 150 mm (resolución 0,1 mm)",
+      "finishOrPurity": "Mordazas suaves no conductoras",
+      "priceRange": "10 € – 15 €",
+      "keySpecs": [
+        "Mordazas superiores específicas para medir huecos interiores de anillos",
+        "Botón de puesta a cero instantánea y cambio entre mm y pulgadas",
+        "Cuerpo ligero que no araña acabados pulidos ni baños de rodio"
+      ],
+      "pros": [
+        "Precisión diez veces superior a la de una regla escolar de plástico",
+        "No raya las joyas delicadas al abrir las puntas internas"
+      ],
+      "cons": [
+        "Su precisión es de 0,1 mm, suficiente para joyería pero inferior a un calibre profesional de taller"
+      ],
+      "analysis": "Medir décimas de milímetro a ojo sobre las rayas negras de una regla escolar es difícil, y en tallas de anillos apenas 0,6 mm de error ya suponen casi dos tallas españolas de diferencia. El calibre digital Adoric de fibra de carbono resuelve esa imprecisión por muy poco dinero: basta colocar las dos puntas superiores dentro del aro, abrirlas suavemente hasta que toquen las paredes internas y leer el número exacto en la pantalla sin temor a rayar el metal. Es una herramienta ligera, precisa y reutilizable para cualquier compra futura de joyería.",
+      "queryES": "adoric calibre digital fibra carbono",
+      "queryUS": "adoric digital caliper carbon fiber"
+    },
+    {
+      "name": "Mitutoyo 500-196-30 Calibre Digital Profesional 150 mm",
+      "badge": "Precisión de Taller",
+      "bestFor": "Orfebres, coleccionistas o quienes buscan exactitud absoluta de 0,01 mm",
+      "material": "Acero inoxidable templado",
+      "sizesOrDimensions": "0 – 150 mm (resolución 0,01 mm)",
+      "finishOrPurity": "Sensor electromagnético ABSOLUTE AOS",
+      "priceRange": "110 € – 145 €",
+      "keySpecs": [
+        "Exactitud certificada de ±0,02 mm en toda la escala",
+        "Mordazas rectificadas de acero inoxidable de máxima durabilidad",
+        "Batería de larga duración con lectura fluida sin saltos"
+      ],
+      "pros": [
+        "Referencia mundial en metrología para talleres de joyería y mecánica",
+        "Mide tanto el diámetro interior como el espesor exacto de la caña"
+      ],
+      "cons": [
+        "Precio elevado para uso ocasional y requiere tacto suave para no marcar oro blando"
+      ],
+      "analysis": "Si trabajas en joyería, compras piezas de alta gama con frecuencia o ya utilizas herramientas de precisión en casa, el Mitutoyo 500-196-30 juega en otra liga frente a los calibres económicos. Sus mordazas rectificadas eliminan cualquier holgura mecánica y ofrecen lecturas repetibles a la centésima de milímetro. Solo conviene apoyar sus puntas metálicas con delicadeza al medir anillos de oro de 18k para evitar micro-marcas en el interior. Además, su sistema electromagnético mantiene el punto cero sin perder la referencia aunque lo apagues y lo vuelvas a encender.",
+      "queryES": "mitutoyo 500 196 30 calibre digital",
+      "queryUS": "mitutoyo 500-196-30 digital caliper"
+    }
+  ],
+  "sections": [
+    {
+      "id": "el-error-clasico-del-borde-exterior",
+      "heading": "El error de +2 o +3 tallas: por qué nunca debes contar el metal",
+      "paragraphs": [
+        "La razón número uno por la que alguien que mide su anillo con una regla termina comprando una sortija enorme es incluir el grosor del aro en la medición. Un anillo estándar suele tener entre 1,2 mm y 2 mm de espesor de pared en cada lado. Si mides de extremo exterior a extremo exterior, sumas entre 2,4 mm y 4 mm extra.",
+        "En escala de joyería, cada milímetro completo de diámetro adicional equivale aproximadamente a tres tallas españolas (o una talla americana entera). Es decir, un pequeño descuido al apoyar el cero de la regla sobre el borde externo del metal arruina por completo la compra."
+      ],
+      "callout": {
+        "label": "Dato clave",
+        "text": "En joyería solo importa el espacio que ocupa tu dedo: mide únicamente el aire interior del círculo, de pared interna a pared interna."
+      }
+    },
+    {
+      "id": "paso-a-paso-con-regla-milimetrada",
+      "heading": "Cómo medir el diámetro interior con una regla normal paso a paso",
+      "paragraphs": [
+        "Si no tienes un pie de rey a mano, puedes lograr una medición fiable con una regla rígida (mejor metálica o de plástico transparente con marcas nítidas) siguiendo un orden estricto:",
+        "Coloca el anillo sobre una hoja blanca bien iluminada para generar contraste. Sitúa la línea exacta del 0 mm justo donde termina el metal por dentro en el lado izquierdo —no en el borde de la regla, ya que muchas reglas tienen un margen inicial antes del cero—. Mira completamente perpendicular desde arriba, cerrando un ojo si es necesario para evitar el error de paralaje, y lee la marca donde empieza el metal interior del lado derecho pasando por el centro más ancho."
+      ],
+      "bullets": [
+        "Mide siempre en dos direcciones distintas (vertical y horizontal) para comprobar que el anillo no esté ovalado por el uso.",
+        "Si el anillo está ligeramente deformado, haz la media aritmética entre ambas medidas.",
+        "Si te resulta incómodo alinear la regla sobre el aro, traza primero el contorno interno con un lápiz afilado sobre papel y mide el dibujo."
+      ]
+    },
+    {
+      "id": "como-usar-un-calibre-o-pie-de-rey",
+      "heading": "Cómo usar correctamente un calibre o pie de rey en un anillo",
+      "paragraphs": [
+        "El calibre (o pie de rey) tiene dos juegos de pinzas: unas mordazas grandes inferiores para exteriores y unas puntas pequeñas superiores diseñadas específicamente para diámetros internos. Para medir un anillo nunca uses las pinzas grandes; usa siempre las puntas superiores.",
+        "Enciende el calibre, asegúrate de que marca 0,0 mm cuando está cerrado y desliza las puntas superiores dentro del hueco del anillo. Abre el carro suavemente hasta que las caras exteriores de las puntas toquen las paredes internas del aro sin presionar ni inclinar la herramienta. Mueve ligeramente el anillo de lado a lado para confirmar que estás en el diámetro máximo exacto antes de leer la cifra."
+      ]
+    },
+    {
+      "id": "anillos-con-interior-abombado-comfort-fit",
+      "heading": "Cuidado con los anillos de interior abombado (Comfort Fit)",
+      "paragraphs": [
+        "Muchos anillos modernos de boda, tungsteno o titanio tienen un perfil interior redondeado llamado comfort fit. En estas piezas, la boca de entrada del anillo es ligeramente más ancha que el punto central más estrecho donde apoya el dedo.",
+        "Si mides con una regla apoyada arriba, leerás el diámetro del borde biselado y no el del centro real, sobreestimando la talla. Con un calibre de mordazas finas puedes introducir las puntas justo hasta el ecuador interno del aro para obtener la medida verdadera que toca tu piel."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi regla marca 20 mm si mi anillo es talla 12?",
+      "answer": "Porque casi con seguridad estás midiendo el diámetro exterior incluyendo el grosor del metal de ambos lados. Una talla 12 española (talla 6 US) tiene un diámetro interior exacto de 16,5 mm. Si la pared del anillo mide 1,75 mm por cada lado, el diámetro exterior sumará 20 mm totales."
+    },
+    {
+      "question": "¿Qué hago si mi anillo está un poco ovalado por golpes o uso?",
+      "answer": "Es muy habitual en anillos finos de plata u oro blando tras meses de uso diario. Mide el diámetro interior en el eje más largo y en el eje más corto, súmalos y divídelos entre dos. Ese promedio corresponde a la circunferencia original del aro antes de deformarse."
+    },
+    {
+      "question": "¿Es mejor medir el diámetro interior o la circunferencia del dedo?",
+      "answer": "Si ya tienes un anillo que te queda perfecto en ese mismo dedo, medir su diámetro interior con un calibre es más preciso que rodearte el dedo con papel, porque el metal rígido ya ha superado la prueba real del nudillo sin estirarse ni apretar la piel."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-talla-anillo-amazon",
+    "mejores-reductores-ajustadores-talla-anillo",
+    "eiito-ajustador-invisible-anillos-analisis",
+    "diferencia-medir-circunferencia-dedo-vs-diametro-interior"
+  ]
+}

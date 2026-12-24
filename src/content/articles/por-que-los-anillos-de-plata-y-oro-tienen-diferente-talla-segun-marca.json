@@ -1,0 +1,194 @@
+{
+  "id": 204,
+  "slug": "por-que-los-anillos-de-plata-y-oro-tienen-diferente-talla-segun-marca",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "guia-tallas-materiales-tendencias",
+  "title": "Por Qué tu Talla de Anillo Cambia Entre Marcas (y Cómo Evitarlo)",
+  "metaDescription": "Tolerancias de fundición, grosores de pared y escalas propias (Pandora, Tous, Swarovski, Amazon US): por qué los milímetros son tu única verdad.",
+  "primaryKeyword": "por que cambia talla anillo segun marca joyeria",
+  "secondaryKeywords": [
+    "tolerancias fabricacion anillos",
+    "talla pandora vs joyeria tradicional",
+    "molde plano vs curvo",
+    "medir en mm siempre"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español basada en consultas reales sobre tallas, materiales, compromiso o cuidado de joyas.",
+  "amazonBrandsModels": [
+    "Anillero Metálico Profesional",
+    "Mandril 4 Escalas"
+  ],
+  "ringSpecBadge": {
+    "material": "Plata 925, oro 18k/9k, acero y cristal",
+    "purityOrGrade": "Tolerancia industrial habitual ±0,2 mm a ±0,4 mm",
+    "recommendedWidth": "Ajusta +0,5 talla en bandas de más de 5 mm",
+    "sizeEquivalenceHint": "Usa siempre circunferencia interior en mm (ISO 48–70)",
+    "keyAlert": "Pandora, Tous y Swarovski usan numeraciones o saltos de talla propios"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "readTime": "6 min de lectura",
+  "wordCount": 1235,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Tu talla de anillo cambia entre marcas por tres razones: cada firma usa su propia escala numérica (Pandora usa circunferencia ISO en mm, Tous usa tallaje español pero con saltos pares y Swarovski usa equivalencias propias), las tolerancias de fundición varían hasta en 0,4 mm y el perfil interior (plano frente a media caña o comfort-fit) altera la sensación de ajuste.",
+  "comparisonTable": {
+    "caption": "Por qué una misma persona usa números distintos según la marca o plataforma",
+    "headers": [
+      "Marca / Tienda",
+      "Sistema de tallaje que usa",
+      "Ejemplo para dedo 54 mm (17,2 mm Ø)",
+      "Particularidad de ajuste"
+    ],
+    "rows": [
+      [
+        "Joyería tradicional España",
+        "Escala española Tatum (circunferencia − 40)",
+        "Talla 14",
+        "Permite medias tallas en taller de oro 18k"
+      ],
+      [
+        "Pandora",
+        "Escala europea ISO (circunferencia en mm)",
+        "Talla 54 (saltos de 2 en 2: 52, 54, 56)",
+        "Sin tallas impares; muchos modelos son gruesos"
+      ],
+      [
+        "Tous",
+        "Escala española por pares (10, 12, 14, 16)",
+        "Talla 14",
+        "Diseños volumen/oso suelen sentirse algo más justos"
+      ],
+      [
+        "Swarovski",
+        "Numeración propia (50, 52, 55, 58, 60)",
+        "Talla 55",
+        "Bandas anchas con cristales que no admiten reajuste"
+      ],
+      [
+        "Amazon US / AliExpress",
+        "Escala estadounidense (US 5 a 13)",
+        "Talla US 7 (54,4 mm)",
+        "Tolerancias variables en plata económica y acero"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Anillero Metálico Profesional 27 Piezas",
+      "badge": "Referencia en Milímetros",
+      "bestFor": "Conocer tu circunferencia exacta en milímetros (41–76) y convertirla a cualquier marca",
+      "material": "Acero inoxidable 304",
+      "sizesOrDimensions": "27 aros con doble escala US (1–15) y europea ISO (41–76 mm)",
+      "finishOrPurity": "Grabado láser de precisión con bordes comfort-fit",
+      "priceRange": "8 € – 12 €",
+      "keySpecs": [
+        "Te da el dato universal en milímetros independientemente de la etiqueta de la marca",
+        "Aros independientes desmontables para probar en distintos dedos",
+        "Acero rígido que no cede ni deforma la lectura"
+      ],
+      "pros": [
+        "Permite comprar con seguridad en Pandora, Tous, Swarovski o Amazon US",
+        "Elimina confusiones entre talla española (14) y europea (54)"
+      ],
+      "cons": [
+        "Conviene sumar media talla extra si el anillo elegido supera los 6 mm de ancho"
+      ],
+      "analysis": "Tener un anillero metálico con escala ISO en milímetros en casa es la forma más sencilla de independizarte de los nombres de talla de cada joyería. Una vez sabes que tu dedo mide exactamente 54 milímetros de contorno, puedes entrar en la guía de cualquier fabricante —ya use tallaje español, estadounidense o códigos propios— y elegir el equivalente exacto en milímetros.",
+      "queryES": "anillero metalico profesional 27 piezas",
+      "queryUS": "stainless steel ring sizer 27 pieces"
+    },
+    {
+      "name": "Mandril Aluminio Graduado 4 Escalas",
+      "badge": "Verificador de Compras",
+      "bestFor": "Comprobar si un anillo recibido por internet cumple realmente con la talla anunciada",
+      "material": "Aluminio macizo anodizado",
+      "sizesOrDimensions": "Escalas EU (41–76), US (2–15), UK y HK",
+      "finishOrPurity": "Cono torneado con marcas nítidas",
+      "priceRange": "10 € – 15 €",
+      "keySpecs": [
+        "Verifica en segundos la talla real de anillos de plata, oro o acero",
+        "Detecta desviaciones de fundición o errores de etiquetado antes de que venza la devolución",
+        "Superficie lisa que no raya metales preciosos"
+      ],
+      "pros": [
+        "Muestra a la vez la equivalencia en cuatro sistemas internacionales",
+        "Útil para medir anillos antiguos sin contraste de talla"
+      ],
+      "cons": [
+        "Solo mide anillos ya fabricados, no el dedo directamente"
+      ],
+      "analysis": "Cuando pides un anillo de plata u oro online y notas que aprieta más de lo esperado, el mandril graduado te saca de dudas al instante. Basta con deslizar la pieza por el cono para comprobar si tu dedo ha cambiado o si el fabricante ha entregado un molde medio número más pequeño por tolerancia de fundición.",
+      "queryES": "mandril medidor anillos aluminio 4 escalas",
+      "queryUS": "aluminum ring sizer mandrel 4 scales"
+    }
+  ],
+  "sections": [
+    {
+      "id": "escalas-propias-y-saltos-de-talla-por-marca",
+      "heading": "Escalas propias y saltos de dos en dos: el origen del lío",
+      "paragraphs": [
+        "La primera causa por la que tu talla parece cambiar de una tienda a otra es que cada firma elige qué números fabricar. En la joyería tradicional española, una talla 14 equivale a 54 mm de circunferencia interior, pero firmas internacionales como Pandora utilizan directamente el número ISO europeo (54) y fabrican solo tallas pares (50, 52, 54, 56), omitiendo las impares.",
+        "Swarovski da un paso más y agrupa sus tallas en saltos propios (50, 52, 55, 58, 60), de modo que quien usa un 54 en Pandora se ve obligado a elegir entre un 52 justo o un 55 algo holgado. En Amazon Estados Unidos ocurre algo parecido con las medias tallas US: un 6,5 estadounidense equivale a 53,1 mm, cayendo exactamente entre dos tallas pares españolas."
+      ],
+      "bullets": [
+        "Pandora: usa circunferencia ISO (52, 54, 56); resta 40 para ver la talla española.",
+        "Tous: utiliza numeración española par (10, 12, 14, 16) en la mayoría de colecciones.",
+        "Swarovski: salta del 52 al 55 y del 55 al 58, dejando huecos intermedios."
+      ]
+    },
+    {
+      "id": "tolerancias-de-fundicion-y-pulido-entre-plata-y-oro",
+      "heading": "Tolerancias de fundición y pulido: por qué la plata y el oro no clavan el milímetro",
+      "paragraphs": [
+        "Incluso dentro de una misma marca y con el mismo número grabado, dos anillos pueden variar ligeramente en diámetro real. Al fundir plata 925 u oro de 18 quilates mediante cera perdida, el metal se contrae al enfriarse y después pasa por fases manuales de desbastado y pulido interior.",
+        "Ese pulido artesanal puede ampliar el aro entre 0,15 y 0,35 milímetros en circunferencia, suficiente para que dos piezas etiquetadas como talla 14 se sientan distintas en el dedo. En anillos económicos producidos en serie en acero o latón, los moldes desgastados amplían aún más esa tolerancia."
+      ]
+    },
+    {
+      "id": "perfil-interior-plano-vs-comfort-fit-y-grosor",
+      "heading": "Molde plano vs. interior curvo (comfort-fit) y ancho de la banda",
+      "paragraphs": [
+        "La geometría interna del aro influye tanto como el diámetro. Un anillo con interior plano (habitual en sortijas clásicas de plata y diseños vintage) apoya toda su anchura contra la piel y ofrece más fricción al pasar por el nudillo. En cambio, una alianza con interior abombado o comfort-fit reduce la superficie de contacto y se desliza con mucha más facilidad, sintiéndose casi un cuarto de talla más cómoda a igual diámetro.",
+        "A esto se suma el ancho de la banda: una alianza de 2 mm en oro blanco te quedará perfecta en talla 12, pero un anillo ancho de 7 mm de la misma talla y marca te oprimirá el dedo y requerirá subir a una 13."
+      ],
+      "callout": {
+        "label": "Regla de oro para comprar sin errores",
+        "text": "Olvida el número comercial ('14', 'M' o '7') y busca siempre en la tabla de la marca la equivalencia en milímetros de circunferencia o diámetro interior."
+      }
+    },
+    {
+      "id": "como-medir-en-milimetros-para-acertar-en-cualquier-tienda",
+      "heading": "Cómo usar los milímetros como tu única verdad al comprar online",
+      "paragraphs": [
+        "Para dejar de adivinar en cada tienda nueva, anota en el móvil dos cifras reales de tu dedo anular o del dedo donde vayas a llevar el anillo: tu circunferencia interior en milímetros (por ejemplo, 54 mm) y tu diámetro interior (17,2 mm). Esas dos medidas físicas no cambian jamás, aunque una marca llame a esa talla 14, otra 54 y otra US 7.",
+        "Cuando vayas a comprar un diseño ancho, entrelazado o de una marca con saltos de talla (como Swarovski o Pandora), aplica sobre tus milímetros reales un margen de +0,5 a +1 mm de circunferencia si dudas entre dos números."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué en Pandora uso una talla 54 y en una joyería española una 14?",
+      "answer": "En realidad es exactamente la misma medida expresada en dos sistemas distintos. Pandora utiliza la escala europea ISO basada en la circunferencia interior en milímetros (54 mm), mientras que la joyería tradicional en España resta 40 a esa cifra (54 − 40 = talla 14)."
+    },
+    {
+      "question": "¿Es verdad que los anillos de plata tallan distinto que los de oro?",
+      "answer": "No por el metal en sí, sino por el diseño y la fabricación. Las piezas de plata de marcas de moda suelen tener bandas más anchas, relieves o menor control de tolerancia en serie que una alianza de oro de taller, lo que hace que aprieten más a igualdad de número."
+    },
+    {
+      "question": "¿Qué hago si mi talla en milímetros cae entre dos tallas de la marca?",
+      "answer": "Elige siempre la talla inmediatamente superior, especialmente si el anillo es ancho o no admite ajuste en taller (como el acero, el titanio o los anillos con cristales engastados). Si queda ligeramente holgado en invierno, puedes usar un reductor invisible."
+    }
+  ],
+  "relatedSlugs": [
+    "como-saber-talla-anillo-en-casa-sin-medidor",
+    "tabla-equivalencias-tallas-anillos-espana-usa-mexico-europa",
+    "equivalencia-tallas-anillos-latinoamerica-chile-argentina-colombia-peru",
+    "como-averiguar-talla-anillo-pareja-en-secreto"
+  ]
+}

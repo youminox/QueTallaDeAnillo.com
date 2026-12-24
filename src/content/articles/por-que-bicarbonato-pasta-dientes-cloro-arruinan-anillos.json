@@ -1,0 +1,188 @@
+{
+  "id": 116,
+  "slug": "por-que-bicarbonato-pasta-dientes-cloro-arruinan-anillos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "limpieza-cuidado-joyas",
+  "title": "Por Qué el Cloro, la Pasta de Dientes y el Bicarbonato Arruinan Joyas",
+  "metaDescription": "La corrosión bajo tensión del cloro en soldaduras de oro, la abrasividad de la sílice dental en metales blandos y alternativas seguras.",
+  "primaryKeyword": "bicarbonato pasta dientes cloro arruinan joyas",
+  "secondaryKeywords": [
+    "cloro piscina daña oro 18k",
+    "pasta de dientes raya oro plata",
+    "lejia fisura oro blanco",
+    "errores caseros limpiar joyas"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español basada en consultas reales sobre tallas, materiales, compromiso o cuidado de joyas.",
+  "amazonBrandsModels": [
+    "Hagerty Jewel Clean",
+    "Connoisseurs Precious Cleaner"
+  ],
+  "ringSpecBadge": {
+    "material": "Oro 18k/14k, oro blanco rodiado, plata 925 y garras de engaste",
+    "purityOrGrade": "Dureza Mohs 2,5–3 (oro/plata) frente a 6–7 de la sílice dental",
+    "recommendedWidth": "Limpieza química suave sin fricción abrasiva en garras y soldaduras",
+    "sizeEquivalenceHint": "Quítate el anillo antes de nadar o limpiar: el agua fría encoge el dedo y facilita perderlo",
+    "keyAlert": "El cloro ataca las aleaciones y soldaduras del oro 18k provocando grietas invisibles hasta que parte el aro"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-04",
+  "publishedAt": "2027-02-04",
+  "updatedAt": "2027-02-04",
+  "readTime": "7 min de lectura",
+  "wordCount": 1307,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El cloro no daña el oro puro, pero provoca corrosión bajo tensión en el cobre, la plata y el níquel de las aleaciones de 18k y 14k, debilitando soldaduras y garras hasta partirlas. Por su parte, la pasta de dientes y el bicarbonato contienen partículas abrasivas más duras que el oro y la plata, dejando microrrayas que apagan el brillo.",
+  "comparisonTable": {
+    "caption": "Impacto real de los limpiadores caseros habituales frente a soluciones específicas de joyería",
+    "headers": [
+      "Producto o agente",
+      "Mecanismo de daño",
+      "Metales y gemas más vulnerables",
+      "Alternativa segura"
+    ],
+    "rows": [
+      [
+        "Cloro y lejía (piscinas / limpieza)",
+        "Corrosión bajo tensión y picaduras en soldaduras",
+        "Oro 18k/14k, oro blanco, garras finas y soldaduras",
+        "Quitarse el anillo y usar baño específico sin cloro"
+      ],
+      [
+        "Pasta de dientes",
+        "Abrasión por sílice hidratada (Mohs 6–7)",
+        "Oro pulido (Mohs 2,5–3), plata 925 y perlas",
+        "Jabón neutro diluido y cepillo ultrasuave"
+      ],
+      [
+        "Bicarbonato sódico en pasta",
+        "Fricción cristalina y microarañazos acumulativos",
+        "Baños de rodio, chapados de oro y gemas blandas",
+        "Baño líquido formulado para joyería"
+      ],
+      [
+        "Limpiador específico (ej. Hagerty)",
+        "Disuelve grasa sin atacar aleaciones ni pulido",
+        "Seguro en oro, platino y diamantes (evitar en perlas)",
+        "Enjuague con agua templada y secado con microfibra"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Hagerty Jewel Clean",
+      "badge": "Alternativa Segura Oro y Diamantes",
+      "bestFor": "Devolver el brillo a solitarios de oro, platino y piedras duras sin frotar con abrasivos",
+      "material": "Solución líquida limpiadora con cestillo de inmersión y cepillo suave",
+      "sizesOrDimensions": "Bote de 170 ml reutilizable para decenas de limpiezas",
+      "finishOrPurity": "Fórmula sin cloro ni partículas abrasivas",
+      "priceRange": "10 € – 14 €",
+      "keySpecs": [
+        "Cesta interior para sumergir el anillo sin riesgo de caída por el desagüe",
+        "Disuelve cremas, aceites corporales y restos de jabón en 2 minutos",
+        "Incluye cepillo de cerdas blandas para limpiar bajo la culata de la gema"
+      ],
+      "pros": [
+        "Limpia sin rayar el pulido espejo del oro ni desgastar el baño de rodio",
+        "Resultados inmediatos en diamantes, zafiros y moissanitas apagados por la grasa"
+      ],
+      "cons": [
+        "No es apto para perlas, ópalos, esmeraldas tratadas ni turquesas"
+      ],
+      "analysis": "Cuando un anillo de compromiso pierde luminosidad, casi nunca es suciedad incrustada en el metal, sino una película de crema de manos y grasa bajo la piedra que impide el paso de la luz. Hagerty Jewel Clean sustituye los trucos agresivos de cocina por un baño formulado específicamente para joyería fina: disuelve esos residuos en dos minutos sin rayar el oro de 18 quilates ni atacar las soldaduras. Basta sumergir el cestillo, pasar suavemente su cepillo por la parte trasera del engaste y aclarar con agua templada.",
+      "queryES": "hagerty jewel clean limpiador joyas",
+      "queryUS": "hagerty jewel clean jewelry cleaner"
+    },
+    {
+      "name": "Connoisseurs Precious Jewellery Cleaner",
+      "badge": "Clásico de Taller",
+      "bestFor": "Mantenimiento periódico rápido de alianzas y sortijas de oro o platino",
+      "material": "Baño líquido con polímeros protectores y bandeja de inmersión",
+      "sizesOrDimensions": "Envase estándar de 236 ml",
+      "finishOrPurity": "Fórmula pensada para metales preciosos y gemas duras",
+      "priceRange": "12 € – 16 €",
+      "keySpecs": [
+        "Incluye bandeja de inmersión y cepillo de precisión para engastes",
+        "Ayuda a retardar la pérdida de brillo superficial tras el aclarado",
+        "Seguro en oro amarillo, oro blanco, platino y piedras preciosas duras"
+      ],
+      "pros": [
+        "Envase amplio con boca ancha para anillos grandes o varios a la vez",
+        "Cero abrasión mecánica frente al bicarbonato o los dentífricos"
+      ],
+      "cons": [
+        "Debe mantenerse alejado de piedras orgánicas o porosas como ámbar o coral"
+      ],
+      "analysis": "Connoisseurs Precious Jewellery Cleaner es una de las fórmulas más extendidas en joyerías estadounidenses y europeas para limpiar en casa sin riesgo de corrosión química. A diferencia del cloro o el amoníaco casero sin diluir, su equilibrio está pensado para retirar la película opaca que dejan los cosméticos diarios en apenas treinta segundos de inmersión, preservando intactas las garras que sujetan el diamante.",
+      "queryES": "connoisseurs limpiador joyas oro",
+      "queryUS": "connoisseurs precious jewelry cleaner"
+    }
+  ],
+  "sections": [
+    {
+      "id": "corrosion-bajo-tension-cloro-oro-18k",
+      "heading": "Corrosión bajo tensión: cómo el cloro fisura las soldaduras del oro",
+      "paragraphs": [
+        "Es cierto que el oro puro de 24 quilates es químicamente muy inerte, pero casi ningún anillo de uso diario está fabricado en oro puro porque sería demasiado blando. Las joyas de 18 quilates (75 % de oro) o 14 quilates (58,5 % de oro) incorporan cobre, plata, zinc o paladio para ganar resistencia.",
+        "Cuando sumerges el anillo en una piscina clorada, en un jacuzzi caliente o limpias el baño con lejía sin guantes, el cloro ataca selectivamente esos metales de la aleación. Este fenómeno, conocido en metalurgia como corrosión bajo tensión, crea microfisuras invisibles justo en los puntos sometidos a mayor esfuerzo mecánico: las garras del engaste y la soldadura inferior del aro. Con el tiempo, el metal se vuelve quebradizo y puede romperse de golpe al abrir una puerta."
+      ],
+      "callout": {
+        "label": "Peligro doble en la piscina",
+        "text": "Además del daño químico del cloro, el agua fría contrae ligeramente los vasos sanguíneos de los dedos, reduciendo su volumen y multiplicando el riesgo de que el anillo se resbale sin que lo notes."
+      }
+    },
+    {
+      "id": "abrasion-silice-pasta-dientes-bicarbonato",
+      "heading": "Por qué la pasta de dientes y el bicarbonato rayan el oro y la plata",
+      "paragraphs": [
+        "El mito de frotar un anillo con pasta de dientes y un cepillo viejo parte de una ilusión óptica: el dentífrico retira la capa superficial de suciedad y da la sensación de limpieza inmediata. Sin embargo, para pulir el esmalte dental, las pastas contienen sílice hidratada, carbonato cálcico o alúmina con una dureza de entre 6 y 7 en la escala de Mohs.",
+        "El oro de 18k y la plata de ley 925 apenas alcanzan una dureza de 2,5 a 3 en esa misma escala. Al frotar, estás lijando literalmente el metal con millones de microcristales. El bicarbonato sódico mezclado con agua actúa de forma parecida: aunque es algo menos duro que la sílice, su fricción crea una red de microarañazos que vuelve mate el acabado espejo y acelera que la suciedad se incruste después."
+      ]
+    },
+    {
+      "id": "danos-en-gemas-porosas-y-banos-rodio",
+      "heading": "El estrago silencioso en el oro blanco rodiado y las piedras porosas",
+      "paragraphs": [
+        "Si llevas un anillo de oro blanco, el daño de los remedios caseros es aún más rápido. El color blanco brillante de estas piezas proviene de un baño galvánico de rodio de apenas unas micras de espesor. Frotar con bicarbonato o pasta dental arranca esa fina capa antes de tiempo, dejando al descubierto el tono amarillento grisáceo del metal base.",
+        "En cuanto a las gemas, el cloro y los abrasivos no afectan por igual a todas: un diamante o un zafiro resisten la fricción de la sílice, pero una perla, un ópalo, una turquesa o una esmeralda con fisuras tratadas con aceite quedan permanentemente opacados o agrietados tras un solo lavado agresivo."
+      ],
+      "bullets": [
+        "Perlas y nácar: el bicarbonato y los ácidos suaves disuelven su capa de carbonato cálcico.",
+        "Esmeraldas: los baños químicos fuertes o ultrasónicos disuelven los aceites naturales que rellenan sus inclusiones.",
+        "Anillos chapados en oro: la fricción abrasiva levanta el micraje dorado en pocas sesiones."
+      ]
+    },
+    {
+      "id": "metodo-seguro-limpiar-anillos-en-casa",
+      "heading": "Cómo limpiar tus anillos en casa sin estropear el metal ni el engaste",
+      "paragraphs": [
+        "Para el mantenimiento semanal de un anillo de oro, platino o plata sin gemas porosas, no necesitas ningún ingrediente abrasivo de despensa. Llena un cuenco pequeño con agua tibia y añade dos gotas de lavavajillas neutro sin lejía ni cítricos concentrados.",
+        "Deja el anillo en remojo durante diez minutos para ablandar los restos de crema o jabón, pasa un cepillo dental infantil de cerdas extrasuaves por detrás de las piedras y aclara en un recipiente aparte —nunca directamente sobre el desagüe abierto— antes de secar con una gamuza limpia de microfibra."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede limpiar la plata negra con bicarbonato y papel de aluminio?",
+      "answer": "La reacción electroquímica con agua caliente, sal o bicarbonato y papel de aluminio elimina el sulfuro de plata sin frotar, por lo que no raya si no haces pasta abrasiva. Sin embargo, nunca debe usarse en plata envejecida intencionadamente, piedras pegadas ni gemas porosas porque el calor y la solución dañan adhesivos y pátinas."
+    },
+    {
+      "question": "¿Qué pasa si me meto una sola vez en la piscina con mi anillo de oro?",
+      "answer": "Un baño puntual rara vez rompe un anillo en el acto, pero el daño del cloro en las aleaciones es acumulativo. Si entraste por descuido, aclara la joya enseguida con agua dulce del grifo y sécala bien para frenar el contacto residual."
+    },
+    {
+      "question": "¿Cómo quito las rayas que ya dejó la pasta de dientes en mi alianza?",
+      "answer": "Las microrrayas provocadas por la sílice dental no se quitan con líquidos limpiadores. Para recuperar el brillo espejo original tendrás que llevar el anillo a un taller de joyería para un pulido suave con pasta de pulir profesional y rueda de algodón."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-limpiadores-ultrasonicos-joyas-anillos",
+    "magnasonic-mguc500-limpiador-ultrasonico-analisis",
+    "hagerty-silver-clean-jewel-clean-analisis",
+    "como-limpiar-anillo-plata-925-ennegrecida-sin-rayar"
+  ]
+}

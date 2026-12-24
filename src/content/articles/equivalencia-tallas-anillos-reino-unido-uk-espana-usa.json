@@ -1,0 +1,217 @@
+{
+  "id": 74,
+  "slug": "equivalencia-tallas-anillos-reino-unido-uk-espana-usa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "guia-tallas-materiales-tendencias",
+  "title": "Equivalencia de Tallas de Anillos Reino Unido (Letras A–Z) a España y USA",
+  "metaDescription": "Convierte fácilmente las letras británicas y australianas (H, J, L½, N, P, R, T) a milímetros reales, talla española y talla US/México.",
+  "primaryKeyword": "equivalencia tallas anillos reino unido uk letras",
+  "secondaryKeywords": [
+    "talla l m n anillo a espana",
+    "convertir letras uk a usa",
+    "tallas anillos australia uk",
+    "tabla uk a mm"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español basada en consultas reales sobre tallas, materiales, compromiso o cuidado de joyas.",
+  "amazonBrandsModels": [
+    "Cinta Multisizer UK/EU/US",
+    "Mandril 4 Escalas"
+  ],
+  "ringSpecBadge": {
+    "material": "Sistema alfabético británico BS 1283 / Wheatsheaf",
+    "purityOrGrade": "Cada media letra avanza ~0,62 mm de circunferencia",
+    "recommendedWidth": "Equivalente estándar en bandas de 2,5 a 4 mm",
+    "sizeEquivalenceHint": "Talla UK M = España 12 / US 6,25 / 52,5 mm",
+    "keyAlert": "Australia, Irlanda y Nueva Zelanda usan exactamente las mismas letras que Reino Unido"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-09",
+  "publishedAt": "2027-01-09",
+  "updatedAt": "2027-01-09",
+  "readTime": "6 min de lectura",
+  "wordCount": 1201,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El sistema de tallas de anillos del Reino Unido, Australia e Irlanda utiliza letras de la A a la Z (con medias tallas como L½ o N½). Como referencia rápida, la letra L½ equivale aproximadamente a la talla 12 de España (US 6), la letra N corresponde a la talla 14 (US 6,75) y la letra P equivale a la talla 16–17 española (US 7,5–7,75).",
+  "comparisonTable": {
+    "caption": "Tabla de equivalencia de tallas de anillos Reino Unido / Australia (UK) a España, USA y milímetros",
+    "headers": [
+      "Talla UK / Australia",
+      "Circunferencia (mm)",
+      "Diámetro interior (mm)",
+      "Talla España (ES)",
+      "Talla USA / México"
+    ],
+    "rows": [
+      [
+        "H",
+        "46,8 mm",
+        "14,9 mm",
+        "7",
+        "4"
+      ],
+      [
+        "J",
+        "48,7 mm",
+        "15,5 mm",
+        "9",
+        "4,75"
+      ],
+      [
+        "L½",
+        "51,9 mm",
+        "16,5 mm",
+        "12",
+        "6"
+      ],
+      [
+        "N",
+        "53,8 mm",
+        "17,1 mm",
+        "14",
+        "6,75"
+      ],
+      [
+        "P",
+        "56,3 mm",
+        "17,9 mm",
+        "16 – 17",
+        "7,75"
+      ],
+      [
+        "R",
+        "58,9 mm",
+        "18,7 mm",
+        "19",
+        "8,75"
+      ],
+      [
+        "T",
+        "61,4 mm",
+        "19,5 mm",
+        "21 – 22",
+        "9,75"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Mandril Aluminio Graduado 4 Escalas (UK/EU/US/HK)",
+      "badge": "Lectura Directa UK",
+      "bestFor": "Comprobar al instante la letra británica equivalente de cualquier anillo que tengas en casa",
+      "material": "Aluminio macizo anodizado",
+      "sizesOrDimensions": "Cubre UK D–Z+5, EU 41–76, US 2–15 y HK 1–36",
+      "finishOrPurity": "Grabado longitudinal de cuatro columnas",
+      "priceRange": "10 € – 15 €",
+      "keySpecs": [
+        "Escala británica completa con medias letras marcadas con precisión",
+        "Conversión visual inmediata frente a circunferencia europea (ES + 40)",
+        "Superficie lisa que protege alianzas de oro y platino"
+      ],
+      "pros": [
+        "Evita errores al comprar joyas vintage en tiendas de Reino Unido o Australia",
+        "Permite ver en una sola mirada la letra UK y su equivalente exacto en milímetros"
+      ],
+      "cons": [
+        "Solo mide anillos ya fabricados, no sirve para medir directamente el dedo"
+      ],
+      "analysis": "Si sueles comprar anillos antiguos o piezas de diseño en joyerías británicas, australianas o plataformas como Etsy UK, un mandril de cuatro escalas te ahorra tener que depender de tablas con redondeos distintos según cada tienda. Al deslizar un anillo tuyo por el cono, lees directamente tanto la letra UK como la circunferencia europea en milímetros y la talla estadounidense, eliminando cualquier duda entre letras enteras y medias tallas.",
+      "queryES": "mandril medidor anillos 4 escalas uk us eu",
+      "queryUS": "4 scale ring mandrel uk us eu"
+    },
+    {
+      "name": "Cinta Medidora Multisizer UK / EU / US",
+      "badge": "Medidor de Dedo UK",
+      "bestFor": "Medir tu dedo directamente en escala británica antes de hacer un pedido internacional",
+      "material": "Polipropileno flexible",
+      "sizesOrDimensions": "Escala británica A–Z o doble escala según modelo",
+      "finishOrPurity": "Ventana lectora con lupa",
+      "priceRange": "4 € – 7 €",
+      "keySpecs": [
+        "Muestra las letras británicas completas y medias tallas",
+        "Cierre deslizante reutilizable para comprobar el paso del nudillo",
+        "Formato plano ligero"
+      ],
+      "pros": [
+        "Muy económica para confirmar tu letra UK exacta sin convertir manualmente",
+        "Fácil de leer gracias a la lupa integrada"
+      ],
+      "cons": [
+        "Conviene no apretarla en exceso para no marcar una letra inferior"
+      ],
+      "analysis": "El Multisizer en versión británica resulta especialmente práctico cuando una joyería de Londres o Sídney trabaja exclusivamente por letras y ofrece medias tallas como M½ o O½. Permite probar el paso por el nudillo directamente sobre el dedo y obtener la letra exacta sin perder precisión en el salto de un sistema numérico a uno alfabético.",
+      "queryES": "medidor anillos escala uk multisizer",
+      "queryUS": "uk ring sizer multisizer a to z"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-sistema-letras-uk",
+      "heading": "Cómo funciona el sistema alfabético británico (y por qué tiene medias tallas)",
+      "paragraphs": [
+        "A diferencia de España, donde la talla sube de uno en uno siguiendo los milímetros de circunferencia interior, o de Estados Unidos, que usa números con cuartos, el Reino Unido emplea el estándar alfabético Wheatsheaf (BS 1283) basado en letras de la A a la Z.",
+        "Cada letra entera avanza exactamente 1,25 milímetros en circunferencia interior (lo que supone unos 0,4 mm de diámetro), mientras que cada media talla (como L½, M½ o N½) añade unos 0,62 milímetros. Para dedos muy grandes por encima de la Z, las joyerías británicas continúan añadiendo números: Z+1, Z+2, hasta Z+6."
+      ],
+      "bullets": [
+        "Tallas más habituales de mujer en Reino Unido: entre la J y la N½ (equivalentes a tallas 9 a 14,5 de España).",
+        "Tallas más habituales de hombre en Reino Unido: entre la R y la W (equivalentes a tallas 19 a 25 de España)."
+      ]
+    },
+    {
+      "id": "paises-que-usan-tallas-uk",
+      "heading": "Qué países utilizan exactamente la misma escala de letras que Reino Unido",
+      "paragraphs": [
+        "Una duda frecuente al comprar en tiendas de habla inglesa fuera de Europa es si el tallaje australiano o neozelandés cambia respecto al británico. La respuesta es no: Australia, Nueva Zelanda, Irlanda y Sudáfrica comparten exactamente la misma escala alfabética que el Reino Unido.",
+        "En cambio, Canadá utiliza la escala numérica estadounidense (del 3 al 13), aunque algunas joyerías canadienses tradicionales indican ambas referencias. Por eso, antes de finalizar un pedido en una web en inglés, comprueba siempre si el selector muestra letras (UK/AU) o números pequeños del 4 al 12 (US/CA)."
+      ],
+      "callout": {
+        "label": "Ojo con los redondeos",
+        "text": "Una letra UK no siempre cae en una talla española exacta. Por ejemplo, la letra P (56,3 mm) está entre la 16 y la 17 de España; si dudas, elige según el ancho del anillo."
+      }
+    },
+    {
+      "id": "como-convertir-uk-a-espana-sin-errores",
+      "heading": "Cómo pasar de letras UK a talla española y US sin equivocarte",
+      "paragraphs": [
+        "Como las letras del alfabeto británico avanzan en pasos de 1,25 mm de circunferencia y las tallas españolas lo hacen de 1 mm en 1 mm, las equivalencias no son simétricas letra por número. Por ejemplo, entre la talla 12 y la 13 de España hay 1 milímetro de diferencia, mientras que de la L½ a la M½ hay 1,25 milímetros.",
+        "Para no fallar al convertir, no memorices correspondencias aproximadas de letras con números españoles: busca primero la circunferencia exacta en milímetros de esa letra UK y luego réstale 40. Así sabrás si una letra británica concreta queda ligeramente por encima o por debajo de tu talla española habitual."
+      ],
+      "bullets": [
+        "Ejemplo 1: buscas una talla M británica (52,5 mm) → 52,5 − 40 = talla 12,5 en España (pide 12 en anillo fino o 13 en banda ancha).",
+        "Ejemplo 2: buscas una talla O británica (55,1 mm) → 55,1 − 40 = talla 15,1 en España (equivale a talla 15 directa)."
+      ]
+    },
+    {
+      "id": "consejos-comprar-anillos-tiendas-uk",
+      "heading": "Consejos prácticos al encargar anillos en joyerías británicas o australianas",
+      "paragraphs": [
+        "Las tiendas de joyería vintage y de compromiso en Reino Unido suelen ofrecer medias tallas alfabéticas (como K½ o N½) sin coste adicional, lo que permite afinar muchísimo el ajuste respecto a catálogos que solo saltan de dos en dos números.",
+        "Si vas a encargar una alianza ancha (más de 5 mm) en escala UK, aplica la misma regla que en España: sube media letra o una letra entera respecto a tu medida estándar en anillo fino. Y si el comercio solo muestra la letra UK pero te permite escribir notas en el pedido, indica siempre tu diámetro interior en milímetros para que el taller confirme la equivalencia."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿A qué talla de España equivale la talla M o N de Reino Unido?",
+      "answer": "La talla M británica tiene una circunferencia de 52,5 mm, lo que equivale a una talla 12,5 de España (entre la 12 y la 13). La letra N mide 53,8 mm de contorno y corresponde prácticamente de forma exacta a la talla 14 española (y a la 6,75 de Estados Unidos)."
+    },
+    {
+      "question": "¿Las tallas de anillos de Australia son iguales que las de UK?",
+      "answer": "Sí, Australia, Nueva Zelanda e Irlanda utilizan exactamente el mismo estándar alfabético de la A a la Z que el Reino Unido. Una talla L½ australiana mide exactamente 51,9 mm de circunferencia interior, idéntica a una L½ británica."
+    },
+    {
+      "question": "¿Qué significa la talla Z+1 o Z+2 en los anilleros británicos?",
+      "answer": "Cuando la circunferencia del dedo supera la letra Z (68,5 mm, equivalente a una talla 28,5 de España), el sistema británico continúa añadiendo un signo más y un número correlativo: Z+1 (70 mm), Z+2 (71,2 mm) y así sucesivamente hasta Z+6."
+    }
+  ],
+  "relatedSlugs": [
+    "como-saber-talla-anillo-en-casa-sin-medidor",
+    "tabla-equivalencias-tallas-anillos-espana-usa-mexico-europa",
+    "equivalencia-tallas-anillos-latinoamerica-chile-argentina-colombia-peru",
+    "como-averiguar-talla-anillo-pareja-en-secreto"
+  ]
+}

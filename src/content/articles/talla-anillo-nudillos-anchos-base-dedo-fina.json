@@ -1,0 +1,188 @@
+{
+  "id": 35,
+  "slug": "talla-anillo-nudillos-anchos-base-dedo-fina",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "medidores-ajustadores-talla",
+  "title": "Nudillos Anchos y Base Fina: Cómo Acertar la Talla Sin que Gire",
+  "metaDescription": "Soluciones reales si el anillo te cuesta pasar el nudillo pero luego baila en la falange: cálculo intermedio, reductores TPU y esferas de ajuste.",
+  "primaryKeyword": "talla anillo nudillos anchos dedo fino",
+  "secondaryKeywords": [
+    "anillo gira en la base del dedo",
+    "solucion nudillos grandes anillo",
+    "reductor anillo nudillo ancho",
+    "bolitas interiores joyeria"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español basada en consultas reales sobre tallas, materiales, compromiso o cuidado de joyas.",
+  "amazonBrandsModels": [
+    "Eiito Reductor Invisible",
+    "Almohadillas EVA Anillos"
+  ],
+  "ringSpecBadge": {
+    "material": "Anillos en oro, plata o platino + reductores TPU/EVA",
+    "purityOrGrade": "Diferencia habitual nudillo–base de 1 a 3 tallas",
+    "recommendedWidth": "Caña fina de 2 mm a 3,5 mm (facilita el paso angular)",
+    "sizeEquivalenceHint": "Talla recomendada = promedio entre medida del nudillo y la base",
+    "keyAlert": "No compres la talla exacta de la base del dedo: el aro no superará la articulación"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1261,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si tienes el nudillo más ancho que la base del dedo, elige la talla mínima que logre pasar por la articulación con un ligero giro lateral y evita los aros muy anchos. Una vez colocado, el anillo girará algo en la falange; la solución más práctica es añadir un reductor invisible de TPU o pedir en joyería dos esferas interiores (bolitas de ajuste).",
+  "comparisonTable": {
+    "caption": "Comparativa de soluciones cuando el anillo pasa justo el nudillo pero baila en la base",
+    "headers": [
+      "Solución",
+      "Cuánto reduce en la base",
+      "Facilidad al pasar el nudillo",
+      "Coste aproximado"
+    ],
+    "rows": [
+      [
+        "Espiral invisible de TPU",
+        "0,5 a 2 tallas según grosor",
+        "Alta (se quita o comprime)",
+        "6 € – 10 € (pack multi-talla)"
+      ],
+      [
+        "Almohadilla adhesiva de EVA",
+        "0,5 a 1 talla",
+        "Media (suave al contacto)",
+        "5 € – 8 €"
+      ],
+      [
+        "Esferas interiores soldadas (oro/plata)",
+        "1 a 1,5 tallas en la base",
+        "Muy alta (pasan por los huecos)",
+        "35 € – 75 € en taller"
+      ],
+      [
+        "Anillo articulado con bisagra",
+        "Ajuste exacto en la base",
+        "Total (se abre alrededor del dedo)",
+        "Bajo pedido en joyería"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Eiito Kit Reductor Invisible de Anillos (Espiral + Insertos TPU)",
+      "badge": "Solución Casera Más Versátil",
+      "bestFor": "Estabilizar solitarios y alianzas que giran hacia la palma tras superar un nudillo ancho",
+      "material": "Poliuretano termoplástico (TPU) transparente de grado médico",
+      "sizesOrDimensions": "12 piezas en 4 anchuras para aros de 1 mm a 10 mm",
+      "finishOrPurity": "Transparente mate, hipoalergénico y sin adhesivos",
+      "priceRange": "7 € – 10 €",
+      "keySpecs": [
+        "Incluye espirales enrollables y clips de ajuste interior",
+        "No daña el baño de rodio ni raya el oro o la plata",
+        "Se recorta a medida con tijeras en menos de un minuto"
+      ],
+      "pros": [
+        "Permite comprar la talla que pasa el nudillo sin que el anillo dé vueltas",
+        "Totalmente reversible si tus dedos cambian de volumen en verano"
+      ],
+      "cons": [
+        "Las espirales pueden acumular algo de jabón o crema si no se limpian cada semana"
+      ],
+      "analysis": "El kit de Eiito resuelve el problema clásico del dedo en forma de reloj de arena sin tocar ni rayar el metal de la joya. Los clips interiores de TPU ocupan únicamente la cara palmar del aro, reduciendo entre media y una talla y media en la base del dedo mientras mantienen el cabezal de la piedra perfectamente centrado arriba. Al ser un material elástico y liso, no engancha el tejido ni altera la estética del anillo desde fuera, permitiéndote adaptarlo al grosor exacto de tu falange en menos de un minuto.",
+      "queryES": "eiito reductor invisible anillos tpu",
+      "queryUS": "eiito invisible ring size adjuster"
+    },
+    {
+      "name": "Almohadillas Adhesivas de Espuma EVA para Anillos",
+      "badge": "Máxima Suavidad",
+      "bestFor": "Anillos finos o personas con piel sensible que prefieren un tacto acolchado",
+      "material": "Espuma EVA de alta densidad con adhesivo suave",
+      "sizesOrDimensions": "Tiras precortadas de 2 mm a 5 mm de ancho",
+      "finishOrPurity": "Color beige o gris discreto",
+      "priceRange": "5 € – 8 €",
+      "keySpecs": [
+        "Se adhieren en segundos a la parte interna inferior del aro",
+        "Acolchan el contacto y frenan el giro de sortijas con piedra pesada",
+        "Pack con decenas de recambios desechables"
+      ],
+      "pros": [
+        "Muy cómodas para llevar durante todo el día sin notar bordes plásticos",
+        "Ideales para anillos muy delgados donde una espiral abulta demasiado"
+      ],
+      "cons": [
+        "El adhesivo pierde fuerza tras varios lavados de manos y hay que sustituir la tira"
+      ],
+      "analysis": "Cuando la diferencia entre el nudillo y la falange es moderada —alrededor de media o una talla—, las almohadillas de EVA ofrecen una alternativa más discreta y suave que las espirales enrollables. Su punto fuerte es la fricción acolchada contra la piel: impiden que un solitario se gire hacia un lado sin comprimir el dedo ni dejar marcas incómodas al final de la jornada. Al ser desechables, conviene cambiarlas cada pocas semanas tras varios lavados de manos para mantener una higiene óptima y un agarre firme en el interior del aro.",
+      "queryES": "almohadillas adhesivas eva reductor anillos",
+      "queryUS": "eva foam ring size adjuster stickers"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-medir-nudillo-y-base",
+      "heading": "Cómo calcular tu talla exacta cuando el nudillo es más ancho que la base",
+      "paragraphs": [
+        "La mayoría de guías asumen que la base del dedo es la parte más ancha, pero a menudo el nudillo supera en varios milímetros a la falange. Si pides la talla de la base, el anillo no entrará; si pides una muy grande, se caerá al lavarte las manos.",
+        "Toma dos medidas con anillero rígido o cartulina de 4 mm: primero alrededor del nudillo relajado y después en la base. La talla operativa suele estar en el punto intermedio, o media talla bajo el nudillo en aros finos."
+      ],
+      "bullets": [
+        "No intentes pasar el medidor en línea recta: inclina ligeramente el aro al llegar al hueso del nudillo y haz un pequeño giro lateral.",
+        "El anillo correcto debe entrar con cierta resistencia suave (sin dolor ni enrojecimiento) y requerir un pequeño tirón giratorio para salir.",
+        "Mide siempre a temperatura templada; con frío el nudillo parece igual, pero la base del dedo se encoge todavía más."
+      ]
+    },
+    {
+      "id": "como-influye-el-ancho-del-anillo",
+      "heading": "Por qué el ancho de la caña lo cambia todo en nudillos grandes",
+      "paragraphs": [
+        "Un aro fino de 2 mm solo tiene que superar la cresta del nudillo durante un instante y puede inclinarse en diagonal para aprovechar el ángulo más estrecho de la articulación. Por eso, con sortijas delgadas puedes bajar media talla respecto al diámetro máximo del hueso.",
+        "En cambio, una alianza ancha de 6 mm u 8 mm cubre toda la articulación a la vez y no permite juego angular. Si llevas bandas anchas con nudillos prominentes, necesitarás subir al menos media talla respecto a un anillo fino y valorar un perfil interior comfort fit para que los bordes no pellizquen la piel al pasar."
+      ]
+    },
+    {
+      "id": "soluciones-para-evitar-que-gire",
+      "heading": "Tres formas eficaces de evitar que el anillo baile en la base",
+      "paragraphs": [
+        "Una vez garantizado que el anillo supera el nudillo con seguridad, el siguiente reto es impedir que dé vueltas o que un diamante acabe mirando hacia la palma. Existen dos caminos: los ajustes temporales en casa y las modificaciones permanentes en taller de joyería.",
+        "Para uso cotidiano o anillos que intercambias de dedo, los reductores invisibles de TPU y las almohadillas EVA funcionan de inmediato y son reversibles. Si se trata de tu alianza definitiva o un anillo de compromiso de alto valor, la solución profesional más elegante son las llamadas bolitas de ajuste o puentes interiores."
+      ],
+      "callout": {
+        "label": "Qué son las esferas o bolitas interiores",
+        "text": "Un joyero suelda dos pequeñas semiesferas de oro o plata en la parte inferior interna del aro (a las 5 y a las 7 en punto). Al pasar el nudillo, las protuberancias laterales del hueso encajan entre ambas bolas sin chocar; al llegar a la base, las esferas rellenan el hueco y fijan el anillo."
+      }
+    },
+    {
+      "id": "cuando-recurrir-a-anillo-articulado",
+      "heading": "Anillos articulados con bisagra para casos extremos",
+      "paragraphs": [
+        "Cuando existe artritis, lesiones articulares o una diferencia superior a tres tallas entre nudillo y falange, ni las esferas ni los reductores resultan cómodos. Muchos talleres adaptan el brazo con una microbisagra oculta y cierre lateral.",
+        "Este mecanismo permite abrir el aro, colocarlo directamente en la base sin forzar la articulación y cerrarlo con un clic seguro."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto cuesta poner bolitas interiores a un anillo en joyería?",
+      "answer": "En España, soldar dos esferas de ajuste en oro de 18k o plata de ley suele costar entre 35 € y 75 €, dependiendo del material y de si hay que repasar el baño de rodio en oro blanco. Es una intervención rápida, limpia y reversible que no debilita la estructura del aro ni altera su aspecto exterior."
+    },
+    {
+      "question": "¿Los reductores de silicona o TPU dañan los anillos de oro o plata?",
+      "answer": "No, el TPU de calidad médica no reacciona químicamente con el oro, el platino ni la plata de ley. El único cuidado necesario es retirarlo una vez al mes para limpiar los restos de humedad, jabón o crema hidratante que puedan quedar atrapados entre el plástico y el metal del aro."
+    },
+    {
+      "question": "¿Es mejor una caña cuadrada (euro-shank) si me gira el anillo?",
+      "answer": "Sí, los brazos con base ligeramente cuadrada o plana en la parte inferior (conocidos como euro-shank) ayudan a contrarrestar el peso de piedras grandes y frenan el giro lateral en la falange, aunque siguen necesitando superar el diámetro del nudillo al ponérselo igual que cualquier otro aro redondo tradicional de joyería."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-talla-anillo-amazon",
+    "mejores-reductores-ajustadores-talla-anillo",
+    "eiito-ajustador-invisible-anillos-analisis",
+    "como-medir-diametro-interior-anillo-regla-calibre"
+  ]
+}

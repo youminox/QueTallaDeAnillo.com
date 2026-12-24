@@ -1,0 +1,212 @@
+{
+  "id": 120,
+  "slug": "que-anillos-se-pueden-achicar-agrandar-y-cuales-no",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "medidores-ajustadores-talla",
+  "title": "Qué Anillos se Pueden Achicar o Agrandar y Cuáles Son Imposibles",
+  "metaDescription": "Guía por material y engaste: oro 18k y plata 925 sí se redimensionan, mientras que tungsteno, titanio, cerámica y eternity completos no.",
+  "primaryKeyword": "que anillos se pueden achicar o agrandar",
+  "secondaryKeywords": [
+    "se puede agrandar anillo tungsteno",
+    "achicar anillo acero titanio",
+    "redimensionar alianza pave",
+    "coste cambiar talla anillo"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español basada en consultas reales sobre tallas, materiales, compromiso o cuidado de joyas.",
+  "amazonBrandsModels": [
+    "Eiito Kit Ajustador Invisible",
+    "Anillero Metálico"
+  ],
+  "ringSpecBadge": {
+    "material": "Oro 18k/14k, plata 925, platino vs. tungsteno, titanio y cerámica",
+    "purityOrGrade": "Margen seguro de taller: ±2 tallas españolas",
+    "recommendedWidth": "Caña lisa de 2 mm a 6 mm sin pavé completo",
+    "sizeEquivalenceHint": "1 talla ES = 1 mm de circunferencia (~0,32 mm de diámetro)",
+    "keyAlert": "Los anillos de carburo de tungsteno y cerámica se parten si intentas estirarlos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-07",
+  "publishedAt": "2027-02-07",
+  "updatedAt": "2027-02-07",
+  "readTime": "7 min de lectura",
+  "wordCount": 1452,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los anillos de oro de 18k o 14k, plata de ley 925 y platino con caña lisa pueden achicarse o agrandarse en joyería hasta dos tallas sin perder resistencia. Por el contrario, el carburo de tungsteno, la cerámica, el titanio, el acero inoxidable y las alianzas eternity con piedras en todo el perímetro no admiten ajuste tradicional de taller.",
+  "comparisonTable": {
+    "caption": "Posibilidad de achicar o agrandar un anillo según su material y diseño",
+    "headers": [
+      "Material o diseño",
+      "¿Se puede achicar?",
+      "¿Se puede agrandar?",
+      "Límite seguro",
+      "Coste orientativo"
+    ],
+    "rows": [
+      [
+        "Oro amarillo/blanco 18k y 14k (liso)",
+        "Sí (corte y soldadura)",
+        "Sí (estirado o injerto)",
+        "±2 a 3 tallas",
+        "25 € – 60 €"
+      ],
+      [
+        "Plata de ley 925",
+        "Sí",
+        "Sí",
+        "±2 tallas",
+        "15 € – 35 €"
+      ],
+      [
+        "Platino 950",
+        "Sí (requiere láser)",
+        "Sí (injerto de platino)",
+        "±1,5 a 2 tallas",
+        "60 € – 120 €"
+      ],
+      [
+        "Acero inoxidable 316L / Titanio",
+        "No recomendable",
+        "Muy limitado (solo estirado leve)",
+        "Máx. +0,5 talla en aro liso",
+        "No suele compensar"
+      ],
+      [
+        "Carburo de tungsteno / Cerámica",
+        "Imposible",
+        "Imposible",
+        "0 tallas (material frágil)",
+        "Requiere cambio de pieza"
+      ],
+      [
+        "Alianza Eternity completa (360°)",
+        "Imposible sin rehacer",
+        "Imposible sin añadir gemas",
+        "0 tallas",
+        "Solo ajustador interno"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Eiito Kit Ajustador Invisible de Talla",
+      "badge": "Solución Sin Taller",
+      "bestFor": "Reducir entre media y dos tallas en anillos de tungsteno, acero o eternity imposibles de cortar",
+      "material": "TPU transparente de grado médico",
+      "sizesOrDimensions": "8 espirales y 8 clips de 1,5 mm a 9,5 mm de ancho",
+      "finishOrPurity": "Transparente discreto que no raya metales nobles",
+      "priceRange": "7 € – 10 €",
+      "keySpecs": [
+        "Compatible con bandas estrechas (1,5 mm) y alianzas anchas (hasta 10 mm)",
+        "No requiere pegamento ni modifica la estructura original de la joya",
+        "Incluye paño de pulido y regla medidora básica"
+      ],
+      "pros": [
+        "Permite usar al instante un anillo grande de tungsteno, cerámica o pavé completo",
+        "Es reversible y protege el grabado interior del anillo"
+      ],
+      "cons": [
+        "Solo sirve para achicar un anillo que queda grande, nunca para agrandar uno pequeño"
+      ],
+      "analysis": "Cuando tienes un anillo imposible de llevar al joyero —como una alianza de carburo de tungsteno, un solitario con pavé completo o una pieza heredada con un grabado que no quieres cortar—, el kit de ajustadores invisibles Eiito resuelve el problema en treinta segundos. Sus espirales de TPU se enrollan en la parte inferior del aro, reduciendo el diámetro interior entre media y dos tallas sin notarse desde fuera y sin dañar el baño de rodio.",
+      "queryES": "eiito ajustador invisible talla anillo",
+      "queryUS": "eiito ring size adjuster invisible"
+    },
+    {
+      "name": "Anillero Metálico Profesional 27 Piezas",
+      "badge": "Imprescindible Antes de Ajustar",
+      "bestFor": "Confirmar la talla exacta que necesitas antes de pedir un cambio de tamaño o un ajuste en taller",
+      "material": "Acero inoxidable 304",
+      "sizesOrDimensions": "Tallas US 1–15 y equivalencia europea 41–76 mm",
+      "finishOrPurity": "Grabado láser permanente",
+      "priceRange": "8 € – 12 €",
+      "keySpecs": [
+        "Aros metálicos rígidos de 3 mm con cable desenroscable",
+        "Equivalencia directa a talla española restando 40 a la escala europea",
+        "Permite probar el paso real por el nudillo"
+      ],
+      "pros": [
+        "Evita mandar el anillo dos veces al joyero por calcular la talla a ojo",
+        "Muy útil si necesitas cambiar un anillo de tungsteno o titanio por otra talla"
+      ],
+      "cons": [
+        "No modifica el anillo; solo sirve para medir con exactitud"
+      ],
+      "analysis": "Si descubres que tu anillo de tungsteno o acero no se puede modificar y tienes que tramitar un cambio de talla en la tienda, medirte primero con un anillero metálico de acero evita repetir la devolución. Al reproducir la rigidez real de una sortija, te garantiza que la nueva talla pasará el nudillo sin holguras.",
+      "queryES": "anillero metalico 27 piezas medidor talla",
+      "queryUS": "stainless steel ring sizer 27 pieces"
+    }
+  ],
+  "sections": [
+    {
+      "id": "metales-nobles-que-si-se-redimensionan",
+      "heading": "Metales que sí se pueden achicar y agrandar en joyería",
+      "paragraphs": [
+        "Los metales preciosos tradicionales —oro amarillo, oro rosa, oro blanco de 18 o 14 quilates, plata de ley 925 y platino 950— son maleables y admiten soldadura. Para achicar un anillo de este tipo, el joyero realiza un pequeño corte en la base inferior del aro, retira los milímetros sobrantes, vuelve a unir los extremos mediante soldadura de oro o láser y pule la unión hasta hacerla invisible.",
+        "Para agrandar un anillo liso, existen dos técnicas según cuánto falte. Si solo necesitas subir media talla o una talla española, basta con introducir el aro en un mandril ensanchador y estirar el metal progresivamente. Si necesitas ganar entre una y tres tallas sin adelgazar demasiado la caña, el taller corta la base e inserta un pequeño puente del mismo metal y ley. En el oro blanco, recuerda que tras la soldadura habrá que aplicar un nuevo baño de rodio para igualar el brillo."
+      ],
+      "bullets": [
+        "Oro de 18k y 14k: el material más agradecido para modificar hasta 2 o 3 tallas.",
+        "Plata 925: económica de ajustar, aunque el taller debe proteger las piedras sensibles al calor con pasta térmica.",
+        "Platino 950: exige soldadura láser de alta temperatura y mano de obra especializada, por lo que su tarifa suele duplicar la del oro."
+      ]
+    },
+    {
+      "id": "materiales-imposibles-de-modificar",
+      "heading": "Por qué el tungsteno, la cerámica y el titanio no se pueden ajustar",
+      "paragraphs": [
+        "En los últimos años se han popularizado las alianzas de carburo de tungsteno, cerámica negra o blanca, titanio y acero inoxidable 316L. Aunque son muy resistentes a los arañazos cotidianos, esa misma dureza extrema impide redimensionarlos en un taller convencional.",
+        "El carburo de tungsteno y la cerámica técnica tienen una estructura cristalina rígida: no se doblan ni se estiran, sino que se fracturan de golpe bajo presión. Tampoco se pueden soldar con soplete joyero. En el caso del titanio y el acero inoxidable, su punto de fusión altísimo y su dureza elástica hacen que la mayoría de joyerías rechacen cortarlos; como máximo, un taller industrial podría estirar media talla un aro completamente liso de acero, pero el coste supera a menudo el precio de comprar el anillo nuevo."
+      ],
+      "callout": {
+        "label": "Alternativa práctica",
+        "text": "Si tu anillo de tungsteno o cerámica te queda grande, usa un ajustador de espiral de TPU en la base interior. Si te queda pequeño, la única solución segura es sustituirlo por la talla correcta."
+      }
+    },
+    {
+      "id": "engastes-y-disenos-que-bloquean-el-cambio",
+      "heading": "Diseños y engastes que impiden cambiar la talla (aunque sean de oro)",
+      "paragraphs": [
+        "Que un anillo sea de oro de 18 quilates o platino no garantiza que pueda modificarse. La geometría de la banda y la colocación de las piedras mandan tanto como el metal. El ejemplo clásico es la alianza eternity completa, rodeada de diamantes o circonitas en los 360 grados del aro: no existe ningún tramo liso donde cortar ni margen para estirar sin que salten los engastes.",
+        "Algo parecido ocurre con los anillos de estilo pavé que cubren más del 75 % del perímetro, los anillos con tensión (donde el diamante queda sujeto por la presión lateral del propio aro) y las piezas con esmalte vítreo o grabados exteriores continuos. Incluso en los solitarios de compromiso con brazo fino en pavé, agrandar más de una talla curva las garras laterales y multiplica el riesgo de perder una piedra pequeña con el roce diario."
+      ],
+      "bullets": [
+        "Alianzas media eternity (piedras solo en la mitad superior): sí suelen admitir ±1 a 1,5 tallas usando la base lisa.",
+        "Anillos con piedras porosas (ópalo, turquesa, perla, esmeralda): requieren desmontar la gema antes de soldar o usar soldadura fría láser.",
+        "Anillos huecos o de chapa muy fina: se abollan al presionarlos en el mandril ensanchador."
+      ]
+    },
+    {
+      "id": "cuanto-cuesta-y-cuantas-tallas-se-pueden-mover",
+      "heading": "Límites seguros de cambio de talla y coste real en taller",
+      "paragraphs": [
+        "Incluso en un anillo de oro macizo y liso, los maestros joyeros recomiendan no superar un ajuste de dos tallas españolas arriba o abajo. Si intentas achicar cuatro tallas una sortija ovalada o con hombros marcados, el círculo pierde su curvatura natural, el cabezal de la piedra se deforma y las garras pueden abrirse lateralmente.",
+        "Respecto al presupuesto, achicar un anillo sencillo de plata cuesta entre 15 € y 35 €, mientras que en oro de 18k oscila entre 25 € y 60 € (subiendo a unos 70 € si incluye rodinado de oro blanco). Agrandar mediante inserción de metal adicional cuesta ligeramente más porque pagas los gramos de oro añadidos. Si solo necesitas reducir medio número en un anillo heredado o de compromiso, colocar unas bolitas interiores de oro (topes de ajuste) suele costar menos que cortar el aro y es completamente reversible."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede agrandar un anillo de acero inoxidable 316L?",
+      "answer": "En la práctica, casi ninguna joyería lo hace. El acero 316L es demasiado duro para los mandriles manuales y requiere soldadura láser específica. En aros completamente lisos se puede ganar como mucho media talla con prensa hidráulica, pero suele salir más barato comprar la talla correcta."
+    },
+    {
+      "question": "¿Se nota la marca después de achicar un anillo de oro?",
+      "answer": "No debería notarse nada. Un buen taller suelda con oro de la misma ley y color, lija la junta y pule toda la caña. La única pista posible es que, si el anillo tenía un grabado muy cerca de la base, el corte haya borrado parte del texto y haya que regrabarlo."
+    },
+    {
+      "question": "¿Cuántas tallas se puede achicar un anillo con piedras laterales?",
+      "answer": "En un solitario con pavé hasta la mitad del aro, el límite seguro suele ser de 1 a 1,5 tallas españolas. Si se cierra más el círculo, las garras laterales se abren y las piedras pequeñas pueden aflojarse; en ese caso conviene añadir topes interiores de oro o un ajustador de TPU."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-talla-anillo-amazon",
+    "mejores-reductores-ajustadores-talla-anillo",
+    "eiito-ajustador-invisible-anillos-analisis",
+    "como-medir-diametro-interior-anillo-regla-calibre"
+  ]
+}

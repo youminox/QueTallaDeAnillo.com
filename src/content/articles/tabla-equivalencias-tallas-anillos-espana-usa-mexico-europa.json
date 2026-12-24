@@ -1,0 +1,292 @@
+{
+  "id": 28,
+  "slug": "tabla-equivalencias-tallas-anillos-espana-usa-mexico-europa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "guia-tallas-materiales-tendencias",
+  "title": "Tabla de Equivalencias de Tallas de Anillos: España, USA, México y Europa",
+  "metaDescription": "Guía completa con fórmula ISO 8653 para convertir tu talla de anillo entre España (Tatum), Europa (mm), Estados Unidos y México sin equivocarte.",
+  "primaryKeyword": "tabla equivalencias tallas anillos espana usa mexico",
+  "secondaryKeywords": [
+    "talla 6 usa a espana",
+    "talla 7 mexico a espana",
+    "equivalencia iso 52 54",
+    "conversion tallas anillos mm"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español basada en consultas reales sobre tallas, materiales, compromiso o cuidado de joyas.",
+  "amazonBrandsModels": [
+    "Anillero Doble Escala ES/US",
+    "Mandril 4 Escalas"
+  ],
+  "ringSpecBadge": {
+    "material": "Escala estándar ISO 8653 (circunferencia interior en milímetros)",
+    "purityOrGrade": "Fórmula directa: Talla España (Tatum) = Circunferencia ISO (mm) − 40",
+    "recommendedWidth": "Anillos anchos (6 mm+) requieren +0,5 talla respecto a la tabla",
+    "sizeEquivalenceHint": "Talla 14 ES = 54 EU = 6,75 / 7 US y México = 17,2 mm diámetro",
+    "keyAlert": "México y gran parte de Latinoamérica utilizan la misma escala numérica que Estados Unidos"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "6 min de lectura",
+  "wordCount": 1148,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para convertir tu talla de anillo entre España, Europa, Estados Unidos y México, utiliza la circunferencia interior en milímetros (norma ISO 8653): la talla española equivale a restar 40 a la medida europea (por ejemplo, 54 EU es una talla 14 ES), mientras que México comparte la escala estadounidense del 4 al 13 (una talla 7 USA/México corresponde a una 14,5 española).",
+  "comparisonTable": {
+    "caption": "Tabla completa de equivalencias de tallas de anillos: España (Tatum), Europa (ISO), USA, México y Reino Unido",
+    "headers": [
+      "Diámetro interior (mm)",
+      "Europa ISO (mm)",
+      "España (Tatum)",
+      "USA / México",
+      "Reino Unido (UK)"
+    ],
+    "rows": [
+      [
+        "15,3 mm",
+        "48",
+        "8",
+        "4,5",
+        "I"
+      ],
+      [
+        "15,6 mm",
+        "49",
+        "9",
+        "5",
+        "J 1/2"
+      ],
+      [
+        "15,9 mm",
+        "50",
+        "10",
+        "5,25",
+        "K"
+      ],
+      [
+        "16,2 mm",
+        "51",
+        "11",
+        "5,75",
+        "L"
+      ],
+      [
+        "16,5 mm",
+        "52",
+        "12",
+        "6",
+        "L 1/2"
+      ],
+      [
+        "16,9 mm",
+        "53",
+        "13",
+        "6,5",
+        "M 1/2"
+      ],
+      [
+        "17,2 mm",
+        "54",
+        "14",
+        "6,75",
+        "N"
+      ],
+      [
+        "17,5 mm",
+        "55",
+        "15",
+        "7,25",
+        "O"
+      ],
+      [
+        "17,8 mm",
+        "56",
+        "16",
+        "7,5",
+        "P"
+      ],
+      [
+        "18,1 mm",
+        "57",
+        "17",
+        "8",
+        "P 1/2"
+      ],
+      [
+        "18,5 mm",
+        "58",
+        "18",
+        "8,5",
+        "Q 1/2"
+      ],
+      [
+        "18,8 mm",
+        "59",
+        "19",
+        "8,75",
+        "R"
+      ],
+      [
+        "19,1 mm",
+        "60",
+        "20",
+        "9",
+        "R 1/2"
+      ],
+      [
+        "19,4 mm",
+        "61",
+        "21",
+        "9,5",
+        "S 1/2"
+      ],
+      [
+        "19,7 mm",
+        "62",
+        "22",
+        "10",
+        "T 1/2"
+      ],
+      [
+        "20,4 mm",
+        "64",
+        "24",
+        "10,75",
+        "V"
+      ],
+      [
+        "21,0 mm",
+        "66",
+        "26",
+        "11,5",
+        "W 1/2"
+      ],
+      [
+        "21,7 mm",
+        "68",
+        "28",
+        "12,25",
+        "Y"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Anillero Doble Escala ES/US en Acero Inoxidable",
+      "badge": "Comprobación Directa",
+      "bestFor": "Verificar físicamente tu talla en ambas escalas antes de pedir un anillo al extranjero",
+      "material": "Acero inoxidable 304",
+      "sizesOrDimensions": "27 aros (EU 41–76 y US 1–15)",
+      "finishOrPurity": "Grabado láser permanente",
+      "priceRange": "8 € – 12 €",
+      "keySpecs": [
+        "Doble numeración europea (mm) y estadounidense en cada aro",
+        "Aros metálicos rígidos de 3 mm de ancho",
+        "Cable de acero desmontable para probar cada talla por separado"
+      ],
+      "pros": [
+        "Evita errores de conversión al comprar en tiendas de USA, México o Europa",
+        "Reutilizable indefinidamente sin deformarse"
+      ],
+      "cons": [
+        "Solo mide el dedo directamente, no sirve para sortijas ya fabricadas"
+      ],
+      "analysis": "Si vas a encargar una sortija en una joyería extranjera que trabaja únicamente con escala americana o europea, contar con un anillero físico de doble escala elimina cualquier margen de error al hacer cuentas de redondeo entre medias tallas.",
+      "queryES": "anillero metalico doble escala es us",
+      "queryUS": "stainless steel ring sizer dual scale"
+    },
+    {
+      "name": "Mandril Medidor de Anillos 4 Escalas",
+      "badge": "Ideal para Anillos Existentes",
+      "bestFor": "Traducir al instante un anillo que ya tienes a talla de España, USA, México o UK",
+      "material": "Aluminio anodizado macizo",
+      "sizesOrDimensions": "Longitud 25 cm; cubre EU 41–76, US 2–15, UK D–Z+5 y HK 1–36",
+      "finishOrPurity": "Escalas grabadas longitudinalmente",
+      "priceRange": "10 € – 15 €",
+      "keySpecs": [
+        "Lectura simultánea en cuatro sistemas internacionales",
+        "Cuerpo macizo resistente a caídas que no raya el metal",
+        "Marcas de cuartos y medias tallas claramente visibles"
+      ],
+      "pros": [
+        "Convierte la talla de cualquier anillo de tu joyero en cuestión de segundos",
+        "Incluye las escalas más usadas en España, Latinoamérica y Reino Unido"
+      ],
+      "cons": [
+        "En anillos muy anchos debes tomar la lectura justo en el centro de la banda"
+      ],
+      "analysis": "Cuando ya tienes un anillo en casa y quieres saber exactamente qué número pedir en una tienda de Estados Unidos, México o España, el mandril graduado de cuatro escalas te ahorra cualquier cálculo con regla y decimales.",
+      "queryES": "mandril medidor anillos 4 escalas aluminio",
+      "queryUS": "4 scales aluminum ring mandrel"
+    }
+  ],
+  "sections": [
+    {
+      "id": "formula-iso-8653-espana-vs-europa",
+      "heading": "La fórmula ISO 8653: cómo pasar de talla Europa a España (Tatum)",
+      "paragraphs": [
+        "Gran parte de la confusión al comprar anillos por internet nace de creer que la talla española y la talla europea son números completamente distintos. En realidad, están conectadas por una resta matemática exacta definida por la norma internacional ISO 8653.",
+        "La talla europea (utilizada en Francia, Alemania, Suiza, Italia en muchos catálogos y marcas como Pandora o Swarovski) corresponde directamente a la circunferencia interior del anillo medida en milímetros, habitualmente entre 48 y 68. La talla española tradicional (escala Tatum) se obtiene restando siempre 40 a esa medida europea."
+      ],
+      "callout": {
+        "label": "Fórmula exacta España / Europa",
+        "text": "Talla España = Talla Europa (mm) − 40. Por ejemplo, una talla 52 europea es una 12 en España; una 56 europea equivale a una 16 española."
+      }
+    },
+    {
+      "id": "tallas-usa-y-mexico-equivalencias",
+      "heading": "Equivalencia entre Estados Unidos, México y España",
+      "paragraphs": [
+        "En México y en la mayoría de joyerías de Estados Unidos y Canadá se emplea la misma escala numérica americana, que va aproximadamente del 4 al 13 con incrementos de cuartos y medias tallas (5, 5.5, 6, 6.5, etc.). A diferencia del sistema europeo, cada talla estadounidense entera avanza unos 0,81 mm en diámetro interior.",
+        "Por eso las equivalencias entre USA/México y España no siempre caen en números enteros exactos. Una talla 6 estadounidense/mexicana equivale a una 12 española (52 mm), una talla 7 USA/México se sitúa justo entre la 14 y la 15 española (54,4 mm), y una talla 8 USA/México corresponde exactamente a una 17 española (57 mm)."
+      ],
+      "bullets": [
+        "Talla 6 USA / México = Talla 12 España (52 mm ISO).",
+        "Talla 7 USA / México = Entre talla 14 y 15 España (54,4 mm ISO).",
+        "Talla 8 USA / México = Talla 17 España (57 mm ISO).",
+        "Talla 9 USA / México = Talla 20 España (60 mm ISO)."
+      ]
+    },
+    {
+      "id": "reino-unido-y-marcas-internacionales",
+      "heading": "Qué pasa con las tallas de Reino Unido (letras) y firmas como Pandora",
+      "paragraphs": [
+        "Si compras en joyerías británicas o plataformas de segunda mano del Reino Unido, verás que las tallas se expresan mediante letras de la A a la Z (con medias tallas como L 1/2 o N 1/2). En nuestra tabla superior puedes consultar la correspondencia directa: por ejemplo, la talla L 1/2 británica equivale a una 12 española y la letra P a una 16 española.",
+        "Marcas internacionales muy populares en España y Latinoamérica, como Pandora, Tous o Tiffany, suelen mostrar sus catálogos en escala europea (48–60) o estadounidense (5–9). Comprobar la tabla antes de pagar te evita sorpresas cuando el paquete llega desde otro país."
+      ]
+    },
+    {
+      "id": "ajustes-por-ancho-de-banda-y-redondeo",
+      "heading": "Cuándo debes subir media talla aunque la tabla diga lo contrario",
+      "paragraphs": [
+        "Las tablas de equivalencias parten de una referencia estándar de anillo fino (entre 2 y 4 mm de ancho). Sin embargo, la física de tu dedo cambia cuando la sortija cubre más piel: un anillo ancho de 7 a 10 mm ofrece mayor fricción al deslizarse por el nudillo y comprime más tejido.",
+        "Si la conversión exacta entre USA y España te deja a medio camino —algo muy habitual con la talla 7 americana frente a la 14/15 española— o si el diseño elegido es una alianza ancha o plana por dentro, redondea siempre hacia la talla superior. Es mucho más cómodo y seguro que forzar un aro medio número pequeño."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿A qué talla de España equivale la talla 7 de México o USA?",
+      "answer": "La talla 7 de Estados Unidos y México equivale a unos 54,4 mm de circunferencia interior (17,35 mm de diámetro), lo que la sitúa justo entre la talla 14 (54 mm) y la talla 15 (55 mm) de España. Si el anillo es ancho o tienes nudillos prominentes, elige la 15."
+    },
+    {
+      "question": "¿A qué talla española equivale una talla 52 o 54 europea?",
+      "answer": "Solo tienes que restar 40: la talla 52 europea equivale a una 12 española y la talla 54 europea equivale a una 14 española."
+    },
+    {
+      "question": "¿Las tallas de anillos de México son iguales que las de Estados Unidos?",
+      "answer": "Sí. En México el estándar comercial en joyerías utiliza la escala norteamericana (del 4 al 13), por lo que una talla 6, 7 u 8 en México mide exactamente lo mismo que en Estados Unidos."
+    }
+  ],
+  "relatedSlugs": [
+    "como-saber-talla-anillo-en-casa-sin-medidor",
+    "equivalencia-tallas-anillos-latinoamerica-chile-argentina-colombia-peru",
+    "como-averiguar-talla-anillo-pareja-en-secreto",
+    "que-significa-sello-s925-ale-750-585-375-316l-anillo"
+  ]
+}

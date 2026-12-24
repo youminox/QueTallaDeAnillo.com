@@ -1,0 +1,223 @@
+{
+  "id": 78,
+  "slug": "equivalencia-tallas-anillos-japon-china-asia-espana-usa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "guia-tallas-materiales-tendencias",
+  "title": "Equivalencia de Tallas de Anillos de Japón y Asia a España y USA",
+  "metaDescription": "Guía práctica para convertir tallas japonesas y asiáticas a milímetros ISO, España y Estados Unidos antes de pedir anillos de tiendas internacionales.",
+  "primaryKeyword": "equivalencia tallas anillos japon china asia",
+  "secondaryKeywords": [
+    "tallas anillos asiaticas a espana",
+    "talla anillo aliexpress shein",
+    "conversion talla japonesa",
+    "medidas anillos asia mm"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español basada en consultas reales sobre tallas, materiales, compromiso o cuidado de joyas.",
+  "amazonBrandsModels": [
+    "Calibre Digital Pie de Rey",
+    "Cinta Multisizer"
+  ],
+  "ringSpecBadge": {
+    "material": "Conversión entre norma JIS (Japón), CN/HK (China) e ISO (Europa)",
+    "purityOrGrade": "Referencia universal: diámetro interior en milímetros",
+    "recommendedWidth": "Anillos estándar 2–4 mm (añadir +0,5 talla si supera 6 mm)",
+    "sizeEquivalenceHint": "Japón #9 = 15,7 mm diámetro ≈ Talla ES 9–10 ≈ US 5",
+    "keyAlert": "Japón y China/Hong Kong NO usan la misma tabla: comprueba siempre los mm"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "readTime": "6 min de lectura",
+  "wordCount": 1184,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las tallas de anillos de Japón y Asia no coinciden con las de España ni con las de Estados Unidos, e incluso Japón y China/Hong Kong utilizan escalas distintas entre sí. Para acertar en tiendas asiáticas o internacionales, convierte siempre tu dedo a diámetro o circunferencia interior en milímetros antes de elegir el número asiático equivalente.",
+  "comparisonTable": {
+    "caption": "Tabla de equivalencia de tallas de anillos: Japón, China/HK, España, Europa ISO y USA",
+    "headers": [
+      "Diámetro interior (mm)",
+      "Circunferencia ISO (mm)",
+      "España (ES)",
+      "USA / México",
+      "Japón (JP)",
+      "China / HK (CN)"
+    ],
+    "rows": [
+      [
+        "15,0 mm",
+        "47,1 mm",
+        "7",
+        "4",
+        "7",
+        "9"
+      ],
+      [
+        "15,7 mm",
+        "49,3 mm",
+        "9 – 10",
+        "5",
+        "9",
+        "11"
+      ],
+      [
+        "16,5 mm",
+        "51,8 mm",
+        "12",
+        "6",
+        "11 – 12",
+        "13"
+      ],
+      [
+        "17,3 mm",
+        "54,4 mm",
+        "14",
+        "7",
+        "14",
+        "15 – 16"
+      ],
+      [
+        "18,1 mm",
+        "57,0 mm",
+        "17",
+        "8",
+        "16",
+        "18"
+      ],
+      [
+        "18,9 mm",
+        "59,5 mm",
+        "19 – 20",
+        "9",
+        "18",
+        "20"
+      ],
+      [
+        "19,8 mm",
+        "62,1 mm",
+        "22",
+        "10",
+        "20",
+        "22"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Calibre Digital Pie de Rey Acero Inoxidable (0–150 mm)",
+      "badge": "Máxima Exactitud",
+      "bestFor": "Medir en décimas de milímetro el diámetro interior de un anillo antes de pedir a Asia",
+      "material": "Acero inoxidable templado con pantalla LCD",
+      "sizesOrDimensions": "Rango 0 a 150 mm; resolución de 0,01 mm",
+      "finishOrPurity": "Mordazas interiores de precisión para diámetros internos",
+      "priceRange": "12 € – 18 €",
+      "keySpecs": [
+        "Mide diámetros interiores con precisión de 0,01 mm usando las pinzas superiores",
+        "Conversión instantánea entre milímetros y pulgadas con un botón",
+        "Puesta a cero en cualquier punto y apagado automático",
+        "Incluye estuche rígido protector"
+      ],
+      "pros": [
+        "Elimina por completo el error visual de usar una regla escolar sobre un anillo",
+        "Indispensable si compras anillos en tiendas japonesas o chinas que solo listan milímetros"
+      ],
+      "cons": [
+        "Solo mide anillos ya fabricados; no sirve para medir directamente el dedo"
+      ],
+      "analysis": "Como las tablas asiáticas presentan saltos numéricos distintos entre Japón, Hong Kong y China continental, la única forma de no equivocarse al pedir por internet es conocer el diámetro interior exacto en milímetros de un anillo que ya te quede bien. Un calibre digital de acero inoxidable mide la distancia interna de borde a borde en décimas de milímetro en dos segundos, evitando las confusiones habituales entre 16,5 mm y 17,0 mm que pueden suponer una talla entera de diferencia.",
+      "queryES": "calibre digital pie de rey acero inoxidable",
+      "queryUS": "digital caliper stainless steel 6 inch"
+    },
+    {
+      "name": "Cinta Medidora Multisizer con Lupa",
+      "badge": "Lectura Rápida en mm",
+      "bestFor": "Obtener tu circunferencia exacta en milímetros (ISO) en pocos segundos",
+      "material": "Polipropileno flexible",
+      "sizesOrDimensions": "Escala de 41 a 76 mm de circunferencia",
+      "finishOrPurity": "Ventana con lupa integrada",
+      "priceRange": "4 € – 7 €",
+      "keySpecs": [
+        "Lectura directa de la circunferencia interior en milímetros",
+        "Sirve para cruzar el dato con cualquier tabla asiática, española o americana",
+        "Ligera, reutilizable y fácil de guardar"
+      ],
+      "pros": [
+        "Te da el dato maestro en milímetros sin depender de escalas locales",
+        "Muy económica para tener en casa antes de comprar online"
+      ],
+      "cons": [
+        "Si aprietas demasiado la brida puedes marcar una talla menor de la real"
+      ],
+      "analysis": "Si no tienes ningún anillo de referencia para medir con calibre, la cinta Multisizer te permite obtener tu circunferencia en milímetros (del 41 al 76) directamente sobre el dedo. Con esa cifra exacta en la mano, solo tienes que buscar la fila correspondiente en nuestra tabla superior para saber qué número pedir en Japón, China o Estados Unidos.",
+      "queryES": "cinta medidora talla anillo multisizer",
+      "queryUS": "multisizer ring sizer gauge"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-talla-japonesa-vs-china-y-hong-kong",
+      "heading": "Por qué no es lo mismo una talla de Japón que una de China o Hong Kong",
+      "paragraphs": [
+        "Uno de los errores más frecuentes al comprar joyería en marketplaces asiáticos es asumir que existe una única «talla asiática». En realidad, Japón utiliza el estándar industrial JIS (Japanese Industrial Standard), mientras que China continental y Hong Kong emplean numeraciones propias que suelen ir dos números por encima de la escala japonesa.",
+        "Por ejemplo, un diámetro interior de 17,3 milímetros (talla 14 en España y talla 7 en Estados Unidos) corresponde a una talla 14 en Japón, pero equivale aproximadamente a una talla 15 o 16 en China y Hong Kong. Si aplicas una tabla japonesa en un vendedor chino, el anillo te llegará pequeño."
+      ],
+      "bullets": [
+        "Japón (JIS): numeración del 1 al 30; la talla 9 equivale a ~15,7 mm de diámetro interior.",
+        "Hong Kong / China (HK/CN): numeración del 5 al 32; suele ir 2 números por delante de Japón para el mismo diámetro.",
+        "Corea del Sur (KS): adoptó recientemente la escala KS estándar alineada casi de forma directa con la circunferencia en milímetros (similar a ISO), aunque algunas tiendas aún mantienen la numeración antigua."
+      ]
+    },
+    {
+      "id": "como-comprar-anillos-en-aliexpress-shein-y-temu",
+      "heading": "Cómo acertar con las tallas en AliExpress, Shein, Temu y tiendas japonesas",
+      "paragraphs": [
+        "Las plataformas internacionales chinas como AliExpress, Shein o Temu suelen mostrar las opciones de compra en tallas estadounidenses (5, 6, 7, 8, 9, 10) para el público occidental, pero muchos fabricantes etiquetan las bolsas internas con la talla HK o con el diámetro en milímetros.",
+        "Antes de pulsar en comprar, abre siempre la tabla de medidas específica dentro de la ficha del producto y busca la columna en milímetros (mm). Ignora el número comercial si no viene acompañado de su diámetro o circunferencia real."
+      ],
+      "callout": {
+        "label": "Regla de seguridad en compras a Asia",
+        "text": "Desconfía de cualquier anuncio que solo indique «talla 7» o «talla 15» sin especificar los milímetros. Comprueba siempre si el dato de referencia es diámetro (15–22 mm) o circunferencia (47–68 mm)."
+      }
+    },
+    {
+      "id": "conversion-paso-a-paso-a-espana-y-usa",
+      "heading": "Cómo convertir paso a paso cualquier talla asiática a España y USA",
+      "paragraphs": [
+        "El método sin fallos consiste en usar los milímetros como idioma puente. Si ya conoces tu talla española (por ejemplo, la 14), súmale 40 para obtener tu circunferencia ISO europea (54 mm). Con esos 54 mm puedes consultar la tabla superior y ver que equivalen a un diámetro de 17,3 mm, talla 7 en Estados Unidos, talla 14 en Japón y talla 15–16 en China.",
+        "Si el vendedor asiático solo te da el diámetro interior en milímetros, multiplica esa cifra por 3,1416 (Pi) para hallar la circunferencia y réstale 40 para saber tu talla en España. Por ejemplo: 16,5 mm × 3,1416 = 51,8 mm; al restar 40 obtienes aproximadamente la talla 12 española."
+      ]
+    },
+    {
+      "id": "factores-que-cambian-el-ajuste-en-envios-internacionales",
+      "heading": "Qué tener en cuenta si el anillo viene de fuera (anchos y devoluciones)",
+      "paragraphs": [
+        "Devolver un anillo por error de talla a Japón, China o Hong Kong suele resultar lento o costoso, por lo que conviene añadir un pequeño margen de seguridad al elegir medida. Si tu talla cae exactamente entre dos valores de la tabla asiática, redondea siempre hacia el número superior.",
+        "Recuerda también que los anillos de caña ancha (más de 6 milímetros) ajustan más apretados que los aros finos de 2 milímetros. Si compras una alianza ancha de acero o titanio en una tienda internacional, suma media o una talla completa respecto a tu medida habitual."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿A qué talla de España equivale la talla 7 de AliExpress o Shein?",
+      "answer": "En la mayoría de listados occidentales de AliExpress y Shein, el número 7 corresponde a la talla 7 de Estados Unidos, que equivale a 54,4 mm de circunferencia (talla 14–15 en España). Revisa siempre la tabla en mm del vendedor para confirmarlo."
+    },
+    {
+      "question": "¿Cuál es la equivalencia entre la talla 12 de Japón y España?",
+      "answer": "La talla 12 japonesa tiene un diámetro interior de unos 16,7 mm (circunferencia aproximada de 52,4 mm), lo que equivale a una talla 12 o 12,5 en España y a una talla 6,25 en Estados Unidos."
+    },
+    {
+      "question": "¿Por qué algunos anillos chinos dicen talla 16 si en España uso la 14?",
+      "answer": "Porque la escala de China y Hong Kong suele ir entre uno y dos números por encima de la numeración española y japonesa para el mismo diámetro interior de 17,3 milímetros."
+    }
+  ],
+  "relatedSlugs": [
+    "como-saber-talla-anillo-en-casa-sin-medidor",
+    "tabla-equivalencias-tallas-anillos-espana-usa-mexico-europa",
+    "equivalencia-tallas-anillos-latinoamerica-chile-argentina-colombia-peru",
+    "como-averiguar-talla-anillo-pareja-en-secreto"
+  ]
+}

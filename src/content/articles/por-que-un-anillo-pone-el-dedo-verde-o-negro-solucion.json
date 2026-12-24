@@ -1,0 +1,199 @@
+{
+  "id": 122,
+  "slug": "por-que-un-anillo-pone-el-dedo-verde-o-negro-solucion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "guia-tallas-materiales-tendencias",
+  "title": "Por Qué Algunos Anillos Ponen el Dedo Verde o Negro (y Solución)",
+  "metaDescription": "La reacción química entre el cobre, el pH ácido del sudor, cosméticos y cremas explicada al detalle, y qué metales jamás manchan la piel.",
+  "primaryKeyword": "por que un anillo pone el dedo verde o negro",
+  "secondaryKeywords": [
+    "anillo mancha piel verde cobre",
+    "plata mancha dedo negro",
+    "ph piel joyas oxidacion",
+    "evitar dedo verde anillo"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español basada en consultas reales sobre tallas, materiales, compromiso o cuidado de joyas.",
+  "amazonBrandsModels": [
+    "Anillo Titanio Hipoalergénico",
+    "Hagerty Silver Cloth"
+  ],
+  "ringSpecBadge": {
+    "material": "Cobre, latón y aleaciones bajas vs. platino, titanio y acero 316L",
+    "purityOrGrade": "Mancha verde = óxido de cobre; mancha negra = sulfuro/abrasión",
+    "recommendedWidth": "Evita baños inferiores a 1 micra en contacto continuo con sudor",
+    "sizeEquivalenceHint": "Un anillo demasiado apretado retiene más sudor y acelera la mancha",
+    "keyAlert": "No siempre indica una alergia ni que una joya de plata u oro sea falsa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-08",
+  "publishedAt": "2027-02-08",
+  "updatedAt": "2027-02-08",
+  "readTime": "7 min de lectura",
+  "wordCount": 1314,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un anillo pone el dedo verde cuando el cobre presente en su aleación reacciona con el pH ácido del sudor, cremas o jabones formando carbonato de cobre sobre la piel. Si la mancha es negra o grisácea, suele deberse a plata 925 oxidándose por compuestos de azufre o al roce metálico con partículas de maquillaje.",
+  "comparisonTable": {
+    "caption": "Por qué mancha cada metal y qué probabilidad tiene de teñir el dedo",
+    "headers": [
+      "Metal del anillo",
+      "Color de la mancha",
+      "Causa química principal",
+      "Riesgo de teñir la piel"
+    ],
+    "rows": [
+      [
+        "Latón, bronce y bisutería con cobre",
+        "Verde o azulado",
+        "Oxidación del cobre con sudor ácido y humedad",
+        "Muy alto"
+      ],
+      [
+        "Plata de ley 925",
+        "Gris oscuro o negro",
+        "Reacción del 7,5 % de cobre con azufre, cremas o pH",
+        "Bajo-medio"
+      ],
+      [
+        "Oro de 9k / 14k (en pieles ácidas)",
+        "Verdoso o negro tenue",
+        "Mayor proporción de cobre/plata en la aleación",
+        "Bajo (ocasional)"
+      ],
+      [
+        "Oro de 18k rodinado / Platino 950",
+        "Ninguno",
+        "Metales nobles prácticamente inertes",
+        "Nulo"
+      ],
+      [
+        "Titanio / Acero quirúrgico 316L",
+        "Ninguno",
+        "Capa pasiva anticorrosión sin cobre reactivo",
+        "Nulo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Anillo de Titanio Hipoalergénico Pulido",
+      "badge": "Cero Manchas",
+      "bestFor": "Personas con sudor ácido que sufren manchas verdes o alergia al níquel con anillos diarios",
+      "material": "Titanio de grado médico / joyería sin níquel ni cobre",
+      "sizesOrDimensions": "Anchos de 2 mm a 6 mm en tallas US 5–13",
+      "finishOrPurity": "Acabado espejo o cepillado interior comfort-fit",
+      "priceRange": "12 € – 22 €",
+      "keySpecs": [
+        "100 % libre de cobre, níquel y baños superficiales que se desgasten",
+        "No reacciona con el pH de la piel, cremas hidratantes ni agua salada",
+        "Ligereza extrema y alta resistencia al uso continuo"
+      ],
+      "pros": [
+        "Imposible que deje el dedo verde o negro bajo ninguna circunstancia",
+        "Muy cómodo para llevar 24 horas al día gracias a su bajo peso"
+      ],
+      "cons": [
+        "No se puede achicar ni agrandar posteriormente en joyería"
+      ],
+      "analysis": "Si tu piel tiene un pH ácido y hasta los anillos de plata de ley terminan dejándote una sombra oscura en verano, pasar a una alianza de titanio puro elimina el problema de raíz. Al carecer por completo de cobre y níquel en su composición, el titanio es químicamente inerte frente al sudor, el gel hidroalcohólico y las cremas de manos.",
+      "queryES": "anillo titanio hipoalergenico hombre mujer",
+      "queryUS": "hypoallergenic titanium ring band"
+    },
+    {
+      "name": "Hagerty Silver Cloth Gamuza Limpiadora",
+      "badge": "Mantenimiento Plata",
+      "bestFor": "Eliminar la capa de sulfuro oscuro de tus anillos de plata 925 y oro antes de que manche la piel",
+      "material": "Algodón impregnado con agentes antioxidantes secos",
+      "sizesOrDimensions": "Paño de 30 × 36 cm reutilizable",
+      "finishOrPurity": "Fórmula seca no abrasiva",
+      "priceRange": "8 € – 12 €",
+      "keySpecs": [
+        "Limpia el sulfuro de plata y el óxido superficial en segundos sin líquidos",
+        "Deja una fina película protectora que retrasa el siguiente ennegrecimiento",
+        "No raya ni daña el pulido espejo de la plata de ley"
+      ],
+      "pros": [
+        "Evita que el anillo de plata transfiera residuos negros al dedo",
+        "Dura meses de uso siempre que no se lave el paño con agua"
+      ],
+      "cons": [
+        "No elimina manchas en bisutería cuyo baño dorado ya se ha desgastado"
+      ],
+      "analysis": "Muchas veces un anillo de plata auténtica empieza a manchar el dedo de gris porque acumula una película invisible de sulfuro mezclada con restos de crema y jabón. Pasar la gamuza Hagerty Silver Cloth por la cara interior del aro una vez por semana retira ese residuo oscuro al instante y mantiene el metal limpio frente a la piel.",
+      "queryES": "hagerty silver cloth gamuza plata",
+      "queryUS": "hagerty silver polishing cloth"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-sale-mancha-verde-en-dedo",
+      "heading": "Por qué un anillo deja el dedo verde (el papel del cobre)",
+      "paragraphs": [
+        "La mancha verdosa en la base del dedo es el resultado de una reacción electroquímica sencilla y, en la mayoría de los casos, completamente inofensiva para la salud. El protagonista casi siempre es el cobre: cuando entra en contacto con el oxígeno, la humedad y los ácidos del sudor, se oxida formando sales de carbonato o cloruro de cobre de tono verde azulado que se transfieren a la epidermis.",
+        "Esto ocurre con frecuencia en bisutería de latón o bronce, en anillos chapados cuyo baño dorado ya se ha gastado por el roce interior, y ocasionalmente en oro de pocos quilates (9k o 10k), que contiene un porcentaje elevado de cobre para ganar dureza y color."
+      ],
+      "bullets": [
+        "Piel con pH más ácido: algunas personas oxidan el cobre en cuestión de horas mientras otras no sufren ninguna marca.",
+        "Humedad atrapada: si el anillo queda justo y no se seca bien tras lavarse las manos, el agua y el jabón aceleran la reacción.",
+        "Calor y ejercicio: el aumento de sudoración y sales minerales dispara el teñido verdoso en verano."
+      ]
+    },
+    {
+      "id": "diferencia-con-la-mancha-negra-o-gris",
+      "heading": "Por qué a veces la mancha es negra o gris oscuro (incluso en plata y oro)",
+      "paragraphs": [
+        "Cuando el anillo deja una línea negra o grisácea en lugar de verde, no significa automáticamente que sea falso. En la plata de ley 925 (que lleva un 92,5 % de plata y un 7,5 % de cobre), el metal reacciona con los compuestos de azufre presentes en el aire, la sudoración, ciertos alimentos o productos de limpieza formando sulfuro de plata, una película oscura que se transfiere a la piel con el roce.",
+        "Existe además un fenómeno curioso conocido como abrasión metálica por cosméticos. Muchas cremas solares, bases de maquillaje y polvos compactos contienen minerales microscópicos más duros que el oro o la plata (como el dióxido de titanio o el óxido de zinc). Al frotar las manos con crema, esas partículas actúan como una lija invisible que desprende polvo metálico microscópico, tiñendo el dedo de negro incluso con una alianza de oro de 18 quilates."
+      ],
+      "callout": {
+        "label": "Prueba rápida de los cosméticos",
+        "text": "Si tu alianza de oro de 18k te mancha el dedo solo ciertos días, prueba a quitártela antes de aplicarte crema de manos o protector solar y espera cinco minutos a que se absorban."
+      }
+    },
+    {
+      "id": "como-evitar-que-un-anillo-manche-la-piel",
+      "heading": "Soluciones prácticas para evitar que tu anillo siga manchando",
+      "paragraphs": [
+        "Si ya tienes un anillo al que le guardas cariño pero te tiñe el dedo, puedes aplicar varias barreras físicas y hábitos de limpieza que frenan la reacción sin necesidad de tirarlo.",
+        "La medida más eficaz a corto plazo es aislar el metal de la piel. Limpia y seca bien el interior del anillo con alcohol isopropílico o una gamuza seca, y aplica una capa fina de barniz transparente específico para joyería (o esmalte de uñas transparente sin tolueno en piezas económicas de bisutería) únicamente en la cara interna del aro. Deberás renovarlo cada pocas semanas conforme se desgaste."
+      ],
+      "bullets": [
+        "Sécate siempre por debajo del anillo después de lavarte las manos.",
+        "Evita aplicarte cremas, perfumes o gel hidroalcohólico con los anillos puestos.",
+        "Para piezas valiosas bañadas en oro que ya transparentan el metal base, llévalas a un taller para dar un baño profesional de rodio u oro de mayor micraje."
+      ]
+    },
+    {
+      "id": "metales-que-nunca-ponen-el-dedo-verde",
+      "heading": "Qué metales elegir si no quieres volver a ver manchas en el dedo",
+      "paragraphs": [
+        "Si buscas una joya de uso diario que soporte el agua, el sudor y el roce sin teñir la piel jamás, fíjate en la ausencia de cobre y en la estabilidad química del metal. En alta joyería, el platino 950 y el oro blanco de 18 quilates con baño de rodio son apuestas prácticamente inmunes.",
+        "En gamas económicas o deportivas, el titanio puro y el acero inoxidable quirúrgico 316L ofrecen la mejor garantía hipoalergénica. Ambos forman una película protectora natural de óxido estable que impide cualquier transferencia de color a la piel, incluso en personas con pH muy ácido."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Que un anillo ponga el dedo verde significa que es peligroso o tengo alergia?",
+      "answer": "No necesariamente. La mancha verde es una simple reacción química superficial entre el cobre y el sudor que se quita lavando con agua y jabón. En cambio, si además de mancha notas picor, enrojecimiento o sarpullido, podrías tener alergia de contacto al níquel presente en algunas aleaciones."
+    },
+    {
+      "question": "¿Es normal que la plata 925 auténtica manche el dedo de negro?",
+      "answer": "Sí, puede ocurrir. La plata 925 contiene un 7,5 % de cobre y reacciona al azufre y a la acidez de la piel formando sulfuro oscuro. Limpiando el interior con una gamuza específica y evitando llevarla con cremas recién puestas suele desaparecer."
+    },
+    {
+      "question": "¿Cuánto dura el truco del esmalte transparente en el interior del anillo?",
+      "answer": "Entre una y tres semanas según cuánto te laves las manos y el roce diario. Es un remedio útil para bisutería de latón o cobre, pero no es recomendable aplicarlo sobre oro macizo o piedras delicadas porque la acetona al retirarlo puede dañar ciertos engastes."
+    }
+  ],
+  "relatedSlugs": [
+    "como-saber-talla-anillo-en-casa-sin-medidor",
+    "tabla-equivalencias-tallas-anillos-espana-usa-mexico-europa",
+    "equivalencia-tallas-anillos-latinoamerica-chile-argentina-colombia-peru",
+    "como-averiguar-talla-anillo-pareja-en-secreto"
+  ]
+}
